@@ -1,0 +1,1632 @@
+{
+ "kitab": "tirmidhi",
+ "paket": "0041",
+ "versi": "1.1.0",
+ "hadis": [
+  {
+   "id": "tirmidhi:1989",
+   "kitab": "tirmidhi",
+   "nomor": 1989,
+   "nomor_kutip": 1989,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المزاح",
+   "arab": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْوَضَّاحِ الْكُوفِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ شُعْبَةَ، عَنْ أَبِي التَّيَّاحِ، عَنْ أَنَسٍ، قَالَ إِنْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَيُخَالِطُنَا حَتَّى إِنْ كَانَ لَيَقُولُ لأَخٍ لِي صَغِيرٍ \" يَا أَبَا عُمَيْرٍ مَا فَعَلَ النُّغَيْرُ \" . حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ أَبِي التَّيَّاحِ، عَنْ أَنَسٍ، نَحْوَهُ . وَأَبُو التَّيَّاحِ اسْمُهُ يَزِيدُ بْنُ حُمَيْدٍ الضُّبَعِيُّ . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1989"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/UASLh759?sims=1"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1990",
+   "kitab": "tirmidhi",
+   "nomor": 1990,
+   "nomor_kutip": 1990,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المزاح",
+   "arab": "حَدَّثَنَا عَبَّاسُ بْنُ مُحَمَّدٍ الدُّورِيُّ الْبَغْدَادِيُّ، حَدَّثَنَا عَلِيُّ بْنُ الْحَسَنِ، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، عَنْ سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالُوا يَا رَسُولَ اللَّهِ إِنَّكَ تُدَاعِبُنَا . قَالَ \" إِنِّي لاَ أَقُولُ إِلاَّ حَقًّا \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صحيح",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1990"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 1990"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1991",
+   "kitab": "tirmidhi",
+   "nomor": 1991,
+   "nomor_kutip": 1991,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المزاح",
+   "arab": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا خَالِدُ بْنُ عَبْدِ اللَّهِ الْوَاسِطِيُّ، عَنْ حُمَيْدٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَجُلاً، اسْتَحْمَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ \" إِنِّي حَامِلُكَ عَلَى وَلَدِ النَّاقَةِ \" . فَقَالَ يَا رَسُولَ اللَّهِ مَا أَصْنَعُ بِوَلَدِ النَّاقَةِ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" وَهَلْ تَلِدُ الإِبِلَ إِلاَّ النُّوقُ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1991"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 1991"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1992",
+   "kitab": "tirmidhi",
+   "nomor": 1992,
+   "nomor_kutip": 1992,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المزاح",
+   "arab": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ شَرِيكٍ، عَنْ عَاصِمٍ الأَحْوَلِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ لَهُ \" يَا ذَا الأُذُنَيْنِ \" . قَالَ مَحْمُودٌ قَالَ أَبُو أُسَامَةَ يَعْنِي مَازَحَهُ . وَهَذَا الْحَدِيثُ حَدِيثٌ صَحِيحٌ غَرِيبٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1992"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 1992"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1993",
+   "kitab": "tirmidhi",
+   "nomor": 1993,
+   "nomor_kutip": 1993,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المراء",
+   "arab": "حَدَّثَنَا عُقْبَةُ بْنُ مُكْرَمٍ الْعَمِّيُّ الْبَصْرِيُّ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، قَالَ حَدَّثَنِي سَلَمَةُ بْنُ وَرْدَانَ اللَّيْثِيُّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَنْ تَرَكَ الْكَذِبَ وَهُوَ بَاطِلٌ بُنِيَ لَهُ فِي رَبَضِ الْجَنَّةِ وَمَنْ تَرَكَ الْمِرَاءَ وَهُوَ مُحِقٌّ بُنِيَ لَهُ فِي وَسَطِهَا وَمَنْ حَسَّنَ خُلُقَهُ بُنِيَ لَهُ فِي أَعْلاَهَا \" . وَهَذَا الْحَدِيثُ حَدِيثٌ حَسَنٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ سَلَمَةَ بْنِ وَرْدَانَ عَنْ أَنَسِ بْنِ مَالِكٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan; tidak kami ketahui kecuali dari hadis Salamah ibn Wardan dari Anas ibn Malik",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1993"
+    },
+    {
+     "hukum": "Dhaif dengan lafaz ini",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/JHKXTnrX?osoul=1"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 1993"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1994",
+   "kitab": "tirmidhi",
+   "nomor": 1994,
+   "nomor_kutip": 1994,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المراء",
+   "arab": "حَدَّثَنَا فَضَالَةُ بْنُ الْفَضْلِ الْكُوفِيُّ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنِ ابْنِ وَهْبِ بْنِ مُنَبِّهٍ، عَنْ أَبِيهِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" كَفَى بِكَ إِثْمًا أَنْ لاَ تَزَالَ مُخَاصِمًا \" . وَهَذَا الْحَدِيثُ حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Gharib (bukan keputusan dhaif); tidak kami ketahui kecuali dari jalan ini",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1994"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/VPQ9rJxo/osoul"
+    },
+    {
+     "hukum": "Sanadnya dhaif; diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 1994"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1995",
+   "kitab": "tirmidhi",
+   "nomor": 1995,
+   "nomor_kutip": 1995,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المراء",
+   "arab": "حَدَّثَنَا زِيَادُ بْنُ أَيُّوبَ الْبَغْدَادِيُّ، حَدَّثَنَا الْمُحَارِبِيُّ، عَنِ اللَّيْثِ، وَهُوَ ابْنُ أَبِي سُلَيْمٍ عَنْ عَبْدِ الْمَلِكِ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" لاَ تُمَارِ أَخَاكَ وَلاَ تُمَازِحْهُ وَلاَ تَعِدْهُ مَوْعِدَةً فَتُخْلِفَهُ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ . وَعَبْدُ الْمَلِكِ عِنْدِي هُوَ ابْنُ أَبِي بَشِيرٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; tidak kami ketahui kecuali dari jalan ini, dan 'Abdul Malik menurutku adalah Ibnu Abi Basyir",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1995"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/hfstzgn6?osoul=1"
+    },
+    {
+     "hukum": "Shahih, mutafaq ‘alaih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 1995"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1996",
+   "kitab": "tirmidhi",
+   "nomor": 1996,
+   "nomor_kutip": 1996,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المداراة",
+   "arab": "حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ، قَالَتِ اسْتَأْذَنَ رَجُلٌ عَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم وَأَنَا عِنْدَهُ فَقَالَ \" بِئْسَ ابْنُ الْعَشِيرَةِ أَوْ أَخُو الْعَشِيرَةِ \" . ثُمَّ أَذِنَ لَهُ فَأَلاَنَ لَهُ الْقَوْلَ فَلَمَّا خَرَجَ قُلْتُ لَهُ يَا رَسُولَ اللَّهِ قُلْتَ لَهُ مَا قُلْتَ ثُمَّ أَلَنْتَ لَهُ الْقَوْلَ . فَقَالَ \" يَا عَائِشَةُ إِنَّ مِنْ شَرِّ النَّاسِ مَنْ تَرَكَهُ النَّاسُ أَوْ وَدَعَهُ النَّاسُ اتِّقَاءَ فُحْشِهِ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1996"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 1996"
+    },
+    {
+     "hukum": "Shahih, mutafaq ‘alaih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 1996"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1997",
+   "kitab": "tirmidhi",
+   "nomor": 1997,
+   "nomor_kutip": 1997,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الاقتصاد في الحب والبغض",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا سُوَيْدُ بْنُ عَمْرٍو الْكَلْبِيُّ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ أَيُّوبَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، أُرَاهُ رَفَعَهُ قَالَ \" أَحْبِبْ حَبِيبَكَ هَوْنًا مَا عَسَى أَنْ يَكُونَ بَغِيضَكَ يَوْمًا مَا وَأَبْغِضْ بَغِيضَكَ هَوْنًا مَا عَسَى أَنْ يَكُونَ حَبِيبَكَ يَوْمًا مَا \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ بِهَذَا الإِسْنَادِ إِلاَّ مِنْ هَذَا الْوَجْهِ . وَقَدْ رُوِيَ هَذَا الْحَدِيثُ عَنْ أَيُّوبَ بِإِسْنَادٍ غَيْرِ هَذَا رَوَاهُ الْحَسَنُ بْنُ أَبِي جَعْفَرٍ وَهُوَ حَدِيثٌ ضَعِيفٌ أَيْضًا بِإِسْنَادٍ لَهُ عَنْ عَلِيٍّ عَنِ النَّبِيِّ صلى الله عليه وسلم وَالصَّحِيحُ عَنْ عَلِيٍّ مَوْقُوفٌ قَوْلُهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Gharib (bukan keputusan dhaif); tidak kami ketahui dengan sanad ini kecuali dari jalan ini, dan hadis ini telah diriwayatkan dari Ayyub dengan sanad selain ini, diriwayatkan al-Hasan ibn Abi Ja'far, dan itu hadis dhaif juga dengan sanadnya dari 'Ali dari Nabi shallallahu 'alaihi wasallam, sedangkan yang shahih dari 'Ali adalah mauquf perkataannya",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1997"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 1997"
+    },
+    {
+     "hukum": "Sanadnya Hasan; diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 1997"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1998",
+   "kitab": "tirmidhi",
+   "nomor": 1998,
+   "nomor_kutip": 1998,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الكبر",
+   "arab": "حَدَّثَنَا أَبُو هِشَامٍ الرِّفَاعِيُّ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنِ الأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ حَبَّةٍ مِنْ خَرْدَلٍ مِنْ كِبْرٍ وَلاَ يَدْخُلُ النَّارَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ حَبَّةٍ مِنْ إِيمَانٍ \" . وَفِي الْبَابِ عَنْ أَبِي هُرَيْرَةَ وَابْنِ عَبَّاسٍ وَسَلَمَةَ بْنِ الأَكْوَعِ وَأَبِي سَعِيدٍ . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1998"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 1998"
+    },
+    {
+     "hukum": "Shahih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 1998"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:1999",
+   "kitab": "tirmidhi",
+   "nomor": 1999,
+   "nomor_kutip": 1999,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الكبر",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَعَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، قَالاَ حَدَّثَنَا يَحْيَى بْنُ حَمَّادٍ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبَانَ بْنِ تَغْلِبَ، عَنْ فُضَيْلِ بْنِ عَمْرٍو، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" لاَ يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ وَلاَ يَدْخُلُ النَّارَ يَعْنِي مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ إِيمَانٍ \" . قَالَ فَقَالَ لَهُ رَجُلٌ إِنَّهُ يُعْجِبُنِي أَنْ يَكُونَ ثَوْبِي حَسَنًا وَنَعْلِي حَسَنَةً . قَالَ \" إِنَّ اللَّهَ يُحِبُّ الْجَمَالَ وَلَكِنَّ الْكِبْرَ مَنْ بَطَرَ الْحَقَّ وَغَمَصَ النَّاسَ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ . وَقَالَ بَعْضُ أَهْلِ الْعِلْمِ فِي تَفْسِيرِ هَذَا الْحَدِيثِ \" لاَ يَدْخُلُ النَّارَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ إِيمَانٍ \" . إِنَّمَا مَعْنَاهُ لاَ يُخَلَّدُ فِي النَّارِ . وَهَكَذَا رُوِيَ عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" يَخْرُجُ مِنَ النَّارِ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ إِيمَانٍ \" . وَقَدْ فَسَّرَ غَيْرُ وَاحِدٍ مِنَ التَّابِعِينَ هَذِهِ الآيَةَ : (رَبَّنَا إِنَّكَ مَنْ تُدْخِلِ النَّارَ فَقَدْ أَخْزَيْتَهُ ) . فَقَالَ مَنْ تُخَلِّدُ فِي النَّارِ فَقَدْ أَخْزَيْتَهُ . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 1999"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 1999"
+    },
+    {
+     "hukum": "Shahih (diriwayatkan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 1999"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2000",
+   "kitab": "tirmidhi",
+   "nomor": 2000,
+   "nomor_kutip": 2000,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الكبر",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ عُمَرَ بْنِ رَاشِدٍ، عَنْ إِيَاسِ بْنِ سَلَمَةَ بْنِ الأَكْوَعِ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ يَزَالُ الرَّجُلُ يَذْهَبُ بِنَفْسِهِ حَتَّى يُكْتَبَ فِي الْجَبَّارِينَ فَيُصِيبُهُ مَا أَصَابَهُمْ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2000"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/UIEzPBfx?osoul=1"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2000"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2001",
+   "kitab": "tirmidhi",
+   "nomor": 2001,
+   "nomor_kutip": 2001,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الكبر",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ عِيسَى الْبَغْدَادِيُّ، حَدَّثَنَا شَبَابَةُ بْنُ سَوَّارٍ، حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنِ الْقَاسِمِ بْنِ عَبَّاسٍ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ أَبِيهِ، قَالَ تَقُولُونَ لِي فِيَّ التِّيهُ وَقَدْ رَكِبْتُ الْحِمَارَ وَلَبِسْتُ الشَّمْلَةَ وَقَدْ حَلَبْتُ الشَّاةَ وَقَدْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَنْ فَعَلَ هَذَا فَلَيْسَ فِيهِ مِنَ الْكِبْرِ شَيْءٌ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2001"
+    },
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2001"
+    },
+    {
+     "hukum": "Shahih; sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2001"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2002",
+   "kitab": "tirmidhi",
+   "nomor": 2002,
+   "nomor_kutip": 2002,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في حسن الخلق",
+   "arab": "حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا عَمْرُو بْنُ دِينَارٍ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، عَنْ يَعْلَى بْنِ مَمْلَكٍ، عَنْ أُمِّ الدَّرْدَاءِ، عَنْ أَبِي الدَّرْدَاءِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" مَا شَيْءٌ أَثْقَلُ فِي مِيزَانِ الْمُؤْمِنِ يَوْمَ الْقِيَامَةِ مِنْ خُلُقٍ حَسَنٍ وَإِنَّ اللَّهَ لَيَبْغَضُ الْفَاحِشَ الْبَذِيءَ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ عَائِشَةَ وَأَبِي هُرَيْرَةَ وَأَنَسٍ وَأُسَامَةَ بْنِ شَرِيكٍ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2002"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/Itk74l4V?sims=1"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2002"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2003",
+   "kitab": "tirmidhi",
+   "nomor": 2003,
+   "nomor_kutip": 2003,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في حسن الخلق",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا قَبِيصَةُ بْنُ اللَّيْثِ الْكُوفِيُّ، عَنْ مُطَرِّفٍ، عَنْ عَطَاءٍ، عَنْ أُمِّ الدَّرْدَاءِ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ \" مَا مِنْ شَيْءٍ يُوضَعُ فِي الْمِيزَانِ أَثْقَلُ مِنْ حُسْنِ الْخُلُقِ وَإِنَّ صَاحِبَ حُسْنِ الْخُلُقِ لَيَبْلُغُ بِهِ دَرَجَةَ صَاحِبِ الصَّوْمِ وَالصَّلاَةِ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Gharib dari jalan ini (bukan keputusan dhaif)",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2003"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2003"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2003"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2004",
+   "kitab": "tirmidhi",
+   "nomor": 2004,
+   "nomor_kutip": 2004,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في حسن الخلق",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، مُحَمَّدُ بْنُ الْعَلاَءِ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، حَدَّثَنِي أَبِي، عَنْ جَدِّي، عَنْ أَبِي هُرَيْرَةَ، قَالَ سُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ أَكْثَرِ مَا يُدْخِلُ النَّاسَ الْجَنَّةَ فَقَالَ \" تَقْوَى اللَّهِ وَحُسْنُ الْخُلُقِ \" . وَسُئِلَ عَنْ أَكْثَرِ مَا يُدْخِلُ النَّاسَ النَّارَ فَقَالَ \" الْفَمُ وَالْفَرْجُ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ صَحِيحٌ غَرِيبٌ وَعَبْدُ اللَّهِ بْنُ إِدْرِيسَ هُوَ ابْنُ يَزِيدَ بْنِ عَبْدِ الرَّحْمَنِ الأَوْدِيُّ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2004"
+    },
+    {
+     "hukum": "Sanadnya hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2004"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2004"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2005",
+   "kitab": "tirmidhi",
+   "nomor": 2005,
+   "nomor_kutip": 2005,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في حسن الخلق",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ، حَدَّثَنَا أَبُو وَهْبٍ، عَنْ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، أَنَّهُ وَصَفَ حُسْنَ الْخُلُقِ فَقَالَ هُوَ بَسْطُ الْوَجْهِ وَبَذْلُ الْمَعْرُوفِ وَكَفُّ الأَذَى .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2005"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2006",
+   "kitab": "tirmidhi",
+   "nomor": 2006,
+   "nomor_kutip": 2006,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الإحسان والعفو",
+   "arab": "حَدَّثَنَا بُنْدَارٌ، وَأَحْمَدُ بْنُ مَنِيعٍ، وَمَحْمُودُ بْنُ غَيْلاَنَ، قَالُوا حَدَّثَنَا أَبُو أَحْمَدَ الزُّبَيْرِيُّ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي الأَحْوَصِ، عَنْ أَبِيهِ، قَالَ قُلْتُ يَا رَسُولَ اللَّهِ الرَّجُلُ أَمُرُّ بِهِ فَلاَ يَقْرِينِي وَلاَ يُضَيِّفُنِي فَيَمُرُّ بِي أَفَأَجْزِيهِ قَالَ \" لاَ أَقْرِهِ \" . قَالَ وَرَآنِي رَثَّ الثِّيَابِ فَقَالَ \" هَلْ لَكَ مِنْ مَالٍ \" . قُلْتُ مِنْ كُلِّ الْمَالِ قَدْ أَعْطَانِي اللَّهُ مِنَ الإِبِلِ وَالْغَنَمِ . قَالَ \" فَلْيُرَ عَلَيْكَ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ عَائِشَةَ وَجَابِرٍ وَأَبِي هُرَيْرَةَ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ وَأَبُو الأَحْوَصِ اسْمُهُ عَوْفُ بْنُ مَالِكِ بْنِ نَضْلَةَ الْجُشَمِيُّ . وَمَعْنَى قَوْلِهِ \" أَقْرِهِ \" أَضِفْهُ وَالْقِرَى هُوَ الضِّيَافَةُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2006"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2006"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2006"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2007",
+   "kitab": "tirmidhi",
+   "nomor": 2007,
+   "nomor_kutip": 2007,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الإحسان والعفو",
+   "arab": "حَدَّثَنَا أَبُو هِشَامٍ الرِّفَاعِيُّ، مُحَمَّدُ بْنُ يَزِيدَ حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنِ الْوَلِيدِ بْنِ عَبْدِ اللَّهِ بْنِ جُمَيْعٍ، عَنْ أَبِي الطُّفَيْلِ، عَنْ حُذَيْفَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ تَكُونُوا إِمَّعَةً تَقُولُونَ إِنْ أَحْسَنَ النَّاسُ أَحْسَنَّا وَإِنْ ظَلَمُوا ظَلَمْنَا وَلَكِنْ وَطِّنُوا أَنْفُسَكُمْ إِنْ أَحْسَنَ النَّاسُ أَنْ تُحْسِنُوا وَإِنْ أَسَاءُوا فَلاَ تَظْلِمُوا \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; tidak kami ketahui kecuali dari jalan ini",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2007"
+    },
+    {
+     "hukum": "Sanadnya dhaif, dan telah shahih secara mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/j1wXelXz/osoul"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2007"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2008",
+   "kitab": "tirmidhi",
+   "nomor": 2008,
+   "nomor_kutip": 2008,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في زيارة الإخوان",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَالْحُسَيْنُ بْنُ أَبِي كَبْشَةَ الْبَصْرِيُّ، قَالاَ حَدَّثَنَا يُوسُفُ بْنُ يَعْقُوبَ السَّدُوسِيُّ، حَدَّثَنَا أَبُو سِنَانٍ الْقَسْمَلِيُّ، هُوَ الشَّامِيُّ عَنْ عُثْمَانَ بْنِ أَبِي سَوْدَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَنْ عَادَ مَرِيضًا أَوْ زَارَ أَخًا لَهُ فِي اللَّهِ نَادَاهُ مُنَادٍ أَنْ طِبْتَ وَطَابَ مَمْشَاكَ وَتَبَوَّأْتَ مِنَ الْجَنَّةِ مَنْزِلاً \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ . وَأَبُو سِنَانٍ اسْمُهُ عِيسَى بْنُ سِنَانٍ . وَقَدْ رَوَى حَمَّادُ بْنُ سَلَمَةَ عَنْ ثَابِتٍ عَنْ أَبِي رَافِعٍ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم شَيْئًا مِنْ هَذَا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; Hammad ibn Salamah telah meriwayatkan dari Tsabit dari Abu Rafi' dari Abu Hurairah dari Nabi shallallahu 'alaihi wasallam sesuatu dari hadis ini",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2008"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2008"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2008"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2009",
+   "kitab": "tirmidhi",
+   "nomor": 2009,
+   "nomor_kutip": 2009,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الحياء",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، وَعَبْدُ الرَّحِيمِ، وَمُحَمَّدُ بْنُ بِشْرٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، حَدَّثَنَا أَبُو سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" الْحَيَاءُ مِنَ الإِيمَانِ وَالإِيمَانُ فِي الْجَنَّةِ وَالْبَذَاءُ مِنَ الْجَفَاءِ وَالْجَفَاءُ فِي النَّارِ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنِ ابْنِ عُمَرَ وَأَبِي بَكْرَةَ وَأَبِي أُمَامَةَ وَعِمْرَانَ بْنِ حُصَيْنٍ . هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2009"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2009"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2010",
+   "kitab": "tirmidhi",
+   "nomor": 2010,
+   "nomor_kutip": 2010,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في التأني والعجلة",
+   "arab": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا نُوحُ بْنُ قَيْسٍ، عَنْ عَبْدِ اللَّهِ بْنِ عِمْرَانَ، عَنْ عَاصِمٍ الأَحْوَلِ، عَنْ عَبْدِ اللَّهِ بْنِ سَرْجِسَ الْمُزَنِيِّ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" السَّمْتُ الْحَسَنُ وَالتُّؤَدَةُ وَالاِقْتِصَادُ جُزْءٌ مِنْ أَرْبَعَةٍ وَعِشْرِينَ جُزْءًا مِنَ النُّبُوَّةِ \" . وَفِي الْبَابِ عَنِ ابْنِ عَبَّاسٍ . وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ . حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا نُوحُ بْنُ قَيْسٍ، عَنْ عَبْدِ اللَّهِ بْنِ عِمْرَانَ، عَنْ عَبْدِ اللَّهِ بْنِ سَرْجِسَ، عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ وَلَمْ يَذْكُرْ فِيهِ عَنْ عَاصِمٍ وَالصَّحِيحُ حَدِيثُ نَصْرِ بْنِ عَلِيٍّ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; dan yang shahih adalah hadis Nashr ibn 'Ali (jalan Qutaibah tanpa menyebut 'Ashim)",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2010"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2010"
+    },
+    {
+     "hukum": "Shahih (diriwayatkan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2010"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2011",
+   "kitab": "tirmidhi",
+   "nomor": 2011,
+   "nomor_kutip": 2011,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في التأني والعجلة",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ بَزِيعٍ، حَدَّثَنَا بِشْرُ بْنُ الْمُفَضَّلِ، عَنْ قُرَّةَ بْنِ خَالِدٍ، عَنْ أَبِي جَمْرَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ لأَشَجِّ عَبْدِ الْقَيْسِ \" إِنَّ فِيكَ خَصْلَتَيْنِ يُحِبُّهُمَا اللَّهُ الْحِلْمُ وَالأَنَاةُ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ . وَفِي الْبَابِ عَنِ الأَشَجِّ الْعَصَرِيِّ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2011"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2011"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2011"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2012",
+   "kitab": "tirmidhi",
+   "nomor": 2012,
+   "nomor_kutip": 2012,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في التأني والعجلة",
+   "arab": "حَدَّثَنَا أَبُو مُصْعَبٍ الْمَدَنِيُّ، حَدَّثَنَا عَبْدُ الْمُهَيْمِنِ بْنُ عَبَّاسِ بْنِ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيِّ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" الأَنَاةُ مِنَ اللَّهِ وَالْعَجَلَةُ مِنَ الشَّيْطَانِ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ . وَقَدْ تَكَلَّمَ بَعْضُ أَهْلِ الْحَدِيثِ فِي عَبْدِ الْمُهَيْمِنِ بْنِ عَبَّاسِ بْنِ سَهْلٍ وَضَعَّفَهُ مِنْ قِبَلِ حِفْظِهِ وَالأَشَجُّ بْنُ عَبْدِ الْقَيْسِ اسْمُهُ الْمُنْذِرُ بْنُ عَائِذٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Gharib (bukan keputusan dhaif); sebagian ahli hadis telah berbicara tentang 'Abdul Muhaimin ibn 'Abbas ibn Sahl dan melemahkannya dari sisi hafalannya",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2012"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2012"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2013",
+   "kitab": "tirmidhi",
+   "nomor": 2013,
+   "nomor_kutip": 2013,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الرفق",
+   "arab": "حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، عَنْ يَعْلَى بْنِ مَمْلَكٍ، عَنْ أُمِّ الدَّرْدَاءِ، عَنْ أَبِي الدَّرْدَاءِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" مَنْ أُعْطِيَ حَظَّهُ مِنَ الرِّفْقِ فَقَدْ أُعْطِيَ حَظَّهُ مِنَ الْخَيْرِ وَمَنْ حُرِمَ حَظَّهُ مِنَ الرِّفْقِ فَقَدْ حُرِمَ حَظَّهُ مِنَ الْخَيْرِ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ عَائِشَةَ وَجَرِيرِ بْنِ عَبْدِ اللَّهِ وَأَبِي هُرَيْرَةَ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2013"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2013"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2013"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2014",
+   "kitab": "tirmidhi",
+   "nomor": 2014,
+   "nomor_kutip": 2014,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في دعوة المظلوم",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا وَكِيعٌ، عَنْ زَكَرِيَّا بْنِ إِسْحَاقَ، عَنْ يَحْيَى بْنِ عَبْدِ اللَّهِ بْنِ صَيْفِيٍّ، عَنْ أَبِي مَعْبَدٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم بَعَثَ مُعَاذَ بْنَ جَبَلٍ إِلَى الْيَمَنِ فَقَالَ \" اتَّقِ دَعْوَةَ الْمَظْلُومِ فَإِنَّهَا لَيْسَ بَيْنَهَا وَبَيْنَ اللَّهِ حِجَابٌ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ أَنَسٍ وَأَبِي هُرَيْرَةَ وَعَبْدِ اللَّهِ بْنِ عُمَرَ وَأَبِي سَعِيدٍ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ وَأَبُو مَعْبَدٍ اسْمُهُ نَافِذٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2014"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2014"
+    },
+    {
+     "hukum": "Shahih (diriwayatkan al-Bukhari)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2014"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2015",
+   "kitab": "tirmidhi",
+   "nomor": 2015,
+   "nomor_kutip": 2015,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في خلق النبي صلى الله عليه وسلم",
+   "arab": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ الضُّبَعِيُّ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ خَدَمْتُ النَّبِيَّ صلى الله عليه وسلم عَشْرَ سِنِينَ فَمَا قَالَ لِي أُفٍّ قَطُّ وَمَا قَالَ لِشَيْءٍ صَنَعْتُهُ لِمَ صَنَعْتَهُ وَلاَ لِشَيْءٍ تَرَكْتُهُ لِمَ تَرَكْتَهُ وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنْ أَحْسَنِ النَّاسِ خُلُقًا وَلاَ مَسِسْتُ خَزًّا قَطُّ وَلاَ حَرِيرًا وَلاَ شَيْئًا كَانَ أَلْيَنَ مِنْ كَفِّ رَسُولِ اللَّهِ صلى الله عليه وسلم وَلاَ شَمَمْتُ مِسْكًا قَطُّ وَلاَ عِطْرًا كَانَ أَطْيَبَ مِنْ عَرَقِ النَّبِيِّ صلى الله عليه وسلم . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ عَائِشَةَ وَالْبَرَاءِ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2015"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2015"
+    },
+    {
+     "hukum": "Shahih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2015"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2016",
+   "kitab": "tirmidhi",
+   "nomor": 2016,
+   "nomor_kutip": 2016,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في خلق النبي صلى الله عليه وسلم",
+   "arab": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا أَبُو دَاوُدَ، قَالَ أَنْبَأَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، قَالَ سَمِعْتُ أَبَا عَبْدِ اللَّهِ الْجَدَلِيَّ، يَقُولُ سَأَلْتُ عَائِشَةَ عَنْ خُلُقِ، رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَتْ لَمْ يَكُنْ فَاحِشًا وَلاَ مُتَفَحِّشًا وَلاَ صَخَّابًا فِي الأَسْوَاقِ وَلاَ يَجْزِي بِالسَّيِّئَةِ السَّيِّئَةَ وَلَكِنْ يَعْفُو وَيَصْفَحُ . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ . وَأَبُو عَبْدِ اللَّهِ الْجَدَلِيُّ اسْمُهُ عَبْدُ بْنُ عَبْدٍ وَيُقَالُ عَبْدُ الرَّحْمَنِ بْنُ عَبْدٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2016"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2016"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2016"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2017",
+   "kitab": "tirmidhi",
+   "nomor": 2017,
+   "nomor_kutip": 2017,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في حسن العهد",
+   "arab": "حَدَّثَنَا أَبُو هِشَامٍ الرِّفَاعِيُّ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ مَا غِرْتُ عَلَى أَحَدٍ مِنْ أَزْوَاجِ النَّبِيِّ صلى الله عليه وسلم مَا غِرْتُ عَلَى خَدِيجَةَ وَمَا بِي أَنْ أَكُونَ أَدْرَكْتُهَا وَمَا ذَاكَ إِلاَّ لِكَثْرَةِ ذِكْرِ رَسُولِ اللَّهِ صلى الله عليه وسلم لَهَا وَإِنْ كَانَ لَيَذْبَحُ الشَّاةَ فَيَتَتَبَّعُ بِهَا صَدَائِقَ خَدِيجَةَ فَيُهْدِيهَا لَهُنَّ . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2017"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2017"
+    },
+    {
+     "hukum": "Shahih, mutafaq ‘alaih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2017"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2018",
+   "kitab": "tirmidhi",
+   "nomor": 2018,
+   "nomor_kutip": 2018,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في معالي الأخلاق",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ الْحَسَنِ بْنِ خِرَاشٍ الْبَغْدَادِيُّ، حَدَّثَنَا حَبَّانُ بْنُ هِلاَلٍ، حَدَّثَنَا مُبَارَكُ بْنُ فَضَالَةَ، حَدَّثَنِي عَبْدُ رَبِّهِ بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" إِنَّ مِنْ أَحَبِّكُمْ إِلَىَّ وَأَقْرَبِكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ أَحَاسِنَكُمْ أَخْلاَقًا وَإِنَّ أَبْغَضَكُمْ إِلَىَّ وَأَبْعَدَكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ الثَّرْثَارُونَ وَالْمُتَشَدِّقُونَ وَالْمُتَفَيْهِقُونَ \" . قَالُوا يَا رَسُولَ اللَّهِ قَدْ عَلِمْنَا الثَّرْثَارُونَ وَالْمُتَشَدِّقُونَ فَمَا الْمُتَفَيْهِقُونَ قَالَ \" الْمُتَكَبِّرُونَ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ أَبِي هُرَيْرَةَ . وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ . وَرَوَى بَعْضُهُمْ هَذَا الْحَدِيثَ عَنِ الْمُبَارَكِ بْنِ فَضَالَةَ عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ عَنْ جَابِرٍ عَنِ النَّبِيِّ صلى الله عليه وسلم وَلَمْ يَذْكُرْ فِيهِ عَنْ عَبْدِ رَبِّهِ بْنِ سَعِيدٍ وَهَذَا أَصَحُّ . وَالثَّرْثَارُ هُوَ الْكَثِيرُ الْكَلاَمِ وَالْمُتَشَدِّقُ الَّذِي يَتَطَاوَلُ عَلَى النَّاسِ فِي الْكَلاَمِ وَيَبْذُو عَلَيْهِمْ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib dari jalan ini; sebagian meriwayatkan hadis ini dari al-Mubarak ibn Fadhalah dari Muhammad ibn al-Munkadir dari Jabir dari Nabi shallallahu 'alaihi wasallam tanpa menyebut 'Abdu Rabbih ibn Sa'id di dalamnya, dan ini lebih shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2018"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2018"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2018"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2019",
+   "kitab": "tirmidhi",
+   "nomor": 2019,
+   "nomor_kutip": 2019,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في اللعن والطعن",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ، عَنْ كَثِيرِ بْنِ زَيْدٍ، عَنْ سَالِمٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم \" لاَ يَكُونُ الْمُؤْمِنُ لَعَّانًا \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ . وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ . وَرَوَى بَعْضُهُمْ بِهَذَا الإِسْنَادِ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" لاَ يَنْبَغِي لِلْمُؤْمِنِ أَنْ يَكُونَ لَعَّانًا \" . وَهَذَا الْحَدِيثُ مُفَسِّرٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; sebagian meriwayatkan dengan sanad ini dari Nabi shallallahu 'alaihi wasallam dengan lafaz 'tidak patut seorang mukmin menjadi banyak melaknat', dan hadis ini penjelas",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2019"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2019"
+    },
+    {
+     "hukum": "Sanadnya Hasan; diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2019"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2020",
+   "kitab": "tirmidhi",
+   "nomor": 2020,
+   "nomor_kutip": 2020,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في كثرة الغضب",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ جَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم قَالَ عَلِّمْنِي شَيْئًا وَلاَ تُكْثِرْ عَلَىَّ لَعَلِّي أَعِيهِ . قَالَ \" لاَ تَغْضَبْ \" . فَرَدَّدَ ذَلِكَ مِرَارًا كُلُّ ذَلِكَ يَقُولُ \" لاَ تَغْضَبْ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ أَبِي سَعِيدٍ وَسُلَيْمَانَ بْنِ صُرَدٍ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ . وَأَبُو حَصِينٍ اسْمُهُ عُثْمَانُ بْنُ عَاصِمٍ الأَسَدِيُّ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih gharib dari jalan ini",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2020"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2020"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2021",
+   "kitab": "tirmidhi",
+   "nomor": 2021,
+   "nomor_kutip": 2021,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب في كظم الغيظ",
+   "arab": "حَدَّثَنَا عَبَّاسٌ الدُّورِيُّ، وَغَيْرُ، وَاحِدٍ، قَالُوا حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يَزِيدَ الْمُقْرِئُ، حَدَّثَنَا سَعِيدُ بْنُ أَبِي أَيُّوبَ، حَدَّثَنِي أَبُو مَرْحُومٍ عَبْدُ الرَّحِيمِ بْنُ مَيْمُونٍ، عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ الْجُهَنِيِّ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" مَنْ كَظَمَ غَيْظًا وَهُوَ يَسْتَطِيعُ أَنْ يُنَفِّذَهُ دَعَاهُ اللَّهُ يَوْمَ الْقِيَامَةِ عَلَى رُءُوسِ الْخَلاَئِقِ حَتَّى يُخَيِّرَهُ فِي أَىِّ الْحُورِ شَاءَ \" . قَالَ هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2021"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2021"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2022",
+   "kitab": "tirmidhi",
+   "nomor": 2022,
+   "nomor_kutip": 2022,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في إجلال الكبير",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا يَزِيدُ بْنُ بَيَانٍ الْعُقَيْلِيُّ، حَدَّثَنَا أَبُو الرَّحَّالِ الأَنْصَارِيُّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَا أَكْرَمَ شَابٌّ شَيْخًا لِسِنِّهِ إِلاَّ قَيَّضَ اللَّهُ لَهُ مَنْ يُكْرِمُهُ عِنْدَ سِنِّهِ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ هَذَا الشَّيْخِ يَزِيدَ بْنِ بَيَانٍ وَأَبُو الرِّجَالِ الأَنْصَارِيُّ آخَرُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Gharib (bukan keputusan dhaif); tidak kami ketahui kecuali dari hadis syaikh ini, Yazid ibn Bayan, dan Abu ar-Rijal al-Anshari adalah orang lain",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2022"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/gIzdEF3j?osoul=1"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2023",
+   "kitab": "tirmidhi",
+   "nomor": 2023,
+   "nomor_kutip": 2023,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المتهاجرين",
+   "arab": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" تُفَتَّحُ أَبْوَابُ الْجَنَّةِ يَوْمَ الاِثْنَيْنِ وَالْخَمِيسِ فَيُغْفَرُ فِيهِمَا لِمَنْ لاَ يُشْرِكُ بِاللَّهِ شَيْئًا إِلاَّ الْمُهْتَجِرَيْنِ يُقَالُ رُدُّوا هَذَيْنِ حَتَّى يَصْطَلِحَا \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ . وَيُرْوَى فِي بَعْضِ الْحَدِيثِ \" ذَرُوا هَذَيْنِ حَتَّى يَصْطَلِحَا \" . قَالَ وَمَعْنَى قَوْلِهِ \" الْمُهْتَجِرَيْنِ \" . يَعْنِي الْمُتَصَارِمَيْنِ . - وَهَذَا مِثْلُ مَا رُوِيَ عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ قَالَ \" لاَ يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلاَثَةِ أَيَّامٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2023"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2023"
+    },
+    {
+     "hukum": "Shahih, mutafaq ‘alaih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2023"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2024",
+   "kitab": "tirmidhi",
+   "nomor": 2024,
+   "nomor_kutip": 2024,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الصبر",
+   "arab": "حَدَّثَنَا الأَنْصَارِيُّ، حَدَّثَنَا مَعْنٌ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنِ الزُّهْرِيِّ، عَنْ عَطَاءِ بْنِ يَزِيدَ، عَنْ أَبِي سَعِيدٍ، أَنَّ نَاسًا، مِنَ الأَنْصَارِ سَأَلُوا النَّبِيَّ صلى الله عليه وسلم فَأَعْطَاهُمْ ثُمَّ سَأَلُوهُ فَأَعْطَاهُمْ ثُمَّ قَالَ \" مَا يَكُونُ عِنْدِي مِنْ خَيْرٍ فَلَنْ أَدَّخِرَهُ عَنْكُمْ وَمَنْ يَسْتَغْنِ يُغْنِهِ اللَّهُ وَمَنْ يَسْتَعْفِفْ يُعِفَّهُ اللَّهُ وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ وَمَا أُعْطِيَ أَحَدٌ شَيْئًا هُوَ خَيْرٌ وَأَوْسَعُ مِنَ الصَّبْرِ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ أَنَسٍ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ . وَقَدْ رُوِيَ عَنْ مَالِكٍ هَذَا الْحَدِيثُ \" فَلَنْ أَذْخَرَهُ عَنْكُمْ \" . وَالْمَعْنَى فِيهِ وَاحِدٌ يَقُولُ لَنْ أَحْبِسَهُ عَنْكُمْ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2024"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2024"
+    },
+    {
+     "hukum": "Shahih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2024"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2025",
+   "kitab": "tirmidhi",
+   "nomor": 2025,
+   "nomor_kutip": 2025,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في ذي الوجهين",
+   "arab": "حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" إِنَّ مِنْ شَرِّ النَّاسِ عِنْدَ اللَّهِ يَوْمَ الْقِيَامَةِ ذَا الْوَجْهَيْنِ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ أَنَسٍ وَعَمَّارٍ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2025"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2025"
+    },
+    {
+     "hukum": "Shahih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2025"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2026",
+   "kitab": "tirmidhi",
+   "nomor": 2026,
+   "nomor_kutip": 2026,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في النمام",
+   "arab": "حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ هَمَّامِ بْنِ الْحَارِثِ، قَالَ مَرَّ رَجُلٌ عَلَى حُذَيْفَةَ بْنِ الْيَمَانِ فَقِيلَ لَهُ إِنَّ هَذَا يُبَلِّغُ الأُمَرَاءَ الْحَدِيثَ عَنِ النَّاسِ . فَقَالَ حُذَيْفَةُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" لاَ يَدْخُلُ الْجَنَّةَ قَتَّاتٌ \" . قَالَ سُفْيَانُ وَالْقَتَّاتُ النَّمَّامُ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2026"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2026"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2027",
+   "kitab": "tirmidhi",
+   "nomor": 2027,
+   "nomor_kutip": 2027,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في العي",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنْ أَبِي غَسَّانَ، مُحَمَّدِ بْنِ مُطَرِّفٍ عَنْ حَسَّانَ بْنِ عَطِيَّةَ، عَنْ أَبِي أُمَامَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" الْحَيَاءُ وَالْعِيُّ شُعْبَتَانِ مِنَ الإِيمَانِ وَالْبَذَاءُ وَالْبَيَانُ شُعْبَتَانِ مِنَ النِّفَاقِ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ إِنَّمَا نَعْرِفُهُ مِنْ حَدِيثِ أَبِي غَسَّانَ مُحَمَّدِ بْنِ مُطَرِّفٍ . قَالَ وَالْعِيُّ قِلَّةُ الْكَلاَمِ وَالْبَذَاءُ هُوَ الْفُحْشُ فِي الْكَلاَمِ وَالْبَيَانُ هُوَ كَثْرَةُ الْكَلاَمِ مِثْلُ هَؤُلاَءِ الْخُطَبَاءِ الَّذِينَ يَخْطُبُونَ فَيُوَسِّعُونَ فِي الْكَلاَمِ وَيَتَفَصَّحُونَ فِيهِ مِنْ مَدْحِ النَّاسِ فِيمَا لاَ يُرْضِي اللَّهَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; kami hanya mengetahuinya dari hadis Abu Ghassan Muhammad ibn Mutharrif",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2027"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2027"
+    },
+    {
+     "hukum": "Shahih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2027"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2028",
+   "kitab": "tirmidhi",
+   "nomor": 2028,
+   "nomor_kutip": 2028,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في إن من البيان سحرا",
+   "arab": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنِ ابْنِ عُمَرَ، أَنَّ رَجُلَيْنِ، قَدِمَا فِي زَمَانِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَخَطَبَا فَعَجِبَ النَّاسُ مِنْ كَلاَمِهِمَا فَالْتَفَتَ إِلَيْنَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَقَالَ \" إِنَّ مِنَ الْبَيَانِ سِحْرًا \" أَوْ \" إِنَّ بَعْضَ الْبَيَانِ سِحْرٌ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ عَمَّارٍ وَابْنِ مَسْعُودٍ وَعَبْدِ اللَّهِ بْنِ الشِّخِّيرِ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2028"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2028"
+    },
+    {
+     "hukum": "Sanadnya Shahih; diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2028"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2029",
+   "kitab": "tirmidhi",
+   "nomor": 2029,
+   "nomor_kutip": 2029,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في التواضع",
+   "arab": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ وَمَا زَادَ اللَّهُ رَجُلاً بِعَفْوٍ إِلاَّ عِزًّا وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلاَّ رَفَعَهُ اللَّهُ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ وَابْنِ عَبَّاسٍ وَأَبِي كَبْشَةَ الأَنْمَارِيِّ وَاسْمُهُ عُمَرُ بْنُ سَعْدٍ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2029"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2029"
+    },
+    {
+     "hukum": "Shahih, mutafaq ‘alaih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2029"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2030",
+   "kitab": "tirmidhi",
+   "nomor": 2030,
+   "nomor_kutip": 2030,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في الظلم",
+   "arab": "حَدَّثَنَا عَبَّاسٌ الْعَنْبَرِيُّ، حَدَّثَنَا أَبُو دَاوُدَ الطَّيَالِسِيُّ، عَنْ عَبْدِ الْعَزِيزِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي سَلَمَةَ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" الظُّلْمُ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو وَعَائِشَةَ وَأَبِي مُوسَى وَأَبِي هُرَيْرَةَ وَجَابِرٍ . وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ حَدِيثِ ابْنِ عُمَرَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib dari hadis Ibnu 'Umar",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2030"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2030"
+    },
+    {
+     "hukum": "Shahih, mutafaq ‘alaih (diriwayatkan al-Bukhari dan Muslim)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2030"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2031",
+   "kitab": "tirmidhi",
+   "nomor": 2031,
+   "nomor_kutip": 2031,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في ترك العيب للنعمة",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدٍ، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ سُفْيَانَ، عَنِ الأَعْمَشِ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ مَا عَابَ رَسُولُ اللَّهِ صلى الله عليه وسلم طَعَامًا قَطُّ كَانَ إِذَا اشْتَهَاهُ أَكَلَهُ وَإِلاَّ تَرَكَهُ . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ . وَأَبُو حَازِمٍ هُوَ الأَشْجَعِيُّ الْكُوفِيُّ وَاسْمُهُ سَلْمَانُ مَوْلَى عَزَّةَ الأَشْجَعِيَّةِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2031"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2031"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2031"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2032",
+   "kitab": "tirmidhi",
+   "nomor": 2032,
+   "nomor_kutip": 2032,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في تعظيم المؤمن",
+   "arab": "حَدَّثَنَا يَحْيَى بْنُ أَكْثَمَ، وَالْجَارُودُ بْنُ مُعَاذٍ، قَالاَ حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، حَدَّثَنَا الْحُسَيْنُ بْنُ وَاقِدٍ، عَنْ أَوْفَى بْنِ دَلْهَمٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ صَعِدَ رَسُولُ اللَّهِ صلى الله عليه وسلم الْمِنْبَرَ فَنَادَى بِصَوْتٍ رَفِيعٍ فَقَالَ \" يَا مَعْشَرَ مَنْ قَدْ أَسْلَمَ بِلِسَانِهِ وَلَمْ يُفْضِ الإِيمَانُ إِلَى قَلْبِهِ لاَ تُؤْذُوا الْمُسْلِمِينَ وَلاَ تُعَيِّرُوهُمْ وَلاَ تَتَّبِعُوا عَوْرَاتِهِمْ فَإِنَّهُ مَنْ تَتَبَّعَ عَوْرَةَ أَخِيهِ الْمُسْلِمِ تَتَبَّعَ اللَّهُ عَوْرَتَهُ وَمَنْ تَتَبَّعَ اللَّهُ عَوْرَتَهُ يَفْضَحْهُ وَلَوْ فِي جَوْفِ رَحْلِهِ \" قَالَ وَنَظَرَ ابْنُ عُمَرَ يَوْمًا إِلَى الْبَيْتِ أَوْ إِلَى الْكَعْبَةِ فَقَالَ مَا أَعْظَمَكِ وَأَعْظَمَ حُرْمَتَكِ وَالْمُؤْمِنُ أَعْظَمُ حُرْمَةً عِنْدَ اللَّهِ مِنْكِ . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ الْحُسَيْنِ بْنِ وَاقِدٍ . وَرَوَى إِسْحَاقُ بْنُ إِبْرَاهِيمَ السَّمَرْقَنْدِيُّ عَنْ حُسَيْنِ بْنِ وَاقِدٍ نَحْوَهُ وَرُوِيَ عَنْ أَبِي بَرْزَةَ الأَسْلَمِيِّ عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوُ هَذَا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; tidak kami ketahui kecuali dari hadis al-Husain ibn Waqid, Ishaq ibn Ibrahim as-Samarqandi meriwayatkan dari Husain ibn Waqid semisalnya, dan diriwayatkan dari Abu Barzah al-Aslami dari Nabi shallallahu 'alaihi wasallam semisal ini",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2032"
+    },
+    {
+     "hukum": "Hasan shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2032"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2033",
+   "kitab": "tirmidhi",
+   "nomor": 2033,
+   "nomor_kutip": 2033,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في التجارب",
+   "arab": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، عَنْ عَمْرِو بْنِ الْحَارِثِ، عَنْ دَرَّاجٍ، عَنْ أَبِي الْهَيْثَمِ، عَنْ أَبِي سَعِيدٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ حَلِيمَ إِلاَّ ذُو عَثْرَةٍ وَلاَ حَكِيمَ إِلاَّ ذُو تَجْرِبَةٍ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; tidak kami ketahui kecuali dari jalan ini",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2033"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/LBYYKIW3?sims=1"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2033"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2034",
+   "kitab": "tirmidhi",
+   "nomor": 2034,
+   "nomor_kutip": 2034,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المتشبع بما لم يعطه",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، أَخْبَرَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ عُمَارَةَ بْنِ غَزِيَّةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" مَنْ أُعْطِيَ عَطَاءً فَوَجَدَ فَلْيَجْزِ بِهِ وَمَنْ لَمْ يَجِدْ فَلْيُثْنِ فَإِنَّ مَنْ أَثْنَى فَقَدْ شَكَرَ وَمَنْ كَتَمَ فَقَدْ كَفَرَ وَمَنْ تَحَلَّى بِمَا لَمْ يُعْطَهُ كَانَ كَلاَبِسِ ثَوْبَىْ زُورٍ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ وَفِي الْبَابِ عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ وَعَائِشَةَ . وَمَعْنَى قَوْلِهِ \" وَمَنْ كَتَمَ فَقَدْ كَفَرَ \" . يَقُولُ قَدْ كَفَرَ تِلْكَ النِّعْمَةَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2034"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2034"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2034"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2035",
+   "kitab": "tirmidhi",
+   "nomor": 2035,
+   "nomor_kutip": 2035,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 27,
+   "bab": "باب ما جاء في المتشبع بما لم يعطه",
+   "arab": "حَدَّثَنَا الْحُسَيْنُ بْنُ الْحَسَنِ الْمَرْوَزِيُّ، بِمَكَّةَ وَإِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ قَالاَ حَدَّثَنَا الأَحْوَصُ بْنُ جَوَّابٍ، عَنْ سُعَيْرِ بْنِ الْخِمْسِ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَنْ صُنِعَ إِلَيْهِ مَعْرُوفٌ فَقَالَ لِفَاعِلِهِ جَزَاكَ اللَّهُ خَيْرًا فَقَدْ أَبْلَغَ فِي الثَّنَاءِ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ جَيِّدٌ غَرِيبٌ لاَ نَعْرِفُهُ مِنْ حَدِيثِ أُسَامَةَ بْنِ زَيْدٍ إِلاَّ مِنْ هَذَا الْوَجْهِ . وَقَدْ رُوِيَ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم بِمِثْلِهِ وَسَأَلْتُ مُحَمَّدًا فَلَمْ يَعْرِفْهُ . حَدَّثَنِي عَبْدُ الرَّحِيمِ بْنُ حَازِمٍ الْبَلْخِيُّ قَالَ سَمِعْتُ الْمَكِّيَّ بْنَ إِبْرَاهِيمَ يَقُولُ كُنَّا عِنْدَ ابْنِ جُرَيْجٍ الْمَكِّيِّ فَجَاءَ سَائِلٌ فَسَأَلَهُ فَقَالَ ابْنُ جُرَيْجٍ لِخَازِنِهِ أَعْطِهِ دِينَارًا . فَقَالَ مَا عِنْدِي إِلاَّ دِينَارٌ إِنْ أَعْطَيْتُهُ لَجُعْتَ وَعِيَالَكَ . قَالَ فَغَضِبَ وَقَالَ أَعْطِهِ . قَالَ الْمَكِّيُّ فَنَحْنُ عِنْدَ ابْنِ جُرَيْجٍ إِذْ جَاءَهُ رَجُلٌ بِكِتَابٍ وَصُرَّةٍ وَقَدْ بَعَثَ إِلَيْهِ بَعْضُ إِخْوَانِهِ وَفِي الْكِتَابِ إِنِّي قَدْ بَعَثْتُ خَمْسِينَ دِينَارًا . قَالَ فَحَلَّ ابْنُ جُرَيْجٍ الصُّرَّةَ فَعَدَّهَا فَإِذَا هِيَ أَحَدٌ وَخَمْسُونَ دِينَارًا . قَالَ فَقَالَ ابْنُ جُرَيْجٍ لِخَازِنِهِ قَدْ أَعْطَيْتَ وَاحِدًا فَرَدَّهُ اللَّهُ عَلَيْكَ وَزَادَكَ خَمْسِينَ دِينَارًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan jayyid gharib; tidak kami ketahui dari hadis Usamah ibn Zaid kecuali dari jalan ini, telah diriwayatkan dari Abu Hurairah dari Nabi shallallahu 'alaihi wasallam semisalnya, dan aku bertanya kepada Muhammad (al-Bukhari) lalu ia tidak mengetahuinya",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2035"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2035"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2035"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2036",
+   "kitab": "tirmidhi",
+   "nomor": 2036,
+   "nomor_kutip": 2036,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 28,
+   "bab": "باب ما جاء في الحمية",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، قال حَدَّثَنَا إِسْحَاقُ بْنُ مُحَمَّدٍ الْفَرْوِيُّ، قال حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ عُمَارَةَ بْنِ غَزِيَّةَ، عَنْ عَاصِمِ بْنِ عُمَرَ بْنِ قَتَادَةَ، عَنْ مَحْمُودِ بْنِ لَبِيدٍ، عَنْ قَتَادَةَ بْنِ النُّعْمَانِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" إِذَا أَحَبَّ اللَّهُ عَبْدًا حَمَاهُ الدُّنْيَا كَمَا يَظَلُّ أَحَدُكُمْ يَحْمِي سَقِيمَهُ الْمَاءَ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنْ صُهَيْبٍ وَأُمِّ الْمُنْذِرِ . وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ . وَقَدْ رُوِيَ هَذَا الْحَدِيثُ عَنْ مَحْمُودِ بْنِ لَبِيدٍ عَنِ النَّبِيِّ صلى الله عليه وسلم مُرْسَلاً . حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، قال أَخْبَرَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ عَمْرِو بْنِ أَبِي عَمْرٍو، عَنْ عَاصِمِ بْنِ عُمَرَ بْنِ قَتَادَةَ، عَنْ مَحْمُودِ بْنِ لَبِيدٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ وَلَمْ يَذْكُرْ فِيهِ عَنْ قَتَادَةَ بْنِ النُّعْمَانِ . قَالَ أَبُو عِيسَى وَقَتَادَةُ بْنُ النُّعْمَانِ الظَّفَرِيُّ هُوَ أَخُو أَبِي سَعِيدٍ الْخُدْرِيِّ لأُمِّهِ وَمَحْمُودُ بْنُ لَبِيدٍ قَدْ أَدْرَكَ النَّبِيَّ صلى الله عليه وسلم وَرَآهُ وَهُوَ غُلاَمٌ صَغِيرٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; hadis ini telah diriwayatkan dari Mahmud ibn Labid dari Nabi shallallahu 'alaihi wasallam secara mursal (jalan kedua tanpa Qatadah ibn an-Nu'man)",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2036"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2036"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2037",
+   "kitab": "tirmidhi",
+   "nomor": 2037,
+   "nomor_kutip": 2037,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 28,
+   "bab": "باب ما جاء في الحمية",
+   "arab": "حَدَّثَنَا عَبَّاسُ بْنُ مُحَمَّدٍ الدُّورِيُّ، قال حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ، قال حَدَّثَنَا فُلَيْحُ بْنُ سُلَيْمَانَ، عَنْ عُثْمَانَ بْنِ عَبْدِ الرَّحْمَنِ التَّيْمِيِّ، عَنْ يَعْقُوبَ بْنِ أَبِي يَعْقُوبَ، عَنْ أُمِّ الْمُنْذِرِ، قَالَتْ دَخَلَ عَلَىَّ رَسُولُ اللَّهِ صلى الله عليه وسلم وَمَعَهُ عَلِيٌّ وَلَنَا دَوَالٍ مُعَلَّقَةٌ قَالَتْ فَجَعَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَأْكُلُ وَعَلِيٌّ مَعَهُ يَأْكُلُ . فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لِعَلِيٍّ \" مَهْ مَهْ يَا عَلِيُّ فَإِنَّكَ نَاقِهٌ \" . قَالَ فَجَلَسَ عَلِيٌّ وَالنَّبِيُّ صلى الله عليه وسلم يَأْكُلُ . قَالَتْ فَجَعَلْتُ لَهُمْ سِلْقًا وَشَعِيرًا فَقَالَ النَّبِيُّ صلى الله عليه وسلم \" يَا عَلِيُّ مِنْ هَذَا فَأَصِبْ فَإِنَّهُ أَوْفَقُ لَكَ \" . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ فُلَيْحٍ . وَيُرْوَى عَنْ فُلَيْحٍ عَنْ أَيُّوبَ بْنِ عَبْدِ الرَّحْمَنِ . حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال حَدَّثَنَا أَبُو عَامِرٍ، وَأَبُو دَاوُدَ قَالاَ حَدَّثَنَا فُلَيْحُ بْنُ سُلَيْمَانَ، عَنْ أَيُّوبَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ يَعْقُوبَ، عَنْ أُمِّ الْمُنْذِرِ الأَنْصَارِيَّةِ، فِي حَدِيثِهِ قَالَتْ دَخَلَ عَلَيْنَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَذَكَرَ نَحْوَ حَدِيثِ يُونُسَ بْنِ مُحَمَّدٍ إِلاَّ أَنَّهُ قَالَ \" أَنْفَعُ لَكَ \" . وَقَالَ مُحَمَّدُ بْنُ بَشَّارٍ وَحَدَّثَنِيهِ أَيُّوبُ بْنُ عَبْدِ الرَّحْمَنِ . هَذَا حَدِيثٌ جَيِّدٌ غَرِيبٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan gharib; tidak kami ketahui kecuali dari hadis Fulaih, dan diriwayatkan dari Fulaih dari Ayyub ibn 'Abdurrahman — hadis jalan kedua ini jayyid gharib",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2037"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan at-Tirmidzi no. 2037"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Jami' at-Tirmidzi tahqiq Zubair 'Ali Zai, entri no. 2037"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "tirmidhi:2038",
+   "kitab": "tirmidhi",
+   "nomor": 2038,
+   "nomor_kutip": 2038,
+   "penomoran": "Ahmad Syakir dkk.",
+   "kitab_ke": 28,
+   "bab": "باب ما جاء في الدواء والحث عليه",
+   "arab": "حَدَّثَنَا بِشْرُ بْنُ مُعَاذٍ الْعَقَدِيُّ، قال حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ زِيَادِ بْنِ عِلاَقَةَ، عَنْ أُسَامَةَ بْنِ شَرِيكٍ، قَالَ قَالَتِ الأَعْرَابُ يَا رَسُولَ اللَّهِ أَلاَ نَتَدَاوَى قَالَ \" نَعَمْ يَا عِبَادَ اللَّهِ تَدَاوَوْا فَإِنَّ اللَّهَ لَمْ يَضَعْ دَاءً إِلاَّ وَضَعَ لَهُ شِفَاءً أَوْ قَالَ دَوَاءً إِلاَّ دَاءً وَاحِدًا \" . قَالُوا يَا رَسُولَ اللَّهِ وَمَا هُوَ قَالَ \" الْهَرَمُ \" . قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنِ ابْنِ مَسْعُودٍ وَأَبِي هُرَيْرَةَ وَأَبِي خُزَامَةَ عَنْ أَبِيهِ وَابْنِ عَبَّاسٍ . وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "Jami' at-Tirmidzi no. 2038"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/PSArguNX?sims=1"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  }
+ ]
+}

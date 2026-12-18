@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hadis.schema.json",
+  "title": "Satu hadis — Al-Kutub as-Sittah, Markaz Inayah",
+  "type": "object",
+  "required": [
+    "id",
+    "kitab",
+    "nomor",
+    "nomor_kutip",
+    "penomoran",
+    "arab",
+    "terjemah",
+    "terjemah_status",
+    "versi"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(bukhari|muslim|abudawud|tirmidhi|nasai|ibnmajah):[0-9]+(\\.[0-9]+)?$",
+      "description": "kitab:nomor, mis. bukhari:1 atau muslim:866.01"
+    },
+    "kitab": {
+      "enum": [
+        "bukhari",
+        "muslim",
+        "abudawud",
+        "tirmidhi",
+        "nasai",
+        "ibnmajah"
+      ]
+    },
+    "nomor": {
+      "type": "number",
+      "description": "Nomor menurut penomoran baku; pecahan = riwayat ke-n di bawah nomor induk"
+    },
+    "nomor_kutip": {
+      "type": "integer",
+      "description": "Nomor yang ditulis saat mengutip ke pembaca (tanpa pecahan)"
+    },
+    "penomoran": {
+      "type": "string",
+      "description": "Nama cetakan yang menjadi dasar nomor"
+    },
+    "kitab_ke": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Urutan kitab (bagian besar) di dalam karya"
+    },
+    "bab": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Judul bab; null karena data bab belum tersedia"
+    },
+    "arab": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Teks Arab berharakat; null bila kosong di sumber (tidak dikarang)"
+    },
+    "terjemah": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Terjemahan Indonesia; null bila belum dirilis. Penanda catatan kaki = angka superskrip"
+    },
+    "catatan_kaki": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "no",
+          "isi"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "kata": {
+            "type": "string",
+            "description": "Kata di terjemahan yang diberi catatan"
+          },
+          "isi": {
+            "type": "string"
+          },
+          "kamus_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "id entri di kamus/gharib.json"
+          }
+        }
+      }
+    },
+    "ayat": {
+      "type": "array",
+      "description": "Ayat yang dikutip di dalam hadis (redaksi terjemah Kemenag RI)",
+      "items": {
+        "type": "object",
+        "required": [
+          "surah",
+          "ayat"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "surah": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 114
+          },
+          "ayat": {
+            "type": "string",
+            "pattern": "^[0-9]+(-[0-9]+)?$"
+          }
+        }
+      }
+    },
+    "derajat": {
+      "type": "array",
+      "description": "Hukum ulama yang disebut namanya; Markaz Inayah tidak menilai sendiri",
+      "items": {
+        "type": "object",
+        "required": [
+          "hukum",
+          "oleh"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "hukum": {
+            "type": "string"
+          },
+          "oleh": {
+            "type": "string"
+          },
+          "sumber": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "asal_terjemah": {
+      "enum": [
+        "koreksi",
+        "baru",
+        null
+      ],
+      "description": "baru = diterjemahkan langsung dari Arab; koreksi = terjemahan dasar yang dikoreksi; null bila belum ada terjemahan"
+    },
+    "versi": {
+      "type": "string",
+      "description": "Versi rilis tempat hadis ini terakhir berubah"
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri",
+      "description": "Halaman hadis di Maktabah markazinayah.com"
+    },
+    "terjemah_status": {
+      "enum": [
+        "final",
+        "menyusul"
+      ]
+    }
+  }
+}

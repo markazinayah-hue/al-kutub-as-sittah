@@ -1,0 +1,1642 @@
+{
+ "kitab": "ibnmajah",
+ "paket": "0068",
+ "versi": "1.1.0",
+ "hadis": [
+  {
+   "id": "ibnmajah:3351",
+   "kitab": "ibnmajah",
+   "nomor": 3351,
+   "nomor_kutip": 3351,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ الِاقْتِصَادِ فِي الْأَكْلِ، وَكَرَاهَةِ الشِّبَعِ",
+   "arab": "حَدَّثَنَا دَاوُدُ بْنُ سُلَيْمَانَ الْعَسْكَرِيُّ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا سَعِيدُ بْنُ مُحَمَّدٍ الثَّقَفِيُّ، عَنْ مُوسَى الْجُهَنِيِّ، عَنْ زَيْدِ بْنِ وَهْبٍ، عَنْ عَطِيَّةَ بْنِ عَامِرٍ الْجُهَنِيِّ، قَالَ سَمِعْتُ سَلْمَانَ، وَأُكْرِهَ، عَلَى طَعَامٍ يَأْكُلُهُ فَقَالَ حَسْبِي إِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ \" إِنَّ أَكْثَرَ النَّاسِ شِبَعًا فِي الدُّنْيَا أَطْوَلُهُمْ جُوعًا يَوْمَ الْقِيَامَةِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3351"
+    },
+    {
+     "hukum": "Sanadnya Sangat dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3351"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3351"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3352",
+   "kitab": "ibnmajah",
+   "nomor": 3352,
+   "nomor_kutip": 3352,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ مِنَ الْإِسْرَافِ، أَنْ تَأْكُلَ كُلَّ مَا اشْتَهَيْتَ",
+   "arab": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَسُوَيْدُ بْنُ سَعِيدٍ، وَيَحْيَى بْنُ عُثْمَانَ بْنِ سَعِيدِ بْنِ كَثِيرِ بْنِ دِينَارٍ الْحِمْصِيُّ، قَالُوا حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، حَدَّثَنَا يُوسُفُ بْنُ أَبِي كَثِيرٍ، عَنْ نُوحِ بْنِ ذَكْوَانَ، عَنِ الْحَسَنِ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" إِنَّ مِنَ السَّرَفِ أَنْ تَأْكُلَ كُلَّ مَا اشْتَهَيْتَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Maudhu' (palsu)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3352"
+    },
+    {
+     "hukum": "Sanadnya Sangat dhaif karena dhaifnya Baqiyyah bin al-Walid dan Nuh bin Dzakwan dan majhulnya Yusuf Ibnu Abu Katsir",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3352"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3352"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3353",
+   "kitab": "ibnmajah",
+   "nomor": 3353,
+   "nomor_kutip": 3353,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ النَّهْيِ عَنْ إِلْقَاءِ الطَّعَامِ",
+   "arab": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُحَمَّدِ بْنِ يُوسُفَ الْفِرْيَابِيُّ، حَدَّثَنَا وَسَّاجُ بْنُ عُقْبَةَ بْنِ وَسَّاجٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُحَمَّدٍ الْمُوَقَّرِيُّ، حَدَّثَنَا الزُّهْرِيُّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ دَخَلَ النَّبِيُّ ـ صلى الله عليه وسلم ـ الْبَيْتَ فَرَأَى كِسْرَةً مُلْقَاةً فَأَخَذَهَا فَمَسَحَهَا ثُمَّ أَكَلَهَا وَقَالَ \" يَا عَائِشَةُ أَكْرِمِي كَرِيمَكِ فَإِنَّهَا مَا نَفَرَتْ عَنْ قَوْمٍ قَطُّ فَعَادَتْ إِلَيْهِمْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3353"
+    },
+    {
+     "hukum": "Sanadnya Sangat dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3353"
+    },
+    {
+     "hukum": "Sanadnya sangat dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3353"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3354",
+   "kitab": "ibnmajah",
+   "nomor": 3354,
+   "nomor_kutip": 3354,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ التَّعَوُّذِ مِنَ الْجُوعِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، حَدَّثَنَا هُرَيْمٌ، عَنْ لَيْثٍ، عَنْ كَعْبٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ \" اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْجُوعِ فَإِنَّهُ بِئْسَ الضَّجِيعُ وَأَعُوذُ بِكَ مِنَ الْخِيَانَةِ فَإِنَّهَا بِئْسَتِ الْبِطَانَةُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3354"
+    },
+    {
+     "hukum": "Sanadnya sangat dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3354"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3355",
+   "kitab": "ibnmajah",
+   "nomor": 3355,
+   "nomor_kutip": 3355,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ تَرْكِ الْعَشَاءِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الرَّقِّيُّ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ عَبْدِ السَّلاَمِ بْنِ عَبْدِ اللَّهِ بْنِ بَابَاهْ الْمَخْزُومِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَيْمُونٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" لاَ تَدَعُوا الْعَشَاءَ وَلَوْ بِكَفٍّ مِنْ تَمْرٍ فَإِنَّ تَرْكَهُ يُهْرِمُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sangat dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3355"
+    },
+    {
+     "hukum": "Khabar Batil",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3355"
+    },
+    {
+     "hukum": "Sanadnya sangat dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3355"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3356",
+   "kitab": "ibnmajah",
+   "nomor": 3356,
+   "nomor_kutip": 3356,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ الضِّيَافَةِ",
+   "arab": "حَدَّثَنَا جُبَارَةُ بْنُ الْمُغَلِّسِ، حَدَّثَنَا كَثِيرُ بْنُ سُلَيْمٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" الْخَيْرُ أَسْرَعُ إِلَى الْبَيْتِ الَّذِي يُغْشَى مِنَ الشَّفْرَةِ إِلَى سَنَامِ الْبَعِيرِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3356"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena dhaifnya Jubarah dan Katsir",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3356"
+    },
+    {
+     "hukum": "Sanadnya sangat dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3356"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3357",
+   "kitab": "ibnmajah",
+   "nomor": 3357,
+   "nomor_kutip": 3357,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ الضِّيَافَةِ",
+   "arab": "حَدَّثَنَا جُبَارَةُ بْنُ الْمُغَلِّسِ، حَدَّثَنَا الْمُحَارِبِيُّ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ نَهْشَلٍ، عَنِ الضَّحَّاكِ بْنِ مُزَاحِمٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" الْخَيْرُ أَسْرَعُ إِلَى الْبَيْتِ الَّذِي يُؤْكَلُ فِيهِ مِنَ الشَّفْرَةِ إِلَى سَنَامِ الْبَعِيرِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3357"
+    },
+    {
+     "hukum": "Sanadnya Sangat dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3357"
+    },
+    {
+     "hukum": "Sanadnya sangat dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3357"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3358",
+   "kitab": "ibnmajah",
+   "nomor": 3358,
+   "nomor_kutip": 3358,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ الضِّيَافَةِ",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا عُثْمَانُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ عَلِيِّ بْنِ عُرْوَةَ، عَنْ عَبْدِ الْمَلِكِ، عَنْ عَطَاءٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" إِنَّ مِنَ السُّنَّةِ أَنْ يَخْرُجَ الرَّجُلُ مَعَ ضَيْفِهِ إِلَى بَابِ الدَّارِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Maudhu' (palsu)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3358"
+    },
+    {
+     "hukum": "Maudhu' (palsu)",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3358"
+    },
+    {
+     "hukum": "Sanadnya maudhu' (palsu)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3358"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3359",
+   "kitab": "ibnmajah",
+   "nomor": 3359,
+   "nomor_kutip": 3359,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابٌ إِذَا رَأَى الضَّيْفُ مُنْكَرًا، رَجَعَ",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامٍ الدَّسْتَوَائِيِّ، عَنْ قَتَادَةَ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ عَلِيٍّ، قَالَ صَنَعْتُ طَعَامًا فَدَعَوْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَجَاءَ فَرَأَى فِي الْبَيْتِ تَصَاوِيرَ فَرَجَعَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3359"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3359"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3359"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3360",
+   "kitab": "ibnmajah",
+   "nomor": 3360,
+   "nomor_kutip": 3360,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابٌ إِذَا رَأَى الضَّيْفُ مُنْكَرًا، رَجَعَ",
+   "arab": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عَبْدِ اللَّهِ الْجَزَرِيُّ، حَدَّثَنَا عَفَّانُ بْنُ مُسْلِمٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، حَدَّثَنَا سَعِيدُ بْنُ جُمْهَانَ، حَدَّثَنَا سَفِينَةُ أَبُو عَبْدِ الرَّحْمَنِ، أَنَّ رَجُلاً، أَضَافَ عَلِيَّ بْنَ أَبِي طَالِبٍ فَصَنَعَ لَهُ طَعَامًا فَقَالَتْ فَاطِمَةُ لَوْ دَعَوْنَا النَّبِيَّ ـ صلى الله عليه وسلم ـ فَأَكَلَ مَعَنَا . فَدَعَوْهُ فَجَاءَ فَوَضَعَ يَدَهُ عَلَى عِضَادَتَىِ الْبَابِ فَرَأَى قِرَامًا فِي نَاحِيَةِ الْبَيْتِ فَرَجَعَ فَقَالَتْ فَاطِمَةُ لِعَلِيٍّ الْحَقْ فَقُلْ لَهُ مَا رَجَعَكَ يَا رَسُولَ اللَّهِ قَالَ \" إِنَّهُ لَيْسَ لِي أَنْ أَدْخُلَ بَيْتًا مُزَوَّقًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/tuMwwGWD"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3360"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3360"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3361",
+   "kitab": "ibnmajah",
+   "nomor": 3361,
+   "nomor_kutip": 3361,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ الْجَمْعِ بَيْنَ السَّمْنِ وَاللَّحْمِ",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا يَحْيَى بْنُ عَبْدِ الرَّحْمَنِ الأَرْحَبِيُّ، حَدَّثَنَا يُونُسُ بْنُ أَبِي الْيَعْفُورِ، عَنْ أَبِيهِ، عَنِ ابْنِ عُمَرَ، قَالَ دَخَلَ عَلَيْهِ عُمَرُ وَهُوَ عَلَى مَائِدَتِهِ فَأَوْسَعَ لَهُ عَنْ صَدْرِ الْمَجْلِسِ فَقَالَ بِسْمِ اللَّهِ . ثُمَّ ضَرَبَ بِيَدِهِ فَلَقِمَ لُقْمَةً ثُمَّ ثَنَّى بِأُخْرَى ثُمَّ قَالَ إِنِّي لأَجِدُ طَعْمَ دَسَمٍ مَا هُوَ بِدَسَمِ اللَّحْمِ . فَقَالَ عَبْدُ اللَّهِ يَا أَمِيرَ الْمُؤْمِنِينَ إِنِّي خَرَجْتُ إِلَى السُّوقِ أَطْلُبُ السَّمِينَ لأَشْتَرِيَهُ فَوَجَدْتُهُ غَالِيًا فَاشْتَرَيْتُ بِدِرْهَمٍ مِنَ الْمَهْزُولِ وَحَمَلْتُ عَلَيْهِ بِدِرْهَمٍ سَمْنًا فَأَرَدْتُ أَنْ يَتَرَدَّدَ عِيَالِي عَظْمًا عَظْمًا . فَقَالَ عُمَرُ مَا اجْتَمَعَا عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَطُّ إِلاَّ أَكَلَ أَحَدَهُمَا وَتَصَدَّقَ بِالآخَرِ . قَالَ عَبْدُ اللَّهِ خُذْ يَا أَمِيرَ الْمُؤْمِنِينَ فَلَنْ يَجْتَمِعَا عِنْدِي إِلاَّ فَعَلْتُ ذَلِكَ . قَالَ مَا كُنْتُ لأَفْعَلَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3361"
+    },
+    {
+     "hukum": "Sanadnya Dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3361"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3361"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3362",
+   "kitab": "ibnmajah",
+   "nomor": 3362,
+   "nomor_kutip": 3362,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ مَنْ طَبَخَ، فَلْيُكْثِرْ مَاءَهُ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عُثْمَانُ بْنُ عُمَرَ، حَدَّثَنَا أَبُو عَامِرٍ الْخَزَّازُ، عَنْ أَبِي عِمْرَانَ الْجَوْنِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ الصَّامِتِ، عَنْ أَبِي ذَرٍّ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ \" إِذَا عَمِلْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا وَاغْتَرِفْ لِجِيرَانِكَ مِنْهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3362"
+    },
+    {
+     "hukum": "Hadis Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3362"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3362"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3363",
+   "kitab": "ibnmajah",
+   "nomor": 3363,
+   "nomor_kutip": 3363,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ أَكْلِ الثُّومِ، وَالْبَصَلِ، وَالْكُرَّاثِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ الْغَطَفَانِيِّ، عَنْ مَعْدَانَ بْنِ أَبِي طَلْحَةَ الْيَعْمُرِيِّ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، قَامَ يَوْمَ الْجُمُعَةِ خَطِيبًا فَحَمِدَ اللَّهَ وَأَثْنَى عَلَيْهِ ثُمَّ قَالَ يَا أَيُّهَا النَّاسُ إِنَّكُمْ تَأْكُلُونَ شَجَرَتَيْنِ لاَ أُرَاهُمَا إِلاَّ خَبِيثَتَيْنِ هَذَا الثُّومُ وَهَذَا الْبَصَلُ وَلَقَدْ كُنْتُ أَرَى الرَّجُلَ عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ يُوجَدُ رِيحُهُ مِنْهُ فَيُؤْخَذُ بِيَدِهِ حَتَّى يُخْرَجَ بِهِ إِلَى الْبَقِيعِ فَمَنْ كَانَ آكِلَهُمَا لاَ بُدَّ فَلْيُمِتْهُمَا طَبْخًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3363"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3363"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3363"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3364",
+   "kitab": "ibnmajah",
+   "nomor": 3364,
+   "nomor_kutip": 3364,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ أَكْلِ الثُّومِ، وَالْبَصَلِ، وَالْكُرَّاثِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي يَزِيدَ، عَنْ أَبِيهِ، عَنْ أُمِّ أَيُّوبَ، قَالَتْ صَنَعْتُ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ طَعَامًا فِيهِ مِنْ بَعْضِ الْبُقُولِ فَلَمْ يَأْكُلْ وَقَالَ \" إِنِّي أَكْرَهُ أَنْ أُوذِيَ صَاحِبِي \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3364"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3364"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3364"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3365",
+   "kitab": "ibnmajah",
+   "nomor": 3365,
+   "nomor_kutip": 3365,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ أَكْلِ الثُّومِ، وَالْبَصَلِ، وَالْكُرَّاثِ",
+   "arab": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَنْبَأَنَا أَبُو شُرَيْحٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ نِمْرَانَ الْحَجْرِيِّ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّ نَفَرًا، أَتَوُا النَّبِيَّ ـ صلى الله عليه وسلم ـ فَوَجَدَ مِنْهُمْ رِيحَ الْكُرَّاثِ فَقَالَ \" أَلَمْ أَكُنْ نَهَيْتُكُمْ عَنْ أَكْلِ هَذِهِ الشَّجَرَةِ إِنَّ الْمَلاَئِكَةَ تَتَأَذَّى مِمَّا يَتَأَذَّى مِنْهُ الإِنْسَانُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3365"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3365"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3366",
+   "kitab": "ibnmajah",
+   "nomor": 3366,
+   "nomor_kutip": 3366,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ أَكْلِ الثُّومِ، وَالْبَصَلِ، وَالْكُرَّاثِ",
+   "arab": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي ابْنُ لَهِيعَةَ، عَنْ عُثْمَانَ بْنِ نُعَيْمٍ، عَنِ الْمُغِيرَةِ بْنِ نَهِيكٍ، عَنْ دُخَيْنٍ الْحَجْرِيِّ، أَنَّهُ سَمِعَ عُقْبَةَ بْنَ عَامِرٍ الْجُهَنِيَّ، يَقُولُ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ لأَصْحَابِهِ \" لاَ تَأْكُلُوا الْبَصَلَ \" . ثُمَّ قَالَ كَلِمَةً خَفِيَّةً \" النِّيءَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, kecuali bagian ucapan \"kemudian beliau berkata\" (kemudian berkata)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3366"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena majhulnya 'Utsman bin Nu'aim dan al-Mughirah bin Nahik",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3366"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3366"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3367",
+   "kitab": "ibnmajah",
+   "nomor": 3367,
+   "nomor_kutip": 3367,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ أَكْلِ الْجُبْنِ وَالسَّمْنِ",
+   "arab": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُوسَى السُّدِّيُّ، حَدَّثَنَا سَيْفُ بْنُ هَارُونَ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ سَلْمَانَ الْفَارِسِيِّ، قَالَ سُئِلَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنِ السَّمْنِ وَالْجُبْنِ وَالْفِرَاءِ قَالَ \" الْحَلاَلُ مَا أَحَلَّ اللَّهُ فِي كِتَابِهِ وَالْحَرَامُ مَا حَرَّمَ اللَّهُ فِي كِتَابِهِ وَمَا سَكَتَ عَنْهُ فَهُوَ مِمَّا عَفَا عَنْهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3367"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3367"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3368",
+   "kitab": "ibnmajah",
+   "nomor": 3368,
+   "nomor_kutip": 3368,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ أَكْلِ الثِّمَارِ",
+   "arab": "حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ بْنِ سَعِيدِ بْنِ كَثِيرِ بْنِ دِينَارٍ الْحِمْصِيُّ، حَدَّثَنَا أَبِي، حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ عِرْقٍ، عَنْ أَبِيهِ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، قَالَ أُهْدِيَ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ عِنَبٌ مِنَ الطَّائِفِ فَدَعَانِي فَقَالَ \" خُذْ هَذَا الْعُنْقُودَ فَأَبْلِغْهُ أُمَّكَ \" . فَأَكَلْتُهُ قَبْلَ أَنْ أُبْلِغَهُ إِيَّاهَا فَلَمَّا كَانَ بَعْدَ لَيَالٍ قَالَ لِي \" مَا فَعَلَ الْعُنْقُودُ هَلْ أَبْلَغْتَهُ أُمَّكَ \" . قُلْتُ لاَ . قَالَ فَسَمَّانِي غُدَرَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3368"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena majhulnya Abdurrahman bin 'Irq",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3368"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3368"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3369",
+   "kitab": "ibnmajah",
+   "nomor": 3369,
+   "nomor_kutip": 3369,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ أَكْلِ الثِّمَارِ",
+   "arab": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُحَمَّدٍ الطَّلْحِيُّ، حَدَّثَنَا نُقَيْبُ بْنُ حَاجِبٍ، عَنْ أَبِي سَعِيدٍ، عَنْ عَبْدِ الْمَلِكِ الزُّبَيْرِيِّ، عَنْ طَلْحَةَ، قَالَ دَخَلْتُ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ وَبِيَدِهِ سَفَرْجَلَةٌ فَقَالَ \" دُونَكَهَا يَا طَلْحَةُ فَإِنَّهَا تُجِمُّ الْفُؤَادَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3369"
+    },
+    {
+     "hukum": "Sanadnya Sangat dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3369"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3369"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3370",
+   "kitab": "ibnmajah",
+   "nomor": 3370,
+   "nomor_kutip": 3370,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 29,
+   "bab": "بَابُ النَّهْيِ عَنِ الْأَكْلِ، مُنْبَطِحًا",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا كَثِيرُ بْنُ هِشَامٍ، حَدَّثَنَا جَعْفَرُ بْنُ بُرْقَانَ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ يَأْكُلَ الرَّجُلُ وَهُوَ مُنْبَطِحٌ عَلَى وَجْهِهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3370"
+    },
+    {
+     "hukum": "Sanadnya Dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3370"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3370"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3371",
+   "kitab": "ibnmajah",
+   "nomor": 3371,
+   "nomor_kutip": 3371,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ الْخَمْرُ، مِفْتَاحُ كُلِّ شَرٍّ",
+   "arab": "حَدَّثَنَا الْحُسَيْنُ بْنُ الْحَسَنِ الْمَرْوَزِيُّ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، ح وَحَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ، حَدَّثَنَا عَبْدُ الْوَهَّابِ، جَمِيعًا عَنْ رَاشِدٍ أَبِي مُحَمَّدٍ الْحِمَّانِيِّ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أُمِّ الدَّرْدَاءِ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ أَوْصَانِي خَلِيلِي ـ صلى الله عليه وسلم ـ \" لاَ تَشْرَبِ الْخَمْرَ فَإِنَّهَا مِفْتَاحُ كُلِّ شَرٍّ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3371"
+    },
+    {
+     "hukum": "Hasan li ghairihi; sanad ini Dhaif karena dhaifnya Syahr bin Hausyab",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3371"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3371"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3372",
+   "kitab": "ibnmajah",
+   "nomor": 3372,
+   "nomor_kutip": 3372,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ الْخَمْرُ، مِفْتَاحُ كُلِّ شَرٍّ",
+   "arab": "حَدَّثَنَا الْعَبَّاسُ بْنُ عُثْمَانَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا مُنِيرُ بْنُ الزُّبَيْرِ، أَنَّهُ سَمِعَ عُبَادَةَ بْنَ نُسَىٍّ، يَقُولُ سَمِعْتُ خَبَّابَ بْنَ الأَرَتِّ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ \" إِيَّاكَ وَالْخَمْرَ فَإِنَّ خَطِيئَتَهَا تَفْرَعُ الْخَطَايَا كَمَا أَنَّ شَجَرَتَهَا تَفْرَعُ الشَّجَرَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3372"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena dhaifnya Munir bin az-Zubair: yaitu asy-Syami Abu Dzarr al-Urdunni",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3372"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3372"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3373",
+   "kitab": "ibnmajah",
+   "nomor": 3373,
+   "nomor_kutip": 3373,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مَنْ شَرِبَ الْخَمْرَ فِي الدُّنْيَا، لَمْ يَشْرَبْهَا فِي الْآخِرَةِ",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ \" مَنْ شَرِبَ الْخَمْرَ فِي الدُّنْيَا لَمْ يَشْرَبْهَا فِي الآخِرَةِ إِلاَّ أَنْ يَتُوبَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3373"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3373"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3373"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3374",
+   "kitab": "ibnmajah",
+   "nomor": 3374,
+   "nomor_kutip": 3374,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مَنْ شَرِبَ الْخَمْرَ فِي الدُّنْيَا، لَمْ يَشْرَبْهَا فِي الْآخِرَةِ",
+   "arab": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، حَدَّثَنِي زَيْدُ بْنُ وَاقِدٍ، أَنَّ خَالِدَ بْنَ عَبْدِ اللَّهِ بْنِ حُسَيْنٍ، حَدَّثَهُ قَالَ حَدَّثَنِي أَبُو هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ \" مَنْ شَرِبَ الْخَمْرَ فِي الدُّنْيَا لَمْ يَشْرَبْهَا فِي الآخِرَةِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3374"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3374"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3375",
+   "kitab": "ibnmajah",
+   "nomor": 3375,
+   "nomor_kutip": 3375,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مُدْمِنُ الْخَمْرِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ سُلَيْمَانَ بْنِ الأَصْبَهَانِيِّ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" مُدْمِنُ الْخَمْرِ كَعَابِدِ وَثَنٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3375"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3375"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3376",
+   "kitab": "ibnmajah",
+   "nomor": 3376,
+   "nomor_kutip": 3376,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مُدْمِنُ الْخَمْرِ",
+   "arab": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُلَيْمَانُ بْنُ عُتْبَةَ، حَدَّثَنِي يُونُسُ بْنُ مَيْسَرَةَ بْنِ حَلْبَسٍ، عَنْ أَبِي إِدْرِيسَ، عَنْ أَبِي الدَّرْدَاءِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ \" لاَ يَدْخُلُ الْجَنَّةَ مُدْمِنُ خَمْرٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3376"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3376"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3377",
+   "kitab": "ibnmajah",
+   "nomor": 3377,
+   "nomor_kutip": 3377,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مَنْ شَرِبَ الْخَمْرَ، لَمْ تُقْبَلْ لَهُ صَلَاةٌ",
+   "arab": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ رَبِيعَةَ بْنِ يَزِيدَ، عَنِ ابْنِ الدَّيْلَمِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" مَنْ شَرِبَ الْخَمْرَ وَسَكِرَ لَمْ تُقْبَلْ لَهُ صَلاَةٌ أَرْبَعِينَ صَبَاحًا وَإِنْ مَاتَ دَخَلَ النَّارَ فَإِنْ تَابَ تَابَ اللَّهُ عَلَيْهِ وَإِنْ عَادَ فَشَرِبَ فَسَكِرَ لَمْ تُقْبَلْ لَهُ صَلاَةٌ أَرْبَعِينَ صَبَاحًا فَإِنْ مَاتَ دَخَلَ النَّارَ فَإِنْ تَابَ تَابَ اللَّهُ عَلَيْهِ وَإِنْ عَادَ فَشَرِبَ فَسَكِرَ لَمْ تُقْبَلْ لَهُ صَلاَةٌ أَرْبَعِينَ صَبَاحًا فَإِنْ مَاتَ دَخَلَ النَّارَ فَإِنْ تَابَ تَابَ اللَّهُ عَلَيْهِ وَإِنْ عَادَ كَانَ حَقًّا عَلَى اللَّهِ أَنْ يَسْقِيَهُ مِنْ رَدْغَةِ الْخَبَالِ يَوْمَ الْقِيَامَةِ \" . قَالُوا يَا رَسُولَ اللَّهِ وَمَا رَدْغَةُ الْخَبَالِ قَالَ \" عُصَارَةُ أَهْلِ النَّارِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3377"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3377"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3377"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3378",
+   "kitab": "ibnmajah",
+   "nomor": 3378,
+   "nomor_kutip": 3378,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مَا يَكُونُ مِنْهُ، الْخَمْرُ",
+   "arab": "حَدَّثَنَا يَزِيدُ بْنُ عَبْدِ اللَّهِ الْيَمَامِيُّ، حَدَّثَنَا عِكْرِمَةُ بْنُ عَمَّارٍ، حَدَّثَنَا أَبُو كَثِيرٍ السُّحَيْمِيُّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" الْخَمْرُ مِنْ هَاتَيْنِ الشَّجَرَتَيْنِ النَّخْلَةِ وَالْعِنَبَةِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3378"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3378"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3379",
+   "kitab": "ibnmajah",
+   "nomor": 3379,
+   "nomor_kutip": 3379,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مَا يَكُونُ مِنْهُ، الْخَمْرُ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، أَنَّ خَالِدَ بْنَ كَثِيرٍ الْهَمْدَانِيَّ، حَدَّثَهُ أَنَّ السَّرِيَّ بْنَ إِسْمَاعِيلَ حَدَّثَهُ أَنَّ الشَّعْبِيَّ حَدَّثَهُ أَنَّهُ، سَمِعَ النُّعْمَانَ بْنَ بَشِيرٍ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" إِنَّ مِنَ الْحِنْطَةِ خَمْرًا وَمِنَ الشَّعِيرِ خَمْرًا وَمِنَ الزَّبِيبِ خَمْرًا وَمِنَ التَّمْرِ خَمْرًا وَمِنَ الْعَسَلِ خَمْرًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3379"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3379"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3380",
+   "kitab": "ibnmajah",
+   "nomor": 3380,
+   "nomor_kutip": 3380,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ لُعِنَتِ الْخَمْرُ عَلَى عَشَرَةِ أَوْجُهٍ",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَمُحَمَّدُ بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَبْدِ اللَّهِ الْغَافِقِيِّ، وَأَبِي، طُعْمَةَ مَوْلاَهُمْ أَنَّهُمَا سَمِعَا ابْنَ عُمَرَ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" لُعِنَتِ الْخَمْرُ عَلَى عَشَرَةِ أَوْجُهٍ بِعَيْنِهَا وَعَاصِرِهَا وَمُعْتَصِرِهَا وَبَائِعِهَا وَمُبْتَاعِهَا وَحَامِلِهَا وَالْمَحْمُولَةِ إِلَيْهِ وَآكِلِ ثَمَنِهَا وَشَارِبِهَا وَسَاقِيهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3380"
+    },
+    {
+     "hukum": "Hadis Shahih melalui jalur-jalur dan syawahid-nya; sanad ini Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3380"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3380"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3381",
+   "kitab": "ibnmajah",
+   "nomor": 3381,
+   "nomor_kutip": 3381,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ لُعِنَتِ الْخَمْرُ عَلَى عَشَرَةِ أَوْجُهٍ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ سَعِيدِ بْنِ يَزِيدَ بْنِ إِبْرَاهِيمَ التُّسْتَرِيُّ، حَدَّثَنَا أَبُو عَاصِمٍ، عَنْ شَبِيبٍ، سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، - أَوْ حَدَّثَنِي أَنَسٌ، - قَالَ لَعَنَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي الْخَمْرِ عَشَرَةً عَاصِرَهَا وَمُعْتَصِرَهَا وَالْمَعْصُورَةَ لَهُ وَحَامِلَهَا وَالْمَحْمُولَةَ لَهُ وَبَائِعَهَا وَالْمُبْتَاعَةَ لَهُ وَسَاقِيَهَا وَالْمُسْتَقَاةَ لَهُ \" . حَتَّى عَدَّ عَشَرَةً مِنْ هَذَا الضَّرْبِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3381"
+    },
+    {
+     "hukum": "Shahih li ghairihi; sanad ini Hasan dalam mutaba'at dan syawahid",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3381"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3381"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3382",
+   "kitab": "ibnmajah",
+   "nomor": 3382,
+   "nomor_kutip": 3382,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ التِّجَارَةِ فِي الْخَمْرِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا الأَعْمَشُ، عَنْ مُسْلِمٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ لَمَّا نَزَلَتِ الآيَاتُ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي الرِّبَا خَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَحَرَّمَ التِّجَارَةَ فِي الْخَمْرِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3382"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3382"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan al-Bukhari dan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3382"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3383",
+   "kitab": "ibnmajah",
+   "nomor": 3383,
+   "nomor_kutip": 3383,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ التِّجَارَةِ فِي الْخَمْرِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ بَلَغَ عُمَرَ أَنَّ سَمُرَةَ، بَاعَ خَمْرًا فَقَالَ قَاتَلَ اللَّهُ سَمُرَةَ أَلَمْ يَعْلَمْ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ \" لَعَنَ اللَّهُ الْيَهُودَ حُرِّمَتْ عَلَيْهِمُ الشُّحُومُ فَجَمَلُوهَا فَبَاعُوهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3383"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3383"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan al-Bukhari dan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3383"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3384",
+   "kitab": "ibnmajah",
+   "nomor": 3384,
+   "nomor_kutip": 3384,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ الْخَمْرِ يُسَمُّونَهَا، بِغَيْرِ اسْمِهَا",
+   "arab": "حَدَّثَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ الدِّمَشْقِيُّ، حَدَّثَنَا عَبْدُ السَّلاَمِ بْنُ عَبْدِ الْقُدُّوسِ، حَدَّثَنَا ثَوْرُ بْنُ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ أَبِي أُمَامَةَ الْبَاهِلِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" لاَ تَذْهَبُ اللَّيَالِي وَالأَيَّامُ حَتَّى تَشْرَبَ طَائِفَةٌ مِنْ أُمَّتِي الْخَمْرَ يُسَمُّونَهَا بِغَيْرِ اسْمِهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3384"
+    },
+    {
+     "hukum": "Shahih li ghairihi; sanad ini Dhaif karena dhaifnya 'Abd as-Salam bin 'Abd al-Quddus",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3384"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3384"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3385",
+   "kitab": "ibnmajah",
+   "nomor": 3385,
+   "nomor_kutip": 3385,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ الْخَمْرِ يُسَمُّونَهَا، بِغَيْرِ اسْمِهَا",
+   "arab": "حَدَّثَنَا الْحُسَيْنُ بْنُ أَبِي السَّرِيِّ، حَدَّثَنَا عُبَيْدُ اللَّهِ، حَدَّثَنَا سَعْدُ بْنُ أَوْسٍ الْعَبْسِيُّ، عَنْ بِلاَلِ بْنِ يَحْيَى الْعَبْسِيِّ، عَنْ أَبِي بَكْرِ بْنِ حَفْصٍ، عَنِ ابْنِ مُحَيْرِيزٍ، عَنْ ثَابِتِ بْنِ السِّمْطِ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" يَشْرَبُ نَاسٌ مِنْ أُمَّتِي الْخَمْرَ بِاسْمٍ يُسَمُّونَهَا إِيَّاهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3385"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3385"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3386",
+   "kitab": "ibnmajah",
+   "nomor": 3386,
+   "nomor_kutip": 3386,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ كُلُّ مُسْكِرٍ، حَرَامٌ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ، عَنْ عَائِشَةَ، تَبْلُغُ بِهِ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ \" كُلُّ شَرَابٍ أَسْكَرَ فَهُوَ حَرَامٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3386"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3386"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3386"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3387",
+   "kitab": "ibnmajah",
+   "nomor": 3387,
+   "nomor_kutip": 3387,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ كُلُّ مُسْكِرٍ، حَرَامٌ",
+   "arab": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا صَدَقَةُ بْنُ خَالِدٍ، حَدَّثَنَا يَحْيَى بْنُ الْحَارِثِ الذِّمَارِيُّ، سَمِعْتُ سَالِمَ بْنَ عَبْدِ اللَّهِ بْنِ عُمَرَ، يُحَدِّثُ عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" كُلُّ مُسْكِرٍ حَرَامٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3387"
+    },
+    {
+     "hukum": "Hadis Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3387"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3387"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3388",
+   "kitab": "ibnmajah",
+   "nomor": 3388,
+   "nomor_kutip": 3388,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ كُلُّ مُسْكِرٍ، حَرَامٌ",
+   "arab": "حَدَّثَنَا يُونُسُ بْنُ عَبْدِ الأَعْلَى، حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، عَنْ أَيُّوبَ بْنِ هَانِئٍ، عَنْ مَسْرُوقٍ، عَنِ ابْنِ مَسْعُودٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ \" كُلُّ مُسْكِرٍ حَرَامٌ \" . قَالَ ابْنُ مَاجَهْ هَذَا حَدِيثُ الْمِصْرِيِّينَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih karena hadis sebelumnya (3387)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3388"
+    },
+    {
+     "hukum": "Shahih li ghairihi; sanad ini Hasan dalam mutaba'at dan syawahid",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3388"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3388"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3389",
+   "kitab": "ibnmajah",
+   "nomor": 3389,
+   "nomor_kutip": 3389,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ كُلُّ مُسْكِرٍ، حَرَامٌ",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا خَالِدُ بْنُ حَيَّانَ، عَنْ سُلَيْمَانَ بْنِ عَبْدِ اللَّهِ بْنِ الزِّبْرِقَانِ، عَنْ يَعْلَى بْنِ شَدَّادِ بْنِ أَوْسٍ، سَمِعْتُ مُعَاوِيَةَ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ \" كُلُّ مُسْكِرٍ حَرَامٌ عَلَى كُلِّ مُؤْمِنٍ \" . وَهَذَا حَدِيثُ الرَّقِّيِّينَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3389"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3389"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3390",
+   "kitab": "ibnmajah",
+   "nomor": 3390,
+   "nomor_kutip": 3390,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ كُلُّ مُسْكِرٍ، حَرَامٌ",
+   "arab": "حَدَّثَنَا سَهْلٌ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ عَلْقَمَةَ، عَنْ أَبِي سَلَمَةَ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" كُلُّ مُسْكِرٍ خَمْرٌ وَكُلُّ خَمْرٍ حَرَامٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3390"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3390"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3391",
+   "kitab": "ibnmajah",
+   "nomor": 3391,
+   "nomor_kutip": 3391,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ كُلُّ مُسْكِرٍ، حَرَامٌ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، عَنْ سَعِيدِ بْنِ أَبِي بُرْدَةَ، عَنْ أَبِيهِ، عَنْ أَبِي مُوسَى، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" كُلُّ مُسْكِرٍ حَرَامٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3391"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3391"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan al-Bukhari dan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3391"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3392",
+   "kitab": "ibnmajah",
+   "nomor": 3392,
+   "nomor_kutip": 3392,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مَا أَسْكَرَ كَثِيرُهُ، فَقَلِيلُهُ حَرَامٌ",
+   "arab": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحِزَامِيُّ، حَدَّثَنَا أَبُو يَحْيَى، زَكَرِيَّا بْنُ مَنْظُورٍ عَنْ أَبِي حَازِمٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" كُلُّ مُسْكِرٍ حَرَامٌ وَمَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3392"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3392"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3393",
+   "kitab": "ibnmajah",
+   "nomor": 3393,
+   "nomor_kutip": 3393,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مَا أَسْكَرَ كَثِيرُهُ، فَقَلِيلُهُ حَرَامٌ",
+   "arab": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا أَنَسُ بْنُ عِيَاضٍ، حَدَّثَنِي دَاوُدُ بْنُ بَكْرٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ \" مَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3393"
+    },
+    {
+     "hukum": "Shahih li ghairihi; sanad ini Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3393"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3393"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3394",
+   "kitab": "ibnmajah",
+   "nomor": 3394,
+   "nomor_kutip": 3394,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ مَا أَسْكَرَ كَثِيرُهُ، فَقَلِيلُهُ حَرَامٌ",
+   "arab": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا أَنَسُ بْنُ عِيَاضٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ \" مَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3394"
+    },
+    {
+     "hukum": "Shahih li ghairihi; sanad ini Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3394"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3394"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3395",
+   "kitab": "ibnmajah",
+   "nomor": 3395,
+   "nomor_kutip": 3395,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ النَّهْيِ عَنِ الْخَلِيطَيْنِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى أَنْ يُنْبَذَ التَّمْرُ وَالزَّبِيبُ جَمِيعًا وَنَهَى أَنْ يُنْبَذَ الْبُسْرُ وَالرُّطَبُ جَمِيعًا . قَالَ اللَّيْثُ بْنُ سَعْدٍ حَدَّثَنِي عَطَاءُ بْنُ أَبِي رَبَاحٍ الْمَكِّيُّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ مِثْلَهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3395"
+    },
+    {
+     "hukum": "Kedua sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3395"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3395"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3396",
+   "kitab": "ibnmajah",
+   "nomor": 3396,
+   "nomor_kutip": 3396,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ النَّهْيِ عَنِ الْخَلِيطَيْنِ",
+   "arab": "حَدَّثَنَا يَزِيدُ بْنُ عَبْدِ اللَّهِ الْيَمَامِيُّ، حَدَّثَنَا عِكْرِمَةُ بْنُ عَمَّارٍ، عَنْ أَبِي كَثِيرٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" لاَ تَنْبِذُوا التَّمْرَ وَالْبُسْرَ جَمِيعًا وَانْبِذُوا كُلَّ وَاحِدٍ مِنْهُمَا عَلَى حِدَتِهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3396"
+    },
+    {
+     "hukum": "Shahih li ghairihi; sanad ini Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3396"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3396"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3397",
+   "kitab": "ibnmajah",
+   "nomor": 3397,
+   "nomor_kutip": 3397,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ النَّهْيِ عَنِ الْخَلِيطَيْنِ",
+   "arab": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ، عَنْ أَبِيهِ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ \" لاَ تَجْمَعُوا بَيْنَ الرُّطَبِ وَالزَّهْوِ وَلاَ بَيْنَ الزَّبِيبِ وَالتَّمْرِ وَانْبِذُوا كُلَّ وَاحِدٍ مِنْهُمَا عَلَى حِدَتِهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/HMqsjPcS/osoul"
+    },
+    {
+     "hukum": "Hadis Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3397"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan al-Bukhari dan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3397"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3398",
+   "kitab": "ibnmajah",
+   "nomor": 3398,
+   "nomor_kutip": 3398,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ صِفَةِ النَّبِيذِ وَشُرْبِهِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ، قَالاَ حَدَّثَنَا عَاصِمٌ الأَحْوَلُ، حَدَّثَتْنَا بَنَانَةُ بِنْتُ يَزِيدَ الْعَبْشَمِيَّةُ، عَنْ عَائِشَةَ، قَالَتْ كُنَّا نَنْبِذُ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي سِقَاءٍ فَنَأْخُذُ قَبْضَةً مِنْ تَمْرٍ أَوْ قَبْضَةً مِنْ زَبِيبٍ فَنَطْرَحُهَا فِيهِ ثُمَّ نَصُبُّ عَلَيْهِ الْمَاءَ فَنَنْبِذُهُ غُدْوَةً فَيَشْرَبُهُ عَشِيَّةً وَنَنْبِذُهُ عَشِيَّةً فَيَشْرَبُهُ غُدْوَةً . وَقَالَ أَبُو مُعَاوِيَةَ نَهَارًا فَيَشْرَبُهُ لَيْلاً أَوْ لَيْلاً فَيَشْرَبُهُ نَهَارًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih karena hadis sesudahnya (3399)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3398"
+    },
+    {
+     "hukum": "Hadis Shahih; sanad ini Dhaif karena majhulnya Bananah -dan dikatakan: Tabalah sebagaimana dalam (s) dan (m) - binti Yazid",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3398"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3398"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3399",
+   "kitab": "ibnmajah",
+   "nomor": 3399,
+   "nomor_kutip": 3399,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ صِفَةِ النَّبِيذِ وَشُرْبِهِ",
+   "arab": "حَدَّثَنَا أَبُو كُرَيْبٍ، عَنْ إِسْمَاعِيلَ بْنِ صَبِيحٍ، عَنْ أَبِي إِسْرَائِيلَ، عَنْ أَبِي عُمَرَ الْبَهْرَانِيِّ، عَنِ ابْنِ عَبَّاسٍ، قَالَ كَانَ يُنْبَذُ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَيَشْرَبُهُ يَوْمَهُ ذَلِكَ وَالْغَدَ وَالْيَوْمَ الثَّالِثَ فَإِنْ بَقِيَ مِنْهُ شَىْءٌ أَهْرَاقَهُ أَوْ أَمَرَ بِهِ فَأُهْرِيقَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3399"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3399"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:3400",
+   "kitab": "ibnmajah",
+   "nomor": 3400,
+   "nomor_kutip": 3400,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 30,
+   "bab": "بَابُ صِفَةِ النَّبِيذِ وَشُرْبِهِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ كَانَ يُنْبَذُ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي تَوْرٍ مِنْ حِجَارَةٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 3400"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 3400"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 3400"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  }
+ ]
+}

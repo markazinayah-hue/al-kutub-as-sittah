@@ -1,0 +1,1652 @@
+{
+ "kitab": "ibnmajah",
+ "paket": "0030",
+ "versi": "1.1.0",
+ "hadis": [
+  {
+   "id": "ibnmajah:1451",
+   "kitab": "ibnmajah",
+   "nomor": 1451,
+   "nomor_kutip": 1451,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْمُؤْمِنِ يُؤْجَرُ فِي النَّزْعِ",
+   "arab": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ عَطَاءٍ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ دَخَلَ عَلَيْهَا وَعِنْدَهَا حَمِيمٌ لَهَا يَخْنُقُهُ الْمَوْتُ فَلَمَّا رَأَى النَّبِيُّ ـ صلى الله عليه وسلم ـ مَا بِهَا قَالَ لَهَا \" لاَ تَبْتَئِسِي عَلَى حَمِيمِكِ فَإِنَّ ذَلِكَ مِنْ حَسَنَاتِهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1451"
+    },
+    {
+     "hukum": "Sanadnya Dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1451"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1451"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1452",
+   "kitab": "ibnmajah",
+   "nomor": 1452,
+   "nomor_kutip": 1452,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْمُؤْمِنِ يُؤْجَرُ فِي النَّزْعِ",
+   "arab": "حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنِ الْمُثَنَّى بْنِ سَعِيدٍ، عَنْ قَتَادَةَ، عَنِ ابْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ \" الْمُؤْمِنُ يَمُوتُ بِعَرَقِ الْجَبِينِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1452"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1452"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1452"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1453",
+   "kitab": "ibnmajah",
+   "nomor": 1453,
+   "nomor_kutip": 1453,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْمُؤْمِنِ يُؤْجَرُ فِي النَّزْعِ",
+   "arab": "حَدَّثَنَا رَوْحُ بْنُ الْفَرَجِ، حَدَّثَنَا نَصْرُ بْنُ حَمَّادٍ، حَدَّثَنَا مُوسَى بْنُ كَرْدَمٍ، عَنْ مُحَمَّدِ بْنِ قَيْسٍ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ سَأَلْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ مَتَى تَنْقَطِعُ مَعْرِفَةُ الْعَبْدِ مِنَ النَّاسِ قَالَ \" إِذَا عَايَنَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sangat dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1453"
+    },
+    {
+     "hukum": "Sanadnya sangat dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1453"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1454",
+   "kitab": "ibnmajah",
+   "nomor": 1454,
+   "nomor_kutip": 1454,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي تَغْمِيضِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَسَدٍ، حَدَّثَنَا مُعَاوِيَةُ بْنُ عَمْرٍو، حَدَّثَنَا أَبُو إِسْحَاقَ الْفَزَارِيُّ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي قِلاَبَةَ، عَنْ قَبِيصَةَ بْنِ ذُؤَيْبٍ، عَنْ أُمِّ سَلَمَةَ، قَالَتْ دَخَلَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَلَى أَبِي سَلَمَةَ وَقَدْ شَقَّ بَصَرُهُ فَأَغْمَضَهُ ثُمَّ قَالَ \" إِنَّ الرُّوحَ إِذَا قُبِضَ تَبِعَهُ الْبَصَرُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1454"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1454"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1454"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1455",
+   "kitab": "ibnmajah",
+   "nomor": 1455,
+   "nomor_kutip": 1455,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي تَغْمِيضِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا أَبُو دَاوُدَ، سُلَيْمَانُ بْنُ تَوْبَةَ حَدَّثَنَا عَاصِمُ بْنُ عَلِيٍّ، حَدَّثَنَا قَزَعَةُ بْنُ سُوَيْدٍ، عَنْ حُمَيْدٍ الأَعْرَجِ، عَنِ الزُّهْرِيِّ، عَنْ مَحْمُودِ بْنِ لَبِيدٍ، عَنْ شَدَّادِ بْنِ أَوْسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" إِذَا حَضَرْتُمْ مَوْتَاكُمْ فَأَغْمِضُوا الْبَصَرَ فَإِنَّ الْبَصَرَ يَتْبَعُ الرُّوحَ وَقُولُوا خَيْرًا فَإِنَّ الْمَلاَئِكَةَ تُؤَمِّنُ عَلَى مَا قَالَ أَهْلُ الْبَيْتِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1455"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1455"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1456",
+   "kitab": "ibnmajah",
+   "nomor": 1456,
+   "nomor_kutip": 1456,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي تَقْبِيلِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ عَاصِمِ بْنِ عُبَيْدِ اللَّهِ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، قَالَتْ قَبَّلَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عُثْمَانَ بْنَ مَظْعُونٍ وَهُوَ مَيِّتٌ فَكَأَنِّي أَنْظُرُ إِلَى دُمُوعِهِ تَسِيلُ عَلَى خَدَّيْهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1456"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena dhaifnya 'Ashim bin Ubaidullah",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1456"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1456"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1457",
+   "kitab": "ibnmajah",
+   "nomor": 1457,
+   "nomor_kutip": 1457,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي تَقْبِيلِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ سِنَانٍ، وَالْعَبَّاسُ بْنُ عَبْدِ الْعَظِيمِ، وَسَهْلُ بْنُ أَبِي سَهْلٍ، قَالُوا حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ سُفْيَانَ، عَنْ مُوسَى بْنِ أَبِي عَائِشَةَ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنِ ابْنِ عَبَّاسٍ، وَعَائِشَةَ، أَنَّ أَبَا بَكْرٍ، قَبَّلَ النَّبِيَّ ـ صلى الله عليه وسلم ـ وَهُوَ مَيِّتٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1457"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1457"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1457"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1458",
+   "kitab": "ibnmajah",
+   "nomor": 1458,
+   "nomor_kutip": 1458,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غُسْلِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، عَنْ أَيُّوبَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أُمِّ عَطِيَّةَ، قَالَتْ دَخَلَ عَلَيْنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَنَحْنُ نُغَسِّلُ ابْنَتَهُ أُمَّ كُلْثُومٍ فَقَالَ \" اغْسِلْنَهَا ثَلاَثًا أَوْ خَمْسًا أَوْ أَكْثَرَ مِنْ ذَلِكِ إِنْ رَأَيْتُنَّ ذَلِكِ بِمَاءٍ وَسِدْرٍ وَاجْعَلْنَ فِي الآخِرَةِ كَافُورًا أَوْ شَيْئًا مِنْ كَافُورٍ فَإِذَا فَرَغْتُنَّ فَآذِنَّنِي \" . فَلَمَّا فَرَغْنَا آذَنَّاهُ فَأَلْقَى إِلَيْنَا حَقْوَهُ . وَقَالَ \" أَشْعِرْنَهَا إِيَّاهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1458"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan al-Bukhari dan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1458"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1459",
+   "kitab": "ibnmajah",
+   "nomor": 1459,
+   "nomor_kutip": 1459,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غُسْلِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، عَنْ أَيُّوبَ، حَدَّثَتْنِي حَفْصَةُ، عَنْ أُمِّ عَطِيَّةَ، بِمِثْلِ حَدِيثِ مُحَمَّدٍ وَكَانَ فِي حَدِيثِ حَفْصَةَ \" اغْسِلْنَهَا وِتْرًا \" . وَكَانَ فِيهِ \" اغْسِلْنَهَا ثَلاَثًا أَوْ خَمْسًا \" . وَكَانَ فِيهِ \" ابْدَءُوا بِمَيَامِنِهَا وَمَوَاضِعِ الْوُضُوءِ مِنْهَا \" . وَكَانَ فِيهِ أَنَّ أُمَّ عَطِيَّةَ قَالَتْ وَامْشِطْنَهَا ثَلاَثَةَ قُرُونٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1459"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1459"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1459"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1460",
+   "kitab": "ibnmajah",
+   "nomor": 1460,
+   "nomor_kutip": 1460,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غُسْلِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا بِشْرُ بْنُ آدَمَ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، عَنِ ابْنِ جُرَيْجٍ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنْ عَاصِمِ بْنِ ضَمْرَةَ، عَنْ عَلِيٍّ، قَالَ قَالَ لِي النَّبِيُّ ـ صلى الله عليه وسلم ـ \" لاَ تُبْرِزْ فَخِذَكَ وَلاَ تَنْظُرْ إِلَى فَخِذِ حَىٍّ وَلاَ مَيِّتٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sangat dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1460"
+    },
+    {
+     "hukum": "Sanadnya sangat dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1460"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1461",
+   "kitab": "ibnmajah",
+   "nomor": 1461,
+   "nomor_kutip": 1461,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غُسْلِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، عَنْ مُبَشِّرِ بْنِ عُبَيْدٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" لِيُغَسِّلْ مَوْتَاكُمُ الْمَأْمُونُونَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Maudhu' (palsu)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1461"
+    },
+    {
+     "hukum": "Maudhu' (palsu)",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1461"
+    },
+    {
+     "hukum": "Sanadnya maudhu' (palsu)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1461"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1462",
+   "kitab": "ibnmajah",
+   "nomor": 1462,
+   "nomor_kutip": 1462,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غُسْلِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ الْمُحَارِبِيُّ، حَدَّثَنَا عَبَّادُ بْنُ كَثِيرٍ، عَنْ عَمْرِو بْنِ خَالِدٍ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنْ عَاصِمِ بْنِ ضَمْرَةَ، عَنْ عَلِيٍّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" مَنْ غَسَّلَ مَيِّتًا وَكَفَّنَهُ وَحَنَّطَهُ وَحَمَلَهُ وَصَلَّى عَلَيْهِ وَلَمْ يُفْشِ عَلَيْهِ مَا رَأَى خَرَجَ مِنْ خَطِيئَتِهِ مِثْلَ يَوْمِ وَلَدَتْهُ أُمُّهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sangat dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1462"
+    },
+    {
+     "hukum": "Sanadnya Sangat dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1462"
+    },
+    {
+     "hukum": "Sanadnya maudhu' (palsu)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1462"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1463",
+   "kitab": "ibnmajah",
+   "nomor": 1463,
+   "nomor_kutip": 1463,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غُسْلِ الْمَيِّتِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْمُخْتَارِ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" مَنْ غَسَّلَ مَيِّتًا فَلْيَغْتَسِلْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1463"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1463"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1464",
+   "kitab": "ibnmajah",
+   "nomor": 1464,
+   "nomor_kutip": 1464,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غَسْلِ الرَّجُلِ امْرَأَتَهُ، وَغَسْلِ الْمَرْأَةِ زَوْجَهَا",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَحْمَدُ بْنُ خَالِدٍ الْوَهْبِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاقَ، عَنْ يَحْيَى بْنِ عَبَّادِ بْنِ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ لَوْ كُنْتُ اسْتَقْبَلْتُ مِنَ الأَمْرِ مَا اسْتَدْبَرْتُ مَا غَسَّلَ النَّبِيَّ ـ صلى الله عليه وسلم ـ غَيْرُ نِسَائِهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1464"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1464"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1464"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1465",
+   "kitab": "ibnmajah",
+   "nomor": 1465,
+   "nomor_kutip": 1465,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غَسْلِ الرَّجُلِ امْرَأَتَهُ، وَغَسْلِ الْمَرْأَةِ زَوْجَهَا",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَحْمَدُ بْنُ حَنْبَلٍ، حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ يَعْقُوبَ بْنِ عُتْبَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ عَائِشَةَ، قَالَتْ رَجَعَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مِنَ الْبَقِيعِ فَوَجَدَنِي وَأَنَا أَجِدُ صُدَاعًا فِي رَأْسِي وَأَنَا أَقُولُ وَارَأْسَاهُ فَقَالَ \" بَلْ أَنَا يَا عَائِشَةُ وَارَأْسَاهُ \" . ثُمَّ قَالَ \" مَا ضَرَّكِ لَوْ مِتِّ قَبْلِي فَقُمْتُ عَلَيْكِ فَغَسَّلْتُكِ وَكَفَّنْتُكِ وَصَلَّيْتُ عَلَيْكِ وَدَفَنْتُكِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1465"
+    },
+    {
+     "hukum": "Hadis Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1465"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1465"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1466",
+   "kitab": "ibnmajah",
+   "nomor": 1466,
+   "nomor_kutip": 1466,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غُسْلِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "arab": "حَدَّثَنَا سَعِيدُ بْنُ يَحْيَى بْنِ الأَزْهَرِ الْوَاسِطِيُّ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا أَبُو بُرْدَةَ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، عَنِ ابْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ لَمَّا أَخَذُوا فِي غُسْلِ النَّبِيِّ ـ صلى الله عليه وسلم ـ نَادَاهُمْ مُنَادٍ مِنَ الدَّاخِلِ لاَ تَنْزِعُوا عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَمِيصَهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Munkar",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1466"
+    },
+    {
+     "hukum": "Hasan li ghairihi; sanad ini Dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1466"
+    },
+    {
+     "hukum": "Hasan; sanad ini dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1466"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1467",
+   "kitab": "ibnmajah",
+   "nomor": 1467,
+   "nomor_kutip": 1467,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غُسْلِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "arab": "حَدَّثَنَا يَحْيَى بْنُ خِذَامٍ، حَدَّثَنَا صَفْوَانُ بْنُ عِيسَى، أَنْبَأَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ لَمَّا غَسَّلَ النَّبِيَّ ـ صلى الله عليه وسلم ـ ذَهَبَ يَلْتَمِسُ مِنْهُ مَا يَلْتَمِسُ مِنَ الْمَيِّتِ فَلَمْ يَجِدْهُ . فَقَالَ بِأَبِي الطَّيِّبُ طِبْتَ حَيًّا وَطِبْتَ مَيِّتًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1467"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1467"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1467"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1468",
+   "kitab": "ibnmajah",
+   "nomor": 1468,
+   "nomor_kutip": 1468,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي غُسْلِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "arab": "حَدَّثَنَا عَبَّادُ بْنُ يَعْقُوبَ، حَدَّثَنَا الْحُسَيْنُ بْنُ زَيْدِ بْنِ عَلِيِّ بْنِ الْحُسَيْنِ بْنِ عَلِيٍّ، عَنْ إِسْمَاعِيلَ بْنِ عَبْدِ اللَّهِ بْنِ جَعْفَرٍ، عَنْ أَبِيهِ، عَنْ عَلِيٍّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" إِذَا أَنَا مُتُّ فَاغْسِلْنِي بِسَبْعِ قِرَبٍ مِنْ بِئْرِي بِئْرِ غَرْسٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1468"
+    },
+    {
+     "hukum": "Sanadnya Dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1468"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1468"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1469",
+   "kitab": "ibnmajah",
+   "nomor": 1469,
+   "nomor_kutip": 1469,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي كَفَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كُفِّنَ فِي ثَلاَثَةِ أَثْوَابٍ بِيضٍ يَمَانِيَةٍ لَيْسَ فِيهَا قَمِيصٌ وَلاَ عِمَامَةٌ فَقِيلَ لِعَائِشَةَ إِنَّهُمْ كَانُوا يَزْعُمُونَ أَنَّهُ قَدْ كَانَ كُفِّنَ فِي حِبَرَةٍ . فَقَالَتْ عَائِشَةُ قَدْ جَاءُوا بِبُرْدِ حِبَرَةٍ فَلَمْ يُكَفِّنُوهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1469"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1469"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1469"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1470",
+   "kitab": "ibnmajah",
+   "nomor": 1470,
+   "nomor_kutip": 1470,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي كَفَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ خَلَفٍ الْعَسْقَلاَنِيُّ، حَدَّثَنَا عَمْرُو بْنُ أَبِي سَلَمَةَ، قَالَ هَذَا مَا سَمِعْتُ مِنْ أَبِي مُعَيْدٍ، حَفْصِ بْنِ غَيْلاَنَ عَنْ سُلَيْمَانَ بْنِ مُوسَى، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ كُفِّنَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي ثَلاَثِ رِيَاطٍ بِيضٍ سَحُولِيَّةٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih berdasarkan hadis sebelumnya (no. 1469)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1470"
+    },
+    {
+     "hukum": "Shahih li ghairihi; sanad ini Hasan karena adanya Sulaiman bin Musa dan Hafsh bin Ghailan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1470"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1470"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1471",
+   "kitab": "ibnmajah",
+   "nomor": 1471,
+   "nomor_kutip": 1471,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي كَفَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ، عَنِ الْحَكَمِ، عَنْ مِقْسَمٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ كُفِّنَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي ثَلاَثَةِ أَثْوَابٍ قَمِيصُهُ الَّذِي قُبِضَ فِيهِ وَحُلَّةٌ نَجْرَانِيَّةٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1471"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena dhaifnya Yazid bin Abu tambahan yaitu al-Kufi maula al-Hasyimi",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1471"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1471"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1472",
+   "kitab": "ibnmajah",
+   "nomor": 1472,
+   "nomor_kutip": 1472,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِيمَا يُسْتَحَبُّ مِنَ الْكَفَنِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ رَجَاءٍ الْمَكِّيُّ، عَنْ عَبْدِ اللَّهِ بْنِ عُثْمَانَ بْنِ خُثَيْمٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" خَيْرُ ثِيَابِكُمُ الْبَيَاضُ فَكَفِّنُوا فِيهَا مَوْتَاكُمْ وَالْبَسُوهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1472"
+    },
+    {
+     "hukum": "Sanadnya Qawi (kuat)",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1472"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1472"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1473",
+   "kitab": "ibnmajah",
+   "nomor": 1473,
+   "nomor_kutip": 1473,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِيمَا يُسْتَحَبُّ مِنَ الْكَفَنِ",
+   "arab": "حَدَّثَنَا يُونُسُ بْنُ عَبْدِ الأَعْلَى، حَدَّثَنَا ابْنُ وَهْبٍ، أَنْبَأَنَا هِشَامُ بْنُ سَعْدٍ، عَنْ حَاتِمِ بْنِ أَبِي نَصْرٍ، عَنْ عُبَادَةَ بْنِ نُسَىٍّ، عَنْ أَبِيهِ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ \" خَيْرُ الْكَفَنِ الْحُلَّةُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1473"
+    },
+    {
+     "hukum": "Sanadnya Dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1473"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1473"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1474",
+   "kitab": "ibnmajah",
+   "nomor": 1474,
+   "nomor_kutip": 1474,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِيمَا يُسْتَحَبُّ مِنَ الْكَفَنِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عُمَرُ بْنُ يُونُسَ، حَدَّثَنَا عِكْرِمَةُ بْنُ عَمَّارٍ، عَنْ هِشَامِ بْنِ حَسَّانٍ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي قَتَادَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" إِذَا وَلِيَ أَحَدُكُمْ أَخَاهُ فَلْيُحْسِنْ كَفَنَهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1474"
+    },
+    {
+     "hukum": "Shahih li ghairihi; sanad ini Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1474"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1474"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1475",
+   "kitab": "ibnmajah",
+   "nomor": 1475,
+   "nomor_kutip": 1475,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي النَّظَرِ إِلَى الْمَيِّتِ إِذَا أُدْرِجَ فِي أَكْفَانِهِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ سَمُرَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ الْحَسَنِ، حَدَّثَنَا أَبُو شَيْبَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ لَمَّا قُبِضَ إِبْرَاهِيمُ ابْنُ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ لَهُمُ النَّبِيُّ ـ صلى الله عليه وسلم ـ \" لاَ تُدْرِجُوهُ فِي أَكْفَانِهِ حَتَّى أَنْظُرَ إِلَيْهِ \" . فَأَتَاهُ فَانْكَبَّ عَلَيْهِ وَبَكَى .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/ZMDTDUAo?osoul=1"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena dhaifnya Abu Syaibah",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1475"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1475"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1476",
+   "kitab": "ibnmajah",
+   "nomor": 1476,
+   "nomor_kutip": 1476,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي النَّهْيِ عَنِ النَّعْيِ",
+   "arab": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ حَبِيبِ بْنِ سُلَيْمٍ، عَنْ بِلاَلِ بْنِ يَحْيَى، قَالَ كَانَ حُذَيْفَةُ إِذَا مَاتَ لَهُ الْمَيِّتُ قَالَ لاَ تُؤْذِنُوا بِهِ أَحَدًا إِنِّي أَخَافُ أَنْ يَكُونَ نَعْيًا إِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ بِأُذُنَىَّ هَاتَيْنِ يَنْهَى عَنِ النَّعْىِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/IY86YSAf?osoul=1"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1476"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1477",
+   "kitab": "ibnmajah",
+   "nomor": 1477,
+   "nomor_kutip": 1477,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي شُهُودِ الْجَنَائِزِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَهِشَامُ بْنُ عَمَّارٍ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" أَسْرِعُوا بِالْجِنَازَةِ فَإِنْ تَكُنْ صَالِحَةً فَخَيْرٌ تُقَدِّمُونَهَا إِلَيْهِ وَإِنْ تَكُنْ غَيْرَ ذَلِكَ فَشَرٌّ تَضَعُونَهُ عَنْ رِقَابِكُمْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1477"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1477"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1477"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1478",
+   "kitab": "ibnmajah",
+   "nomor": 1478,
+   "nomor_kutip": 1478,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي شُهُودِ الْجَنَائِزِ",
+   "arab": "حَدَّثَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ مَنْصُورٍ، عَنْ عُبَيْدِ بْنِ نِسْطَاسٍ، عَنْ أَبِي عُبَيْدَةَ، قَالَ قَالَ عَبْدُ اللَّهِ بْنُ مَسْعُودٍ مَنِ اتَّبَعَ جِنَازَةً فَلْيَحْمِلْ بِجِوَانِبِ السَّرِيرِ كُلِّهَا فَإِنَّهُ مِنَ السُّنَّةِ ثُمَّ إِنْ شَاءَ فَلْيَتَطَوَّعْ وَإِنْ شَاءَ فَلْيَدَعْ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1478"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena sanadnya terputus",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1478"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1478"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1479",
+   "kitab": "ibnmajah",
+   "nomor": 1479,
+   "nomor_kutip": 1479,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي شُهُودِ الْجَنَائِزِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدِ بْنِ عَقِيلٍ، حَدَّثَنَا بِشْرُ بْنُ ثَابِتٍ، حَدَّثَنَا شُعْبَةُ، عَنْ لَيْثٍ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُ رَأَى جِنَازَةً يُسْرِعُونَ بِهَا قَالَ \" لِتَكُنْ عَلَيْكُمُ السَّكِينَةُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Munkar; menyelisihi hadis sebelumnya (no. 1477)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1479"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena dhaifnya Laits: yaitu putra Abu Sulaim",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1479"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1479"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1480",
+   "kitab": "ibnmajah",
+   "nomor": 1480,
+   "nomor_kutip": 1480,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي شُهُودِ الْجَنَائِزِ",
+   "arab": "حَدَّثَنَا كَثِيرُ بْنُ عُبَيْدٍ الْحِمْصِيُّ، حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، عَنْ أَبِي بَكْرِ بْنِ أَبِي مَرْيَمَ، عَنْ رَاشِدِ بْنِ سَعْدٍ، عَنْ ثَوْبَانَ، مَوْلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ رَأَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ نَاسًا رُكْبَانًا عَلَى دَوَابِّهِمْ فِي جِنَازَةٍ فَقَالَ \" أَلاَ تَسْتَحْيُونَ أَنَّ مَلاَئِكَةَ اللَّهِ يَمْشُونَ عَلَى أَقْدَامِهِمْ وَأَنْتُمْ رُكْبَانٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1480"
+    },
+    {
+     "hukum": "Hadis Shahih; sanad ini Dhaif karena dhaifnya Abu Bakr bin Abu Maryam",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1480"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1480"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1481",
+   "kitab": "ibnmajah",
+   "nomor": 1481,
+   "nomor_kutip": 1481,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي شُهُودِ الْجَنَائِزِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا سَعِيدُ بْنُ عُبَيْدِ اللَّهِ بْنِ جُبَيْرِ بْنِ حَيَّةَ، حَدَّثَنِي زِيَادُ بْنُ جُبَيْرِ بْنِ حَيَّةَ، سَمِعَ الْمُغِيرَةَ بْنَ شُعْبَةَ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ \" الرَّاكِبُ خَلْفَ الْجِنَازَةِ وَالْمَاشِي مِنْهَا حَيْثُ شَاءَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1481"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1481"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1481"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1482",
+   "kitab": "ibnmajah",
+   "nomor": 1482,
+   "nomor_kutip": 1482,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْمَشْيِ أَمَامَ الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَهِشَامُ بْنُ عَمَّارٍ، وَسَهْلُ بْنُ أَبِي سَهْلٍ، قَالُوا حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ وَأَبَا بَكْرٍ وَعُمَرَ يَمْشُونَ أَمَامَ الْجِنَازَةِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1482"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1482"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1483",
+   "kitab": "ibnmajah",
+   "nomor": 1483,
+   "nomor_kutip": 1483,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْمَشْيِ أَمَامَ الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، وَهَارُونُ بْنُ عَبْدِ اللَّهِ الْحَمَّالُ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ الْبُرْسَانِيُّ، أَنْبَأَنَا يُونُسُ بْنُ يَزِيدَ الأَيْلِيُّ، عَنِ الزُّهْرِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَأَبُو بَكْرٍ وَ عُمَرُ وَعُثْمَانُ يَمْشُونَ أَمَامَ الْجِنَازَةِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1483"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1483"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1483"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1484",
+   "kitab": "ibnmajah",
+   "nomor": 1484,
+   "nomor_kutip": 1484,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْمَشْيِ أَمَامَ الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ، عَنْ يَحْيَى بْنِ عَبْدِ اللَّهِ التَّيْمِيِّ، عَنْ أَبِي مَاجِدَةَ الْحَنَفِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" الْجِنَازَةُ مَتْبُوعَةٌ وَلَيْسَتْ بِتَابِعَةٍ لَيْسَ مِنْهَا مَنْ تَقَدَّمَهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1484"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena majhulnya Abu Mujidah al-Hanafi",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1484"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1484"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1485",
+   "kitab": "ibnmajah",
+   "nomor": 1485,
+   "nomor_kutip": 1485,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي النَّهْيِ عَنِ التَّسَلُّبِ مَعَ الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَخْبَرَنِي عَمْرُو بْنُ النُّعْمَانِ، حَدَّثَنَا عَلِيُّ بْنُ الْحَزَوَّرِ، عَنْ نُفَيْعٍ، عَنْ عِمْرَانَ بْنِ الْحُصَيْنِ، وَأَبِي، بَرْزَةَ قَالاَ خَرَجْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي جِنَازَةٍ فَرَأَى قَوْمًا قَدْ طَرَحُوا أَرْدِيَتَهُمْ يَمْشُونَ فِي قُمُصٍ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" أَبِفِعْلِ الْجَاهِلِيَّةِ تَأْخُذُونَ - أَوْ بِصُنْعِ الْجَاهِلِيَّةِ تَشَبَّهُونَ - لَقَدْ هَمَمْتُ أَنْ أَدْعُوَ عَلَيْكُمْ دَعْوَةً تَرْجِعُونَ فِي غَيْرِ صُوَرِكُمْ \" . قَالَ فَأَخَذُوا أَرْدِيَتَهُمْ وَلَمْ يَعُودُوا لِذَلِكَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Maudhu' (palsu)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1485"
+    },
+    {
+     "hukum": "Sanadnya maudhu' (palsu)",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1485"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1486",
+   "kitab": "ibnmajah",
+   "nomor": 1486,
+   "nomor_kutip": 1486,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْجِنَازَةِ، لَا تُؤَخَّرُ إِذَا حَضَرَتْ، وَلَا تُتْبَعُ بِنَارٍ",
+   "arab": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي سَعِيدُ بْنُ عَبْدِ اللَّهِ الْجُهَنِيُّ، أَنَّ مُحَمَّدَ بْنَ عُمَرَ بْنِ عَلِيِّ بْنِ أَبِي طَالِبٍ، حَدَّثَهُ عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَلِيِّ بْنِ أَبِي طَالِبٍ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ \" لاَ تُؤَخِّرُوا الْجِنَازَةَ إِذَا حَضَرَتْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1486"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena majhulnya Sa'id bin Abdullah al-Juhani",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1486"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1486"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1487",
+   "kitab": "ibnmajah",
+   "nomor": 1487,
+   "nomor_kutip": 1487,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْجِنَازَةِ، لَا تُؤَخَّرُ إِذَا حَضَرَتْ، وَلَا تُتْبَعُ بِنَارٍ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الأَعْلَى الصَّنْعَانِيُّ، أَنْبَأَنَا مُعْتَمِرُ بْنُ سُلَيْمَانَ، قَالَ قَرَأْتُ عَلَى الْفُضَيْلِ بْنِ مَيْسَرَةَ عَنْ أَبِي حَرِيزٍ، أَنَّ أَبَا بُرْدَةَ، حَدَّثَهُ قَالَ أَوْصَى أَبُو مُوسَى الأَشْعَرِيُّ حِينَ حَضَرَهُ الْمَوْتُ فَقَالَ لاَ تُتْبِعُونِي بِمِجْمَرٍ . قَالُوا لَهُ أَوَ سَمِعْتَ فِيهِ شَيْئًا قَالَ نَعَمْ مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1487"
+    },
+    {
+     "hukum": "Sanadnya Hasan karena adanya Abu Hariz: yaitu Abdullah bin al-Husain al-Azdi qadhi Sijistan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1487"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1487"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1488",
+   "kitab": "ibnmajah",
+   "nomor": 1488,
+   "nomor_kutip": 1488,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِيمَنْ صَلَّى عَلَيْهِ جَمَاعَةٌ مِنَ الْمُسْلِمِينَ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عُبَيْدُ اللَّهِ، أَنْبَأَنَا شَيْبَانُ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ \" مَنْ صَلَّى عَلَيْهِ مِائَةٌ مِنَ الْمُسْلِمِينَ غُفِرَ لَهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1488"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1488"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1488"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1489",
+   "kitab": "ibnmajah",
+   "nomor": 1489,
+   "nomor_kutip": 1489,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِيمَنْ صَلَّى عَلَيْهِ جَمَاعَةٌ مِنَ الْمُسْلِمِينَ",
+   "arab": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحِزَامِيُّ، حَدَّثَنَا بَكْرُ بْنُ سُلَيْمٍ، حَدَّثَنِي حُمَيْدُ بْنُ زِيَادٍ الْخَرَّاطُ، عَنْ كُرَيْبٍ، مَوْلَى عَبْدِ اللَّهِ بْنِ عَبَّاسٍ قَالَ هَلَكَ ابْنٌ لِعَبْدِ اللَّهِ بْنِ عَبَّاسٍ فَقَالَ لِي يَا كُرَيْبُ قُمْ فَانْظُرْ هَلِ اجْتَمَعَ لاِبْنِي أَحَدٌ فَقُلْتُ نَعَمْ . فَقَالَ وَيْحَكَ كَمْ تَرَاهُمْ؟ أَرْبَعِينَ؟ قُلْتُ: لاَ. بَلْ هُمْ أَكْثَرُ . قَالَ: فَاخْرُجُوا بِابْنِي فَأَشْهَدُ لَسَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ \" مَا مِنْ أَرْبَعِينَ مِنْ مُؤْمِنٍ يَشْفَعُونَ لِمُؤْمِنٍ إِلاَّ شَفَّعَهُمُ اللَّهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1489"
+    },
+    {
+     "hukum": "Sanadnya Jayyid (baik)",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1489"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1489"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1490",
+   "kitab": "ibnmajah",
+   "nomor": 1490,
+   "nomor_kutip": 1490,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِيمَنْ صَلَّى عَلَيْهِ جَمَاعَةٌ مِنَ الْمُسْلِمِينَ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ مَرْثَدِ بْنِ عَبْدِ اللَّهِ الْيَزَنِيِّ، عَنْ مَالِكِ بْنِ هُبَيْرَةَ الشَّامِيِّ، - وَكَانَتْ لَهُ صُحْبَةٌ - قَالَ كَانَ إِذَا أُتِيَ بِجِنَازَةٍ فَتَقَالَّ مَنْ تَبِعَهَا جَزَّأَهُمْ ثَلاَثَةَ صُفُوفٍ ثُمَّ صَلَّى عَلَيْهَا وَقَالَ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ \" مَا صَفَّ صُفُوفٌ ثَلاَثَةٌ مِنَ الْمُسْلِمِينَ عَلَى مَيِّتٍ إِلاَّ أَوْجَبَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1490"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1490"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1491",
+   "kitab": "ibnmajah",
+   "nomor": 1491,
+   "nomor_kutip": 1491,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الثَّنَاءِ عَلَى الْمَيِّتِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ ثَابِتٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ مُرَّ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ بِجِنَازَةٍ فَأُثْنِيَ عَلَيْهَا خَيْرًا فَقَالَ \" وَجَبَتْ \" . ثُمَّ مُرَّ عَلَيْهِ بِجِنَازَةٍ فَأُثْنِيَ عَلَيْهَا شَرًّا فَقَالَ \" وَجَبَتْ \" . فَقِيلَ يَا رَسُولَ اللَّهِ قُلْتَ لِهَذِهِ وَجَبَتْ وَلِهَذِهِ وَجَبَتْ فَقَالَ \" شَهَادَةُ الْقَوْمِ وَالْمُؤْمِنُونَ شُهُودُ اللَّهِ فِي الأَرْضِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1491"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1491"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan al-Bukhari dan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1491"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1492",
+   "kitab": "ibnmajah",
+   "nomor": 1492,
+   "nomor_kutip": 1492,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الثَّنَاءِ عَلَى الْمَيِّتِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ مُرَّ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ بِجِنَازَةٍ - فَأُثْنِيَ عَلَيْهَا خَيْرًا فِي مَنَاقِبِ الْخَيْرِ فَقَالَ \" وَجَبَتْ \" . ثُمَّ مَرُّوا عَلَيْهِ بِأُخْرَى فَأُثْنِيَ عَلَيْهَا شَرًّا فِي مَنَاقِبِ الشَّرِّ فَقَالَ \" وَجَبَتْ إِنَّكُمْ شُهَدَاءُ اللَّهِ فِي الأَرْضِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1492"
+    },
+    {
+     "hukum": "Hadis Shahih; sanad ini Hasan karena adanya Muhammad bin 'Amr: yaitu putra 'Alqamah al-Laitsi",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1492"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1492"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1493",
+   "kitab": "ibnmajah",
+   "nomor": 1493,
+   "nomor_kutip": 1493,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي أَيْنَ يَقُومُ الْإِمَامُ إِذَا صَلَّى عَلَى الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، قَالَ الْحُسَيْنُ بْنُ ذَكْوَانَ أَخْبَرَنِي عَنْ عَبْدِ اللَّهِ بْنِ بُرَيْدَةَ الأَسْلَمِيِّ، عَنْ سَمُرَةَ بْنِ جُنْدُبٍ الْفَزَارِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ صَلَّى عَلَى امْرَأَةٍ مَاتَتْ فِي نِفَاسِهَا فَقَامَ وَسَطَهَا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1493"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1493"
+    },
+    {
+     "hukum": "Shahih; diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1493"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1494",
+   "kitab": "ibnmajah",
+   "nomor": 1494,
+   "nomor_kutip": 1494,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي أَيْنَ يَقُومُ الْإِمَامُ إِذَا صَلَّى عَلَى الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا سَعِيدُ بْنُ عَامِرٍ، عَنْ هَمَّامٍ، عَنْ أَبِي غَالِبٍ، قَالَ رَأَيْتُ أَنَسَ بْنَ مَالِكٍ صَلَّى عَلَى جِنَازَةِ رَجُلٍ فَقَامَ حِيَالَ رَأْسِهِ فَجِيءَ بِجِنَازَةٍ أُخْرَى بِامْرَأَةٍ فَقَالُوا يَا أَبَا حَمْزَةَ صَلِّ عَلَيْهَا . فَقَامَ حِيَالَ وَسَطِ السَّرِيرِ فَقَالَ لَهُ الْعَلاَءُ بْنُ زِيَادٍ يَا أَبَا حَمْزَةَ هَكَذَا رَأَيْتَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَامَ مِنَ الْجِنَازَةِ مُقَامَكَ مِنَ الرَّجُلِ وَقَامَ مِنَ الْمَرْأَةِ مُقَامَكَ مِنَ الْمَرْأَةِ قَالَ نَعَمْ . فَأَقْبَلَ عَلَيْنَا فَقَالَ احْفَظُوا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1494"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1494"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1494"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1495",
+   "kitab": "ibnmajah",
+   "nomor": 1495,
+   "nomor_kutip": 1495,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْقِرَاءَةِ عَلَى الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ عُثْمَانَ، عَنِ الْحَكَمِ، عَنْ مِقْسَمٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَرَأَ عَلَى الْجِنَازَةِ بِفَاتِحَةِ الْكِتَابِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1495"
+    },
+    {
+     "hukum": "Sanadnya Dhaif",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1495"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1495"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1496",
+   "kitab": "ibnmajah",
+   "nomor": 1496,
+   "nomor_kutip": 1496,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الْقِرَاءَةِ عَلَى الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا عَمْرُو بْنُ أَبِي عَاصِمٍ النَّبِيلُ، وَإِبْرَاهِيمُ بْنُ الْمُسْتَمِرِّ، قَالاَ حَدَّثَنَا أَبُو عَاصِمٍ، حَدَّثَنَا حَمَّادُ بْنُ جَعْفَرٍ الْعَبْدِيُّ، حَدَّثَنِي شَهْرُ بْنُ حَوْشَبٍ، حَدَّثَتْنِي أُمُّ شَرِيكٍ الأَنْصَارِيَّةُ، قَالَتْ أَمَرَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ نَقْرَأَ عَلَى الْجِنَازَةِ بِفَاتِحَةِ الْكِتَابِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1496"
+    },
+    {
+     "hukum": "Sanadnya Dhaif karena dhaifnya Syahr bin Hausyab",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1496"
+    },
+    {
+     "hukum": "Sanadnya sangat dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1496"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1497",
+   "kitab": "ibnmajah",
+   "nomor": 1497,
+   "nomor_kutip": 1497,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الدُّعَاءِ فِي الصَّلَاةِ عَلَى الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا أَبُو عُبَيْدٍ، مُحَمَّدُ بْنُ عُبَيْدِ بْنِ مَيْمُونٍ الْمَدِينِيُّ حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ الْحَرَّانِيُّ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ بْنِ الْحَارِثِ التَّيْمِيِّ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ \" إِذَا صَلَّيْتُمْ عَلَى الْمَيِّتِ فَأَخْلِصُوا لَهُ الدُّعَاءَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1497"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1497"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1497"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1498",
+   "kitab": "ibnmajah",
+   "nomor": 1498,
+   "nomor_kutip": 1498,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الدُّعَاءِ فِي الصَّلَاةِ عَلَى الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا صَلَّى عَلَى جِنَازَةٍ يَقُولُ \" اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ وَلاَ تُضِلَّنَا بَعْدَهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1498"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1498"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1499",
+   "kitab": "ibnmajah",
+   "nomor": 1499,
+   "nomor_kutip": 1499,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الدُّعَاءِ فِي الصَّلَاةِ عَلَى الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا مَرْوَانُ بْنُ جَنَاحٍ، حَدَّثَنِي يُونُسُ بْنُ مَيْسَرَةَ بْنِ حَلْبَسٍ، عَنْ وَاثِلَةَ بْنِ الأَسْقَعِ، قَالَ: صَلَّى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَلَى رَجُلٍ مِنَ الْمُسْلِمِينَ فَأَسْمَعُهُ يَقُولُ \" اللَّهُمَّ إِنَّ فُلاَنَ بْنَ فُلاَنٍ فِي ذِمَّتِكَ وَحَبْلِ جِوَارِكَ فَقِهِ مِنْ فِتْنَةِ الْقَبْرِ وَعَذَابِ النَّارِ وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَقِّ فَاغْفِرْ لَهُ وَارْحَمْهُ إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1499"
+    },
+    {
+     "hukum": "Sanadnya Hasan karena adanya Marwan bin Janah: yaitu al-Umawi ad-Dimasyqi",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Ibnu Majah tahqiq Syu'aib al-Arnauth, no. 1499"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1499"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "ibnmajah:1500",
+   "kitab": "ibnmajah",
+   "nomor": 1500,
+   "nomor_kutip": 1500,
+   "penomoran": "Muhammad Fu'ad 'Abdul Baqi",
+   "kitab_ke": 6,
+   "bab": "بَابُ مَا جَاءَ فِي الدُّعَاءِ فِي الصَّلَاةِ عَلَى الْجِنَازَةِ",
+   "arab": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا أَبُو دَاوُدَ الطَّيَالِسِيُّ، حَدَّثَنَا فَرَجُ بْنُ الْفَضَالَةِ، حَدَّثَنِي عِصْمَةُ بْنُ رَاشِدٍ، عَنْ حَبِيبِ بْنِ عُبَيْدٍ، عَنْ عَوْفِ بْنِ مَالِكٍ، قَالَ شَهِدْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ صَلَّى عَلَى رَجُلٍ مِنَ الأَنْصَارِ فَسَمِعْتُهُ يَقُولُ \" اللَّهُمَّ صَلِّ عَلَيْهِ وَاغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَاغْسِلْهُ بِمَاءٍ وَثَلْجٍ وَبَرَدٍ وَنَقِّهِ مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ وَأَبْدِلْهُ بِدَارِهِ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلاً خَيْرًا مِنْ أَهْلِهِ وَقِهِ فِتْنَةَ الْقَبْرِ وَعَذَابَ النَّارِ \" . قَالَ عَوْفٌ فَلَقَدْ رَأَيْتُنِي فِي مُقَامِي ذَلِكَ أَتَمَنَّى أَنْ أَكُونَ مَكَانَ ذَلِكَ الرَّجُلِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Ibnu Majah no. 1500"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan Ibnu Majah tahqiq Zubair 'Ali Zai, no. 1500"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  }
+ ]
+}

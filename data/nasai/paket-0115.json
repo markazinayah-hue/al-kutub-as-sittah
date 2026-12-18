@@ -1,0 +1,1337 @@
+{
+ "kitab": "nasai",
+ "paket": "0115",
+ "versi": "1.1.0",
+ "hadis": [
+  {
+   "id": "nasai:5694",
+   "kitab": "nasai",
+   "nomor": 5694,
+   "nomor_kutip": 5694,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا زِيَادُ بْنُ أَيُّوبَ، قَالَ حَدَّثَنَا هُشَيْمٌ، قَالَ أَنْبَأَنَا الْعَوَّامُ، عَنْ عَبْدِ الْمَلِكِ بْنِ نَافِعٍ، قَالَ قَالَ ابْنُ عُمَرَ رَأَيْتُ رَجُلاً جَاءَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم بِقَدَحٍ فِيهِ نَبِيذٌ وَهُوَ عِنْدَ الرُّكْنِ وَدَفَعَ إِلَيْهِ الْقَدَحَ فَرَفَعَهُ إِلَى فِيهِ فَوَجَدَهُ شَدِيدًا فَرَدَّهُ عَلَى صَاحِبِهِ فَقَالَ لَهُ رَجُلٌ مِنَ الْقَوْمِ يَا رَسُولَ اللَّهِ أَحَرَامٌ هُوَ فَقَالَ \" عَلَىَّ بِالرَّجُلِ \" . فَأُتِيَ بِهِ فَأَخَذَ مِنْهُ الْقَدَحَ ثُمَّ دَعَا بِمَاءٍ فَصَبَّهُ فِيهِ فَرَفَعَهُ إِلَى فِيهِ فَقَطَّبَ ثُمَّ دَعَا بِمَاءٍ أَيْضًا فَصَبَّهُ فِيهِ ثُمَّ قَالَ \" إِذَا اغْتَلَمَتْ عَلَيْكُمْ هَذِهِ الأَوْعِيَةُ فَاكْسِرُوا مُتُونَهَا بِالْمَاءِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5694"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5695",
+   "kitab": "nasai",
+   "nomor": 5695,
+   "nomor_kutip": 5695,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "وَأَخْبَرَنَا زِيَادُ بْنُ أَيُّوبَ، عَنْ أَبِي مُعَاوِيَةَ، قَالَ حَدَّثَنَا أَبُو إِسْحَاقَ الشَّيْبَانِيُّ، عَنْ عَبْدِ الْمَلِكِ بْنِ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صلى الله عليه وسلم بِنَحْوِهِ . قَالَ أَبُو عَبْدِ الرَّحْمَنِ عَبْدُ الْمَلِكِ بْنُ نَافِعٍ لَيْسَ بِالْمَشْهُورِ وَلاَ يُحْتَجُّ بِحَدِيثِهِ وَالْمَشْهُورُ عَنِ ابْنِ عُمَرَ خِلاَفُ حِكَايَتِهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Munkar",
+     "oleh": "Muhaqqiq Sunan an-Nasa'i (ar-Risalah)",
+     "sumber": "https://shamela.ws/book/1339/4007"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5695"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5696",
+   "kitab": "nasai",
+   "nomor": 5696,
+   "nomor_kutip": 5696,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ أَبِي عَوَانَةَ، عَنْ زَيْدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَجُلاً، سَأَلَ عَنِ الأَشْرِبَةِ، فَقَالَ اجْتَنِبْ كُلَّ شَىْءٍ يَنِشُّ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5696"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5696"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5697",
+   "kitab": "nasai",
+   "nomor": 5697,
+   "nomor_kutip": 5697,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، قَالَ أَنْبَأَنَا أَبُو عَوَانَةَ، عَنْ زَيْدِ بْنِ جُبَيْرٍ، قَالَ سَأَلْتُ ابْنَ عُمَرَ عَنِ الأَشْرِبَةِ، فَقَالَ اجْتَنِبْ كُلَّ شَىْءٍ يَنِشُّ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5697"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5698",
+   "kitab": "nasai",
+   "nomor": 5698,
+   "nomor_kutip": 5698,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنِ ابْنِ عُمَرَ، قَالَ الْمُسْكِرُ قَلِيلُهُ وَكَثِيرُهُ حَرَامٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5698"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5699",
+   "kitab": "nasai",
+   "nomor": 5699,
+   "nomor_kutip": 5699,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "قَالَ الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ، عَنِ ابْنِ الْقَاسِمِ، أَخْبَرَنِي مَالِكٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ كُلُّ مُسْكِرٍ خَمْرٌ وَكُلُّ مُسْكِرٍ حَرَامٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, mauquf; riwayat marfu' darinya Shahih (ash-Shahihah)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5699"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5699"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5700",
+   "kitab": "nasai",
+   "nomor": 5700,
+   "nomor_kutip": 5700,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الأَعْلَى، قَالَ حَدَّثَنَا الْمُعْتَمِرُ، قَالَ سَمِعْتُ شَبِيبًا، - وَهُوَ ابْنُ عَبْدِ الْمَلِكِ - يَقُولُ حَدَّثَنِي مُقَاتِلُ بْنُ حَيَّانَ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ \" حَرَّمَ اللَّهُ الْخَمْرَ وَكُلُّ مُسْكِرٍ حَرَامٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5700"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5701",
+   "kitab": "nasai",
+   "nomor": 5701,
+   "nomor_kutip": 5701,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا الْحُسَيْنُ بْنُ مَنْصُورٍ، - يَعْنِي ابْنَ جَعْفَرٍ النَّيْسَابُورِيَّ - قَالَ حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، قَالَ أَنْبَأَنَا مُحَمَّدُ بْنُ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" كُلُّ مُسْكِرٍ حَرَامٌ وَكُلُّ مُسْكِرٍ خَمْرٌ \" . قَالَ أَبُو عَبْدِ الرَّحْمَنِ وَهَؤُلاَءِ أَهْلُ الثَّبْتِ وَالْعَدَالَةِ مَشْهُورُونَ بِصِحَّةِ النَّقْلِ وَعَبْدِ الْمَلِكِ لاَ يَقُومُ مَقَامَ وَاحِدٍ مِنْهُمْ وَلَوْ عَاضَدَهُ مِنْ أَشْكَالِهِ جَمَاعَةٌ وَبِاللَّهِ التَّوْفِيقُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5701"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5701"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5702",
+   "kitab": "nasai",
+   "nomor": 5702,
+   "nomor_kutip": 5702,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ السَّعِيدِيِّ، قَالَ حَدَّثَتْنِي رُقَيَّةُ بِنْتُ عَمْرِو بْنِ سَعِيدٍ، قَالَتْ كُنْتُ فِي حَجْرِ ابْنِ عُمَرَ فَكَانَ يُنْقَعُ لَهُ الزَّبِيبُ فَيَشْرَبُهُ مِنَ الْغَدِ ثُمَّ يُجَفَّفُ الزَّبِيبُ وَيُلْقَى عَلَيْهِ زَبِيبٌ آخَرُ وَيُجْعَلُ فِيهِ مَاءٌ فَيَشْرَبُهُ مِنَ الْغَدِ حَتَّى إِذَا كَانَ بَعْدَ الْغَدِ طَرَحَهُ . وَاحْتَجُّوا بِحَدِيثِ أَبِي مَسْعُودٍ عُقْبَةَ بْنِ عَمْرٍو .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5702"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5703",
+   "kitab": "nasai",
+   "nomor": 5703,
+   "nomor_kutip": 5703,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا الْحَسَنُ بْنُ إِسْمَاعِيلَ بْنِ سُلَيْمَانَ، قَالَ أَنْبَأَنَا يَحْيَى بْنُ يَمَانٍ، عَنْ سُفْيَانَ، عَنْ مَنْصُورٍ، عَنْ خَالِدِ بْنِ سَعْدٍ، عَنْ أَبِي مَسْعُودٍ، قَالَ عَطِشَ النَّبِيُّ صلى الله عليه وسلم حَوْلَ الْكَعْبَةِ فَاسْتَسْقَى فَأُتِيَ بِنَبِيذٍ مِنَ السِّقَايَةِ فَشَمَّهُ فَقَطَّبَ فَقَالَ \" عَلَىَّ بِذَنُوبٍ مِنْ زَمْزَمَ \" . فَصَبَّ عَلَيْهِ ثُمَّ شَرِبَ فَقَالَ رَجُلٌ أَحَرَامٌ هُوَ يَا رَسُولَ اللَّهِ قَالَ \" لاَ \" . وَهَذَا خَبَرٌ ضَعِيفٌ لأَنَّ يَحْيَى بْنَ يَمَانٍ انْفَرَدَ بِهِ دُونَ أَصْحَابِ سُفْيَانَ وَيَحْيَى بْنُ يَمَانٍ لاَ يُحْتَجُّ بِحَدِيثِهِ لِسُوءِ حِفْظِهِ وَكَثْرَةِ خَطَئِهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5703"
+    },
+    {
+     "hukum": "Kabar ini dhaif, karena Yahya bin Yaman menyendiri meriwayatkannya tanpa para sahabat Sufyan; Yahya bin Yaman tidak dijadikan hujjah hadisnya karena buruk hafalan dan banyak kesalahannya",
+     "oleh": "An-Nasa'i",
+     "sumber": "Sunan an-Nasa'i (al-Mujtaba) no. 5703"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5704",
+   "kitab": "nasai",
+   "nomor": 5704,
+   "nomor_kutip": 5704,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ حَدَّثَنَا عُثْمَانُ بْنُ حِصْنٍ، قَالَ حَدَّثَنَا زَيْدُ بْنُ وَاقِدٍ، عَنْ خَالِدِ بْنِ حُسَيْنٍ، قَالَ سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ عَلِمْتُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَصُومُ فِي بَعْضِ الأَيَّامِ الَّتِي كَانَ يَصُومُهَا فَتَحَيَّنْتُ فِطْرَهُ بِنَبِيذٍ صَنَعْتُهُ فِي دُبَّاءٍ فَلَمَّا كَانَ الْمَسَاءُ جِئْتُهُ أَحْمِلُهَا إِلَيْهِ فَقُلْتُ يَا رَسُولَ اللَّهِ إِنِّي قَدْ عَلِمْتُ أَنَّكَ تَصُومُ فِي هَذَا الْيَوْمِ فَتَحَيَّنْتُ فِطْرَكَ بِهَذَا النَّبِيذِ . فَقَالَ \" أَدْنِهِ مِنِّي يَا أَبَا هُرَيْرَةَ \" . فَرَفَعْتُهُ إِلَيْهِ فَإِذَا هُوَ يَنِشُّ فَقَالَ \" خُذْ هَذِهِ فَاضْرِبْ بِهَا الْحَائِطَ فَإِنَّ هَذَا شَرَابُ مَنْ لاَ يُؤْمِنُ بِاللَّهِ وَلاَ بِالْيَوْمِ الآخِرِ \" . وَمِمَّا احْتَجُّوا بِهِ فِعْلُ عُمَرَ بْنِ الْخَطَّابِ رضي الله عنه .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5704"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5704"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5705",
+   "kitab": "nasai",
+   "nomor": 5705,
+   "nomor_kutip": 5705,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنِ السَّرِيِّ بْنِ يَحْيَى، قَالَ حَدَّثَنَا أَبُو حَفْصٍ، - إِمَامٌ لَنَا وَكَانَ مِنْ أَسْنَانِ الْحَسَنِ - عَنْ أَبِي رَافِعٍ أَنَّ عُمَرَ بْنَ الْخَطَّابِ رضي الله عنه قَالَ إِذَا خَشِيتُمْ مِنْ نَبِيذٍ شِدَّتَهُ فَاكْسِرُوهُ بِالْمَاءِ - قَالَ عَبْدُ اللَّهِ - مِنْ قَبْلِ أَنْ يَشْتَدَّ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5705"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5705"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5706",
+   "kitab": "nasai",
+   "nomor": 5706,
+   "nomor_kutip": 5706,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا زَكَرِيَّا بْنُ يَحْيَى، قَالَ حَدَّثَنَا عَبْدُ الأَعْلَى، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، سَمِعَ سَعِيدَ بْنَ الْمُسَيَّبِ، يَقُولُ تَلَقَّتْ ثَقِيفٌ عُمَرَ بِشَرَابٍ فَدَعَا بِهِ فَلَمَّا قَرَّبَهُ إِلَى فِيهِ كَرِهَهُ فَدَعَا بِهِ فَكَسَرَهُ بِالْمَاءِ فَقَالَ هَكَذَا فَافْعَلُوا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5706"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5707",
+   "kitab": "nasai",
+   "nomor": 5707,
+   "nomor_kutip": 5707,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "أَخْبَرَنَا أَبُو بَكْرِ بْنُ عَلِيٍّ، قَالَ حَدَّثَنَا أَبُو خَيْثَمَةَ، قَالَ حَدَّثَنَا عَبْدُ الصَّمَدِ، { قَالَ حَدَّثَنَا أَبِي، } عَنْ مُحَمَّدِ بْنِ جُحَادَةَ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ، عَنْ عُتْبَةَ بْنِ فَرْقَدٍ، قَالَ كَانَ النَّبِيذُ الَّذِي يَشْرَبُهُ عُمَرُ بْنُ الْخَطَّابِ قَدْ خُلِّلَ . وَمِمَّا يَدُلُّ عَلَى صِحَّةِ هَذَا حَدِيثُ السَّائِبِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5707"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5707"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5708",
+   "kitab": "nasai",
+   "nomor": 5708,
+   "nomor_kutip": 5708,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ الْأَخْبَارِ الَّتِي اعْتَلَّ بِهَا مَنْ أَبَاحَ شَرَابَ السُّكْرِ",
+   "arab": "قَالَ الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ، عَنِ ابْنِ الْقَاسِمِ، قَالَ حَدَّثَنِي مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنِ السَّائِبِ بْنِ يَزِيدَ، أَنَّهُ أَخْبَرَهُ أَنَّ عُمَرَ بْنَ الْخَطَّابِ خَرَجَ عَلَيْهِمْ فَقَالَ إِنِّي وَجَدْتُ مِنْ فُلاَنٍ رِيحَ شَرَابٍ فَزَعَمَ أَنَّهُ شَرَابُ الطِّلاَءِ وَأَنَا سَائِلٌ عَمَّا شَرِبَ فَإِنْ كَانَ مُسْكِرًا جَلَدْتُهُ فَجَلَدَهُ عُمَرُ بْنُ الْخَطَّابِ رضي الله عنه الْحَدَّ تَامًّا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5708"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5708"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5709",
+   "kitab": "nasai",
+   "nomor": 5709,
+   "nomor_kutip": 5709,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا أَعَدَّ اللهُ عَزَّ وَجَلَّ لِشَارِبِ الْمُسْكِرِ مِنَ الذُّلِّ وَالْهَوَانِ وَأَلِيمِ الْعَذَابِ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا عَبْدُ الْعَزِيزِ، عَنْ عُمَارَةَ بْنِ غَزِيَّةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّ رَجُلاً، مِنْ جَيْشَانَ - وَجَيْشَانُ مِنَ الْيَمَنِ - قَدِمَ فَسَأَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم عَنْ شَرَابٍ يَشْرَبُونَهُ بِأَرْضِهِمْ مِنَ الذُّرَةِ يُقَالُ لَهُ الْمِزْرُ فَقَالَ النَّبِيُّ صلى الله عليه وسلم \" أَمُسْكِرٌ هُوَ \" . قَالَ نَعَمْ . قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" كُلُّ مُسْكِرٍ حَرَامٌ إِنَّ اللَّهَ عَزَّ وَجَلَّ عَهِدَ لِمَنْ شَرِبَ الْمُسْكِرَ أَنْ يَسْقِيَهُ مِنْ طِينَةِ الْخَبَالِ \" . قَالُوا يَا رَسُولَ اللَّهِ وَمَا طِينَةُ الْخَبَالِ قَالَ \" عَرَقُ أَهْلِ النَّارِ أَوْ قَالَ عُصَارَةُ أَهْلِ النَّارِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5709"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5710",
+   "kitab": "nasai",
+   "nomor": 5710,
+   "nomor_kutip": 5710,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "الْحَثُّ عَلَى تَرْكِ الشُّبُهَاتِ",
+   "arab": "أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، عَنْ يَزِيدَ، - وَهُوَ ابْنُ زُرَيْعٍ - عَنِ ابْنِ عَوْنٍ، عَنِ الشَّعْبِيِّ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" إِنَّ الْحَلاَلَ بَيِّنٌ وَإِنَّ الْحَرَامَ بَيِّنٌ وَإِنَّ بَيْنَ ذَلِكَ أُمُورًا مُشْتَبِهَاتٍ \" . وَرُبَّمَا قَالَ \" وَإِنَّ بَيْنَ ذَلِكَ أُمُورًا مُشْتَبِهَةً وَسَأَضْرِبُ فِي ذَلِكَ مَثَلاً إِنَّ اللَّهَ عَزَّ وَجَلَّ حَمَى حِمًى وَإِنَّ حِمَى اللَّهِ مَا حَرَّمَ وَإِنَّهُ مَنْ يَرْعَ حَوْلَ الْحِمَى يُوشِكُ أَنْ يُخَالِطَ الْحِمَى \" . وَرُبَّمَا قَالَ \" يُوشِكُ أَنْ يَرْتَعَ وَإِنَّ مَنْ خَالَطَ الرِّيبَةَ يُوشِكُ أَنْ يَجْسُرَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5710"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5710"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5711",
+   "kitab": "nasai",
+   "nomor": 5711,
+   "nomor_kutip": 5711,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "الْحَثُّ عَلَى تَرْكِ الشُّبُهَاتِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ أَبَانَ، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، قَالَ أَنْبَأَنَا شُعْبَةُ، عَنْ بُرَيْدِ بْنِ أَبِي مَرْيَمَ، عَنْ أَبِي الْحَوْرَاءِ السَّعْدِيِّ، قَالَ قُلْتُ لِلْحَسَنِ بْنِ عَلِيٍّ رضي الله عنهما مَا حَفِظْتَ مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ حَفِظْتُ مِنْهُ \" دَعْ مَا يَرِيبُكَ إِلَى مَا لاَ يَرِيبُكَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5711"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5712",
+   "kitab": "nasai",
+   "nomor": 5712,
+   "nomor_kutip": 5712,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "بَابُ الْكَرَاهِيَةِ فِي بَيْعِ الزَّبِيبِ لِمَنْ يَتَّخِذُهُ نَبِيذًا",
+   "arab": "أَخْبَرَنَا الْجَارُودُ بْنُ مُعَاذٍ، - هُوَ بَاوَرْدِيٌّ - قَالَ حَدَّثَنَا أَبُو سُفْيَانَ، مُحَمَّدُ بْنُ حُمَيْدٍ عَنْ مَعْمَرٍ، عَنِ ابْنِ طَاوُسٍ، عَنْ أَبِيهِ، أَنَّهُ كَانَ يَكْرَهُ أَنْ يَبِيعَ الزَّبِيبَ، لِمَنْ يَتَّخِذُهُ نَبِيذًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5712"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5712"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5713",
+   "kitab": "nasai",
+   "nomor": 5713,
+   "nomor_kutip": 5713,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "الْكَرَاهِيَةُ فِي بَيْعِ الْعَصِيرِ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ سُفْيَانَ بْنِ دِينَارٍ، عَنْ مُصْعَبِ بْنِ سَعْدٍ، قَالَ كَانَ لِسَعْدٍ كُرُومٌ وَأَعْنَابٌ كَثِيرَةٌ وَكَانَ لَهُ فِيهَا أَمِينٌ فَحَمَلَتْ عِنَبًا كَثِيرًا فَكَتَبَ إِلَيْهِ إِنِّي أَخَافُ عَلَى الأَعْنَابِ الضَّيْعَةَ فَإِنْ رَأَيْتَ أَنْ أَعْصُرَهُ عَصَرْتُهُ فَكَتَبَ إِلَيْهِ سَعْدٌ إِذَا جَاءَكَ كِتَابِي هَذَا فَاعْتَزِلْ ضَيْعَتِي فَوَاللَّهِ لاَ أَئْتَمِنُكَ عَلَى شَىْءٍ بَعْدَهُ أَبَدًا . فَعَزَلَهُ عَنْ ضَيْعَتِهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5713"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5714",
+   "kitab": "nasai",
+   "nomor": 5714,
+   "nomor_kutip": 5714,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "الْكَرَاهِيَةُ فِي بَيْعِ الْعَصِيرِ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ هَارُونَ بْنِ إِبْرَاهِيمَ، عَنِ ابْنِ سِيرِينَ، قَالَ بِعْهُ عَصِيرًا مِمَّنْ يَتَّخِذُهُ طِلاَءً وَلاَ يَتَّخِذُهُ خَمْرًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5714"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5715",
+   "kitab": "nasai",
+   "nomor": 5715,
+   "nomor_kutip": 5715,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الأَعْلَى، قَالَ حَدَّثَنَا الْمُعْتَمِرُ، قَالَ سَمِعْتُ مَنْصُورًا، عَنْ إِبْرَاهِيمَ، عَنْ نُبَاتَةَ، عَنْ سُوَيْدِ بْنِ غَفَلَةَ، قَالَ كَتَبَ عُمَرُ بْنُ الْخَطَّابِ إِلَى بَعْضِ عُمَّالِهِ أَنِ ارْزُقِ، الْمُسْلِمِينَ مِنَ الطِّلاَءِ مَا ذَهَبَ ثُلُثَاهُ وَبَقِيَ ثُلُثُهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5715"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5715"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5716",
+   "kitab": "nasai",
+   "nomor": 5716,
+   "nomor_kutip": 5716,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي مِجْلَزٍ، عَنْ عَامِرِ بْنِ عَبْدِ اللَّهِ، أَنَّهُ قَالَ قَرَأْتُ كِتَابَ عُمَرَ بْنِ الْخَطَّابِ إِلَى أَبِي مُوسَى أَمَّا بَعْدُ فَإِنَّهَا قَدِمَتْ عَلَىَّ عِيرٌ مِنَ الشَّامِ تَحْمِلُ شَرَابًا غَلِيظًا أَسْوَدَ كَطِلاَءِ الإِبِلِ وَإِنِّي سَأَلْتُهُمْ عَلَى كَمْ يَطْبُخُونَهُ فَأَخْبَرُونِي أَنَّهُمْ يَطْبُخُونَهُ عَلَى الثُّلُثَيْنِ ذَهَبَ ثُلُثَاهُ الأَخْبَثَانِ ثُلُثٌ بِبَغْيِهِ وَثُلُثٌ بِرِيحِهِ فَمُرْ مَنْ قِبَلَكَ يَشْرَبُونَهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih berdasarkan hadis sebelumnya (5715) dan sesudahnya (5717)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5716"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5717",
+   "kitab": "nasai",
+   "nomor": 5717,
+   "nomor_kutip": 5717,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ هِشَامٍ، عَنِ ابْنِ سِيرِينَ، أَنَّ عَبْدَ اللَّهِ بْنَ يَزِيدَ الْخَطْمِيَّ، قَالَ كَتَبَ إِلَيْنَا عُمَرُ بْنُ الْخَطَّابِ رضي الله عنه أَمَّا بَعْدُ فَاطْبُخُوا شَرَابَكُمْ حَتَّى يَذْهَبُ مِنْهُ نَصِيبُ الشَّيْطَانِ فَإِنَّ لَهُ اثْنَيْنِ وَلَكُمْ وَاحِدٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5717"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5717"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5718",
+   "kitab": "nasai",
+   "nomor": 5718,
+   "nomor_kutip": 5718,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ جَرِيرٍ، عَنْ مُغِيرَةَ، عَنِ الشَّعْبِيِّ، قَالَ كَانَ عَلِيٌّ رضي الله عنه يَرْزُقُ النَّاسَ الطِّلاَءَ يَقَعُ فِيهِ الذُّبَابُ وَلاَ يَسْتَطِيعُ أَنْ يُخْرَجَ مِنْهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5718"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5718"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5719",
+   "kitab": "nasai",
+   "nomor": 5719,
+   "nomor_kutip": 5719,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ دَاوُدَ، قَالَ سَأَلْتُ سَعِيدًا مَا الشَّرَابُ الَّذِي أَحَلَّهُ عُمَرُ رضي الله عنه قَالَ الَّذِي يُطْبَخُ حَتَّى يَذْهَبَ ثُلُثَاهُ وَيَبْقَى ثُلُثُهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih berdasarkan hadis sebelumnya (5718)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5719"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5720",
+   "kitab": "nasai",
+   "nomor": 5720,
+   "nomor_kutip": 5720,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا زَكَرِيَّا بْنُ يَحْيَى، قَالَ حَدَّثَنَا عَبْدُ الأَعْلَى، قَالَ حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ دَاوُدَ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّ أَبَا الدَّرْدَاءِ، كَانَ يَشْرَبُ مَا ذَهَبَ ثُلُثَاهُ وَبَقِيَ ثُلُثُهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5720"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5721",
+   "kitab": "nasai",
+   "nomor": 5721,
+   "nomor_kutip": 5721,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ هُشَيْمٍ، قَالَ أَنْبَأَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، أَنَّهُ كَانَ يَشْرَبُ مِنَ الطِّلاَءِ مَا ذَهَبَ ثُلُثَاهُ وَبَقِيَ ثُلُثُهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5721"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5722",
+   "kitab": "nasai",
+   "nomor": 5722,
+   "nomor_kutip": 5722,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ سُفْيَانَ، عَنْ يَعْلَى بْنِ عَطَاءٍ، قَالَ سَمِعْتُ سَعِيدَ بْنَ الْمُسَيَّبِ، وَسَأَلَهُ، أَعْرَابِيٌّ عَنْ شَرَابٍ، يُطْبَخُ عَلَى النِّصْفِ فَقَالَ لاَ حَتَّى يَذْهَبَ ثُلُثَاهُ وَيَبْقَى الثُّلُثُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5722"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5723",
+   "kitab": "nasai",
+   "nomor": 5723,
+   "nomor_kutip": 5723,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ خَالِدٍ، عَنْ مَعْنٍ، قَالَ حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، قَالَ إِذَا طُبِخَ الطِّلاَءُ عَلَى الثُّلُثِ فَلاَ بَأْسَ بِهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5723"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5723"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5724",
+   "kitab": "nasai",
+   "nomor": 5724,
+   "nomor_kutip": 5724,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ يَزِيدَ بْنِ زُرَيْعٍ، قَالَ حَدَّثَنَا أَبُو رَجَاءٍ، قَالَ سَأَلْتُ الْحَسَنَ عَنِ الطِّلاَءِ الْمُنَصَّفِ، فَقَالَ لاَ تَشْرَبْهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Muhaqqiq Sunan an-Nasa'i (ar-Risalah)",
+     "sumber": "Sunan an-Nasa'i cet. ar-Risalah, jil. 8 hlm. 612, no. 5724"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5724"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5725",
+   "kitab": "nasai",
+   "nomor": 5725,
+   "nomor_kutip": 5725,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ بَشِيرِ بْنِ الْمُهَاجِرِ، قَالَ سَأَلْتُ الْحَسَنَ عَمَّا يُطْبَخُ مِنَ الْعَصِيرِ قَالَ مَا تَطْبُخُهُ حَتَّى يَذْهَبَ الثُّلُثَانِ وَيَبْقَى الثُّلُثُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Hasan, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5725"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5726",
+   "kitab": "nasai",
+   "nomor": 5726,
+   "nomor_kutip": 5726,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا وَكِيعٌ، قَالَ حَدَّثَنَا سَعْدُ بْنُ أَوْسٍ، عَنْ أَنَسِ بْنِ سِيرِينَ، قَالَ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ إِنَّ نُوحًا صلى الله عليه وسلم نَازَعَهُ الشَّيْطَانُ فِي عُودِ الْكَرْمِ فَقَالَ هَذَا لِي وَقَالَ هَذَا لِي فَاصْطَلَحَا عَلَى أَنَّ لِنُوحٍ ثُلُثَهَا وَلِلشَّيْطَانِ ثُلُثَيْهَا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Hasan, mauquf; isinya lebih menyerupai Israiliyyat",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5726"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5726"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5727",
+   "kitab": "nasai",
+   "nomor": 5727,
+   "nomor_kutip": 5727,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ عَبْدِ الْمَلِكِ بْنِ طُفَيْلٍ الْجَزَرِيِّ، قَالَ كَتَبَ إِلَيْنَا عُمَرُ بْنُ عَبْدِ الْعَزِيزِ أَنْ لاَ، تَشْرَبُوا مِنَ الطِّلاَءِ حَتَّى يَذْهَبَ ثُلُثَاهُ وَيَبْقَى ثُلُثُهُ وَكُلُّ مُسْكِرٍ حَرَامٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5727"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5727"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5728",
+   "kitab": "nasai",
+   "nomor": 5728,
+   "nomor_kutip": 5728,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الطِّلَاءِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا الْمُعْتَمِرُ، عَنْ بُرْدٍ، عَنْ مَكْحُولٍ، قَالَ كُلُّ مُسْكِرٍ حَرَامٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'; matannya Shahih secara maushul",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5728"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5729",
+   "kitab": "nasai",
+   "nomor": 5729,
+   "nomor_kutip": 5729,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "مَا يَجُوزُ شُرْبُهُ مِنَ الْعَصِيرِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ أَبِي يَعْفُورٍ السَّلَمِيِّ، عَنْ أَبِي ثَابِتٍ الثَّعْلَبِيِّ، قَالَ كُنْتُ عِنْدَ ابْنِ عَبَّاسٍ فَجَاءَهُ رَجُلٌ فَسَأَلَهُ عَنِ الْعَصِيرِ، فَقَالَ اشْرَبْهُ مَا كَانَ طَرِيًّا . قَالَ إِنِّي طَبَخْتُ شَرَابًا وَفِي نَفْسِي مِنْهُ . قَالَ أَكُنْتَ شَارِبَهُ قَبْلَ أَنْ تَطْبُخَهُ قَالَ لاَ . قَالَ فَإِنَّ النَّارَ لاَ تُحِلُّ شَيْئًا قَدْ حَرُمَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5729"
+    },
+    {
+     "hukum": "Shahih mauquf",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5729"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5730",
+   "kitab": "nasai",
+   "nomor": 5730,
+   "nomor_kutip": 5730,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "مَا يَجُوزُ شُرْبُهُ مِنَ الْعَصِيرِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنِ ابْنِ جُرَيْجٍ، قِرَاءَةً أَخْبَرَنِي عَطَاءٌ، قَالَ سَمِعْتُ ابْنَ عَبَّاسٍ، يَقُولُ وَاللَّهِ مَا تُحِلُّ النَّارُ شَيْئًا وَلاَ تُحَرِّمُهُ . قَالَ ثُمَّ فَسَّرَ لِي قَوْلَهُ لاَ تُحِلُّ شَيْئًا لِقَوْلِهِمْ فِي الطِّلاَءِ وَلاَ تُحَرِّمُهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih juga",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5730"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5731",
+   "kitab": "nasai",
+   "nomor": 5731,
+   "nomor_kutip": 5731,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "الْوُضُوءُ مِمَّا مَسَّتِ النَّارُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ حَيْوَةَ بْنِ شُرَيْحٍ، قَالَ أَخْبَرَنِي عُقَيْلٌ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، قَالَ اشْرَبِ الْعَصِيرَ مَا لَمْ يُزْبِدْ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5731"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5732",
+   "kitab": "nasai",
+   "nomor": 5732,
+   "nomor_kutip": 5732,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "الْوُضُوءُ مِمَّا مَسَّتِ النَّارُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ هِشَامِ بْنِ عَائِذٍ الأَسَدِيِّ، قَالَ سَأَلْتُ إِبْرَاهِيمَ عَنِ الْعَصِيرِ، قَالَ اشْرَبْهُ حَتَّى يَغْلِيَ مَا لَمْ يَتَغَيَّرْ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5732"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5732"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5733",
+   "kitab": "nasai",
+   "nomor": 5733,
+   "nomor_kutip": 5733,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "الْوُضُوءُ مِمَّا مَسَّتِ النَّارُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ عَبْدِ الْمَلِكِ، عَنْ عَطَاءٍ، فِي الْعَصِيرِ قَالَ اشْرَبْهُ حَتَّى يَغْلِيَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5733"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5734",
+   "kitab": "nasai",
+   "nomor": 5734,
+   "nomor_kutip": 5734,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "الْوُضُوءُ مِمَّا مَسَّتِ النَّارُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ دَاوُدَ، عَنِ الشَّعْبِيِّ، قَالَ اشْرَبْهُ ثَلاَثَةَ أَيَّامٍ إِلاَّ أَنْ يَغْلِيَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5734"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5735",
+   "kitab": "nasai",
+   "nomor": 5735,
+   "nomor_kutip": 5735,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الْأَنْبِذَةِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنِي عَمْرُو بْنُ عُثْمَانَ بْنِ سَعِيدِ بْنِ كَثِيرٍ، قَالَ حَدَّثَنَا بَقِيَّةُ، قَالَ حَدَّثَنِي الأَوْزَاعِيُّ، عَنْ يَحْيَى بْنِ أَبِي عَمْرٍو، عَنْ عَبْدِ اللَّهِ بْنِ الدَّيْلَمِيِّ، عَنْ أَبِيهِ، فَيْرُوزَ قَالَ قَدِمْتُ عَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقُلْتُ يَا رَسُولَ اللَّهِ إِنَّا أَصْحَابُ كَرْمٍ وَقَدْ أَنْزَلَ اللَّهُ عَزَّ وَجَلَّ تَحْرِيمَ الْخَمْرِ فَمَاذَا نَصْنَعُ قَالَ \" تَتَّخِذُونَهُ زَبِيبًا \" . قُلْتُ فَنَصْنَعُ بِالزَّبِيبِ مَاذَا قَالَ \" تَنْقَعُونَهُ عَلَى غَدَائِكُمْ وَتَشْرَبُونَهُ عَلَى عَشَائِكُمْ وَتَنْقَعُونَهُ عَلَى عَشَائِكُمْ وَتَشْرَبُونَهُ عَلَى غَدَائِكُمْ \" . قُلْتُ أَفَلاَ نُؤَخِّرُهُ حَتَّى يَشْتَدَّ قَالَ \" لاَ تَجْعَلُوهُ فِي الْقُلَلِ وَاجْعَلُوهُ فِي الشِّنَانِ فَإِنَّهُ إِنْ تَأَخَّرَ صَارَ خَلاًّ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5735"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5735"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5736",
+   "kitab": "nasai",
+   "nomor": 5736,
+   "nomor_kutip": 5736,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الْأَنْبِذَةِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا عِيسَى بْنُ مُحَمَّدٍ أَبُو عُمَيْرِ بْنُ النَّحَّاسِ، عَنْ ضَمْرَةَ، عَنِ الشَّيْبَانِيِّ، عَنِ ابْنِ الدَّيْلَمِيِّ، عَنْ أَبِيهِ، قَالَ قُلْنَا يَا رَسُولَ اللَّهِ إِنَّ لَنَا أَعْنَابًا فَمَاذَا نَصْنَعُ بِهَا قَالَ \" زَبِّبُوهَا \" . قُلْنَا فَمَا نَصْنَعُ بِالزَّبِيبِ قَالَ \" انْبِذُوهُ عَلَى غَدَائِكُمْ وَاشْرَبُوهُ عَلَى عَشَائِكُمْ وَانْبِذُوهُ عَلَى عَشَائِكُمْ وَاشْرَبُوهُ عَلَى غَدَائِكُمْ وَانْبِذُوهُ فِي الشِّنَانِ وَلاَ تَنْبِذُوهُ فِي الْقِلاَلِ فَإِنَّهُ إِنْ تَأَخَّرَ صَارَ خَلاًّ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5736"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5736"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5737",
+   "kitab": "nasai",
+   "nomor": 5737,
+   "nomor_kutip": 5737,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الْأَنْبِذَةِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا أَبُو دَاوُدَ الْحَرَّانِيُّ، قَالَ حَدَّثَنَا يَعْلَى بْنُ عُبَيْدٍ، قَالَ حَدَّثَنَا مُطِيعٌ، عَنْ أَبِي عُمَرَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ كَانَ يُنْبَذُ لِرَسُولِ اللَّهِ صلى الله عليه وسلم فَيَشْرَبُهُ مِنَ الْغَدِ وَمِنْ بَعْدِ الْغَدِ فَإِذَا كَانَ مَسَاءُ الثَّالِثَةِ فَإِنْ بَقِيَ فِي الإِنَاءِ شَىْءٌ لَمْ يَشْرَبُوهُ أُهْرِيقَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5737"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5737"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5738",
+   "kitab": "nasai",
+   "nomor": 5738,
+   "nomor_kutip": 5738,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الْأَنْبِذَةِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا يَحْيَى بْنُ آدَمَ، قَالَ حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاقَ، عَنْ يَحْيَى بْنِ عُبَيْدٍ الْبَهْرَانِيِّ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يُنْقَعُ لَهُ الزَّبِيبُ فَيَشْرَبُهُ يَوْمَهُ وَالْغَدَ وَبَعْدَ الْغَدِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih berdasarkan hadis sebelumnya (5737)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5738"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5738"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5739",
+   "kitab": "nasai",
+   "nomor": 5739,
+   "nomor_kutip": 5739,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الْأَنْبِذَةِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا وَاصِلُ بْنُ عَبْدِ الأَعْلَى، عَنِ ابْنِ فُضَيْلٍ، عَنِ الأَعْمَشِ، عَنْ يَحْيَى بْنِ أَبِي عُمَرَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُنْبَذُ لَهُ نَبِيذُ الزَّبِيبِ مِنَ اللَّيْلِ فَيَجْعَلُهُ فِي سِقَاءٍ فَيَشْرَبُهُ يَوْمَهُ ذَلِكَ وَالْغَدَ وَبَعْدَ الْغَدِ فَإِذَا كَانَ مِنْ آخِرِ الثَّالِثَةِ سَقَاهُ أَوْ شَرِبَهُ فَإِنْ أَصْبَحَ مِنْهُ شَىْءٌ أَهْرَاقَهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5739"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5739"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5740",
+   "kitab": "nasai",
+   "nomor": 5740,
+   "nomor_kutip": 5740,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الْأَنْبِذَةِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّهُ كَانَ يُنْبَذُ لَهُ فِي سِقَاءِ الزَّبِيبِ غُدْوَةً فَيَشْرَبُهُ مِنَ اللَّيْلِ وَيُنْبَذُ لَهُ عَشِيَّةً فَيَشْرَبُهُ غُدْوَةً وَكَانَ يَغْسِلُ الأَسْقِيَةَ وَلاَ يَجْعَلُ فِيهَا دُرْدِيًّا وَلاَ شَيْئًا . قَالَ نَافِعٌ فَكُنَّا نَشْرَبُهُ مِثْلَ الْعَسَلِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5740"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5741",
+   "kitab": "nasai",
+   "nomor": 5741,
+   "nomor_kutip": 5741,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الْأَنْبِذَةِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ بَسَّامٍ، قَالَ سَأَلْتُ أَبَا جَعْفَرٍ عَنِ النَّبِيذِ، قَالَ كَانَ عَلِيُّ بْنُ حُسَيْنٍ رضي الله عنه يُنْبَذُ لَهُ مِنَ اللَّيْلِ فَيَشْرَبُهُ غُدْوَةً وَيُنْبَذُ لَهُ غُدْوَةً فَيَشْرَبُهُ مِنَ اللَّيْلِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5741"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5742",
+   "kitab": "nasai",
+   "nomor": 5742,
+   "nomor_kutip": 5742,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الْأَنْبِذَةِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، قَالَ سَمِعْتُ سُفْيَانَ، سُئِلَ عَنِ النَّبِيذِ، قَالَ انْتَبِذْ عَشِيًّا وَاشْرَبْهُ غُدْوَةً .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5742"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:5743",
+   "kitab": "nasai",
+   "nomor": 5743,
+   "nomor_kutip": 5743,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 51,
+   "bab": "ذِكْرُ مَا يَجُوزُ شُرْبُهُ مِنَ الْأَنْبِذَةِ وَمَا لَا يَجُوزُ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي عُثْمَانَ، وَلَيْسَ، بِالنَّهْدِيِّ أَنَّ أُمَّ الْفَضْلِ، أَرْسَلَتْ إِلَى أَنَسِ بْنِ مَالِكٍ تَسْأَلُهُ عَنْ نَبِيذِ الْجَرِّ فَحَدَّثَهَا عَنِ النَّضْرِ ابْنِهِ أَنَّهُ كَانَ يُنْبَذُ فِي جَرٍّ يُنْبَذُ غُدْوَةً وَيَشْرَبُهُ عَشِيَّةً .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 5743"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 5743"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  }
+ ]
+}

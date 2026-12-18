@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Jika memakai data ini, mohon cantumkan sumbernya seperti di bawah. / If you use this data, please cite it as below."
+title: "Al-Kutub as-Sittah — Portal Hadis Markaz Inayah"
+type: dataset
+authors:
+  - name: "Markaz Inayah"
+    website: "https://markazinayah.com"
+license: CC-BY-NC-4.0
+url: "https://markazinayah.com"
+version: "1.1.0"
+keywords:
+  - hadis
+  - hadith
+  - kutubus sittah
+  - terjemah Indonesia
+  - gharib al-hadits

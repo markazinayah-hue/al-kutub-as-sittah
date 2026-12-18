@@ -1,0 +1,1457 @@
+{
+ "kitab": "abudawud",
+ "paket": "0099",
+ "versi": "1.1.0",
+ "hadis": [
+  {
+   "id": "abudawud:4901",
+   "kitab": "abudawud",
+   "nomor": 4901,
+   "nomor_kutip": 4901,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي النَّهْيِ عَنِ البَغْيِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ بْنِ سُفْيَانَ، أَخْبَرَنَا عَلِيُّ بْنُ ثَابِتٍ، عَنْ عِكْرِمَةَ بْنِ عَمَّارٍ، قَالَ حَدَّثَنِي ضَمْضَمُ بْنُ جَوْسٍ، قَالَ قَالَ أَبُو هُرَيْرَةَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" كَانَ رَجُلاَنِ فِي بَنِي إِسْرَائِيلَ مُتَآخِيَيْنِ فَكَانَ أَحَدُهُمَا يُذْنِبُ وَالآخَرُ مُجْتَهِدٌ فِي الْعِبَادَةِ فَكَانَ لاَ يَزَالُ الْمُجْتَهِدُ يَرَى الآخَرَ عَلَى الذَّنْبِ فَيَقُولُ أَقْصِرْ . فَوَجَدَهُ يَوْمًا عَلَى ذَنْبٍ فَقَالَ لَهُ أَقْصِرْ فَقَالَ خَلِّنِي وَرَبِّي أَبُعِثْتَ عَلَىَّ رَقِيبًا فَقَالَ وَاللَّهِ لاَ يَغْفِرُ اللَّهُ لَكَ أَوْ لاَ يُدْخِلُكَ اللَّهُ الْجَنَّةَ . فَقُبِضَ أَرْوَاحُهُمَا فَاجْتَمَعَا عِنْدَ رَبِّ الْعَالَمِينَ فَقَالَ لِهَذَا الْمُجْتَهِدِ أَكُنْتَ بِي عَالِمًا أَوْ كُنْتَ عَلَى مَا فِي يَدِي قَادِرًا وَقَالَ لِلْمُذْنِبِ اذْهَبْ فَادْخُلِ الْجَنَّةَ بِرَحْمَتِي وَقَالَ لِلآخَرِ اذْهَبُوا بِهِ إِلَى النَّارِ \" . قَالَ أَبُو هُرَيْرَةَ وَالَّذِي نَفْسِي بِيَدِهِ لَتَكَلَّمَ بِكَلِمَةٍ أَوْبَقَتْ دُنْيَاهُ وَآخِرَتَهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4901"
+    },
+    {
+     "hukum": "Sanadnya Hasan, dan matannya gharib, Ikrimah ibn Ammar menyendiri dengannya; ia—meskipun termasuk perawi Muslim—ada kritik yang menurunkannya dari derajat Shahih, dan ia meriwayatkan hadis-hadis gharib yang tidak diikuti seorang pun",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4901"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4902",
+   "kitab": "abudawud",
+   "nomor": 4902,
+   "nomor_kutip": 4902,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي النَّهْيِ عَنِ البَغْيِ",
+   "arab": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ عُلَيَّةَ، عَنْ عُيَيْنَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي بَكْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَا مِنْ ذَنْبٍ أَجْدَرُ أَنْ يُعَجِّلَ اللَّهُ تَعَالَى لِصَاحِبِهِ الْعُقُوبَةَ فِي الدُّنْيَا - مَعَ مَا يَدَّخِرُ لَهُ فِي الآخِرَةِ - مِثْلُ الْبَغْىِ وَقَطِيعَةِ الرَّحِمِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4902"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4902"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4903",
+   "kitab": "abudawud",
+   "nomor": 4903,
+   "nomor_kutip": 4903,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْحَسَدِ",
+   "arab": "حَدَّثَنَا عُثْمَانُ بْنُ صَالِحٍ الْبَغْدَادِيُّ، حَدَّثَنَا أَبُو عَامِرٍ، - يَعْنِي عَبْدَ الْمَلِكِ بْنَ عَمْرٍو - حَدَّثَنَا سُلَيْمَانُ بْنُ بِلاَلٍ، عَنْ إِبْرَاهِيمَ بْنِ أَبِي أَسِيدٍ، عَنْ جَدِّهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" إِيَّاكُمْ وَالْحَسَدَ فَإِنَّ الْحَسَدَ يَأْكُلُ الْحَسَنَاتِ كَمَا تَأْكُلُ النَّارُ الْحَطَبَ \" . أَوْ قَالَ \" الْعُشْبَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4903"
+    },
+    {
+     "hukum": "Hadis Hasan li ghairihi, dan sanad ini dhaif karena tidak dikenalnya kakek Ibrahim ibn Abi Asid",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4903"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4904",
+   "kitab": "abudawud",
+   "nomor": 4904,
+   "nomor_kutip": 4904,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْحَسَدِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ صَالِحٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، قَالَ أَخْبَرَنِي سَعِيدُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ أَبِي الْعَمْيَاءِ، أَنَّ سَهْلَ بْنَ أَبِي أُمَامَةَ، حَدَّثَهُ أَنَّهُ، دَخَلَ هُوَ وَأَبُوهُ عَلَى أَنَسِ بْنِ مَالِكٍ بِالْمَدِينَةِ فِي زَمَانِ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ وَهُوَ أَمِيرُ الْمَدِينَةِ فَإِذَا هُوَ يُصَلِّي صَلاَةً خَفِيفَةً دَقِيقَةً كَأَنَّهَا صَلاَةُ مُسَافِرٍ أَوْ قَرِيبًا مِنْهَا فَلَمَّا سَلَّمَ قَالَ أَبِي يَرْحَمُكَ اللَّهُ أَرَأَيْتَ هَذِهِ الصَّلاَةَ الْمَكْتُوبَةَ أَوْ شَىْءٌ تَنَفَّلْتَهُ قَالَ إِنَّهَا الْمَكْتُوبَةُ وَإِنَّهَا لَصَلاَةُ رَسُولِ اللَّهِ صلى الله عليه وسلم مَا أَخْطَأْتُ إِلاَّ شَيْئًا سَهَوْتُ عَنْهُ - فَقَالَ - إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَقُولُ \" لاَ تُشَدِّدُوا عَلَى أَنْفُسِكُمْ فَيُشَدَّدَ عَلَيْكُمْ فَإِنَّ قَوْمًا شَدَّدُوا عَلَى أَنْفُسِهِمْ فَشَدَّدَ اللَّهُ عَلَيْهِمْ فَتِلْكَ بَقَايَاهُمْ فِي الصَّوَامِعِ وَالدِّيَارِ { رَهْبَانِيَّةً ابْتَدَعُوهَا مَا كَتَبْنَاهَا عَلَيْهِمْ } \" . ثُمَّ غَدَا مِنَ الْغَدِ فَقَالَ أَلاَ تَرْكَبُ لِتَنْظُرَ وَلِتَعْتَبِرَ قَالَ نَعَمْ فَرَكِبُوا جَمِيعًا فَإِذَا هُمْ بِدِيَارٍ بَادَ أَهْلُهَا وَانْقَضَوْا وَفَنَوْا خَاوِيَةً عَلَى عُرُوشِهَا فَقَالَ \" أَتَعْرِفُ هَذِهِ الدِّيَارَ \" . فَقُلْتُ مَا أَعْرَفَنِي بِهَا وَبِأَهْلِهَا هَذِهِ دِيَارُ قَوْمٍ أَهْلَكَهُمُ الْبَغْىُ وَالْحَسَدُ إِنَّ الْحَسَدَ يُطْفِئُ نُورَ الْحَسَنَاتِ وَالْبَغْىُ يُصَدِّقُ ذَلِكَ أَوْ يُكَذِّبُهُ وَالْعَيْنُ تَزْنِي وَالْكَفُّ وَالْقَدَمُ وَالْجَسَدُ وَاللِّسَانُ وَالْفَرْجُ يُصَدِّقُ ذَلِكَ أَوْ يُكَذِّبُهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4904"
+    },
+    {
+     "hukum": "Hadis Hasan li ghairihi, dan sanad ini memungkinkan untuk dihasankan, semua perawinya tsiqah selain Sa'id ibn Abdurrahman ibn Abi al-Amya'",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4904"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4905",
+   "kitab": "abudawud",
+   "nomor": 4905,
+   "nomor_kutip": 4905,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي اللَّعْنِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ صَالِحٍ، حَدَّثَنَا يَحْيَى بْنُ حَسَّانَ، حَدَّثَنَا الْوَلِيدُ بْنُ رَبَاحٍ، قَالَ سَمِعْتُ نِمْرَانَ، يَذْكُرُ عَنْ أُمِّ الدَّرْدَاءِ، قَالَتْ سَمِعْتُ أَبَا الدَّرْدَاءِ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" إِنَّ الْعَبْدَ إِذَا لَعَنَ شَيْئًا صَعِدَتِ اللَّعْنَةُ إِلَى السَّمَاءِ فَتُغْلَقُ أَبْوَابُ السَّمَاءِ دُونَهَا ثُمَّ تَهِبْطُ إِلَى الأَرْضِ فَتُغْلَقُ أَبْوَابُهَا دُونَهَا ثُمَّ تَأْخُذُ يَمِينًا وَشِمَالاً فَإِذَا لَمْ تَجِدْ مَسَاغًا رَجَعَتْ إِلَى الَّذِي لُعِنَ فَإِنْ كَانَ لِذَلِكَ أَهْلاً وَإِلاَّ رَجَعَتْ إِلَى قَائِلِهَا \" . قَالَ أَبُو دَاوُدَ قَالَ مَرْوَانُ بْنُ مُحَمَّدٍ هُوَ رَبَاحُ بْنُ الْوَلِيدِ سَمِعَ مِنْهُ وَذَكَرَ أَنَّ يَحْيَى بْنَ حَسَّانَ وَهِمَ فِيهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4905"
+    },
+    {
+     "hukum": "Sanadnya memungkinkan untuk dihasankan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4905"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4906",
+   "kitab": "abudawud",
+   "nomor": 4906,
+   "nomor_kutip": 4906,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي اللَّعْنِ",
+   "arab": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا هِشَامٌ، حَدَّثَنَا قَتَادَةُ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدُبٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" لاَ تَلاَعَنُوا بِلَعْنَةِ اللَّهِ وَلاَ بِغَضَبِ اللَّهِ وَلاَ بِالنَّارِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4906"
+    },
+    {
+     "hukum": "Hadis Hasan li ghairihi, para perawinya tsiqah perawi ash-Shahih, kecuali ada 'an'anah al-Hasan al-Bashri di dalamnya",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4906"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4907",
+   "kitab": "abudawud",
+   "nomor": 4907,
+   "nomor_kutip": 4907,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي اللَّعْنِ",
+   "arab": "حَدَّثَنَا هَارُونُ بْنُ زَيْدِ بْنِ أَبِي الزَّرْقَاءِ، حَدَّثَنَا أَبِي، حَدَّثَنَا هِشَامُ بْنُ سَعْدٍ، عَنْ أَبِي حَازِمٍ، وَزَيْدِ بْنِ أَسْلَمَ، أَنَّ أُمَّ الدَّرْدَاءِ، قَالَتْ سَمِعْتُ أَبَا الدَّرْدَاءِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" لاَ يَكُونُ اللَّعَّانُونَ شُفَعَاءَ وَلاَ شُهَدَاءَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4907"
+    },
+    {
+     "hukum": "Hadis Shahih, dan sanad ini Hasan karena Hisyam ibn Sa'd, padanya ada kritik yang menurunkannya dari derajat Shahih meskipun ia perawi Muslim, dan ia telah dimutaba'ah; perawi lainnya tsiqah",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4907"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4908",
+   "kitab": "abudawud",
+   "nomor": 4908,
+   "nomor_kutip": 4908,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي اللَّعْنِ",
+   "arab": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا أَبَانُ، ح وَحَدَّثَنَا زَيْدُ بْنُ أَخْزَمَ الطَّائِيُّ، حَدَّثَنَا بِشْرُ بْنُ عُمَرَ، حَدَّثَنَا أَبَانُ بْنُ يَزِيدَ الْعَطَّارُ، حَدَّثَنَا قَتَادَةُ، عَنْ أَبِي الْعَالِيَةِ، - قَالَ زَيْدٌ - عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَجُلاً، لَعَنَ الرِّيحَ - وَقَالَ مُسْلِمٌ إِنَّ رَجُلاً نَازَعَتْهُ الرِّيحُ رِدَاءَهُ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم فَلَعَنَهَا - فَقَالَ النَّبِيُّ صلى الله عليه وسلم \" لاَ تَلْعَنْهَا فَإِنَّهَا مَأْمُورَةٌ وَإِنَّهُ مَنْ لَعَنَ شَيْئًا لَيْسَ لَهُ بِأَهْلٍ رَجَعَتِ اللَّعْنَةُ عَلَيْهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4908"
+    },
+    {
+     "hukum": "Hadis Shahih, dan sanad ini para perawinya tsiqah perawi asy-Syaikhain selain Zaid ibn Akhzam—al-Bukhari meriwayatkan darinya dan ia tsiqah—sedangkan jalur Muslim ibn Ibrahim mursal",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4908"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4909",
+   "kitab": "abudawud",
+   "nomor": 4909,
+   "nomor_kutip": 4909,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِيمَنْ دَعَا عَلَى مَنْ ظَلَمَهُ",
+   "arab": "حَدَّثَنَا ابْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا سُفْيَانُ، عَنْ حَبِيبٍ، عَنْ عَطَاءٍ، عَنْ عَائ��شَةَ، رضي الله عنها قَالَتْ سُرِقَ لَهَا شَىْءٌ فَجَعَلَتْ تَدْعُو عَلَيْهِ فَقَالَ لَهَا رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ تُسَبِّخِي عَنْهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4909"
+    },
+    {
+     "hukum": "Sanadnya dhaif, Habib—yaitu Ibnu Abi Tsabit—riwayatnya dari Atha'—yaitu Ibnu Abi Rabah—tidak mahfuzh",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4909"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4910",
+   "kitab": "abudawud",
+   "nomor": 4910,
+   "nomor_kutip": 4910,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِيمَنْ يَهْجُرُ أَخَاهُ الْمُسْلِمَ",
+   "arab": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" لاَ تَبَاغَضُوا وَلاَ تَحَاسَدُوا وَلاَ تَدَابَرُوا وَكُونُوا عِبَادَ اللَّهِ إِخْوَانًا وَلاَ يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلاَثِ لَيَالٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4910"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4910"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4911",
+   "kitab": "abudawud",
+   "nomor": 4911,
+   "nomor_kutip": 4911,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِيمَنْ يَهْجُرُ أَخَاهُ الْمُسْلِمَ",
+   "arab": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عَطَاءِ بْنِ يَزِيدَ اللَّيْثِيِّ، عَنْ أَبِي أَيُّوبَ الأَنْصَارِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" لاَ يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلاَثَةِ أَيَّامٍ يَلْتَقِيَانِ فَيُعْرِضُ هَذَا وَيُعْرِضُ هَذَا وَخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلاَمِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4911"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4911"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4912",
+   "kitab": "abudawud",
+   "nomor": 4912,
+   "nomor_kutip": 4912,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِيمَنْ يَهْجُرُ أَخَاهُ الْمُسْلِمَ",
+   "arab": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ بْنِ مَيْسَرَةَ، وَأَحْمَدُ بْنُ سَعِيدٍ السَّرْخَسِيُّ، أَنَّ أَبَا عَامِرٍ، أَخْبَرَهُمْ قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ هِلاَلٍ، قَالَ حَدَّثَنِي أَبِي، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" لاَ يَحِلُّ لِمُؤْمِنٍ أَنْ يَهْجُرَ مُؤْمِنًا فَوْقَ ثَلاَثٍ فَإِنْ مَرَّتْ بِهِ ثَلاَثٌ فَلْيَلْقَهُ فَلْيُسَلِّمْ عَلَيْهِ فَإِنْ رَدَّ عَلَيْهِ السَّلاَمَ فَقَدِ اشْتَرَكَا فِي الأَجْرِ وَإِنْ لَمْ يَرُدَّ عَلَيْهِ فَقَدْ بَاءَ بِالإِثْمِ \" . زَادَ أَحْمَدُ \" وَخَرَجَ الْمُسَلِّمُ مِنَ الْهِجْرَةِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4912"
+    },
+    {
+     "hukum": "Para perawinya tsiqah kecuali ayah Muhammad ibn Hilal—yaitu Hilal ibn Abi Hilal al-Madani—hanya dua orang yang meriwayatkan darinya, dan Ibnu Hibban menyebutnya dalam ats-Tsiqat; meskipun demikian al-Hafizh Ibnu Hajar menshahihkan sanad hadis ini dalam al-Fath",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4912"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4913",
+   "kitab": "abudawud",
+   "nomor": 4913,
+   "nomor_kutip": 4913,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِيمَنْ يَهْجُرُ أَخَاهُ الْمُسْلِمَ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ خَالِدِ بْنِ عَثْمَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُنِيبِ، - يَعْنِي الْمَدَنِيَّ - قَالَ أَخْبَرَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، رضي الله عنها أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" لاَ يَكُونُ لِمُسْلِمٍ أَنْ يَهْجُرَ مُسْلِمًا فَوْقَ ثَلاَثَةٍ فَإِذَا لَقِيَهُ سَلَّمَ عَلَيْهِ ثَلاَثَ مِرَارٍ كُلُّ ذَلِكَ لاَ يَرُدُّ عَلَيْهِ فَقَدْ بَاءَ بِإِثْمِهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4913"
+    },
+    {
+     "hukum": "Sanadnya kuat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4913"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4914",
+   "kitab": "abudawud",
+   "nomor": 4914,
+   "nomor_kutip": 4914,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِيمَنْ يَهْجُرُ أَخَاهُ الْمُسْلِمَ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ الْبَزَّازُ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَخْبَرَنَا سُفْيَانُ الثَّوْرِيُّ، عَنْ مَنْصُورٍ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلاَثٍ فَمَنْ هَجَرَ فَوْقَ ثَلاَثٍ فَمَاتَ دَخَلَ النَّارَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4914"
+    },
+    {
+     "hukum": "Sanad Shahih, tetapi Muslim meriwayatkannya tanpa ucapan: 'Siapa menghajr di atas tiga lalu mati, ia masuk neraka'",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4914"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4915",
+   "kitab": "abudawud",
+   "nomor": 4915,
+   "nomor_kutip": 4915,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِيمَنْ يَهْجُرُ أَخَاهُ الْمُسْلِمَ",
+   "arab": "حَدَّثَنَا ابْنُ السَّرْحِ، حَدَّثَنَا ابْنُ وَهْبٍ، عَنْ حَيْوَةَ، عَنْ أَبِي عُثْمَانَ الْوَلِيدِ بْنِ أَبِي الْوَلِيدِ، عَنْ عِمْرَانَ بْنِ أَبِي أَنَسٍ، عَنْ أَبِي خِرَاشٍ السُّلَمِيِّ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" مَنْ هَجَرَ أَخَاهُ سَنَةً فَهُوَ كَسَفْكِ دَمِهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4915"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4915"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4916",
+   "kitab": "abudawud",
+   "nomor": 4916,
+   "nomor_kutip": 4916,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِيمَنْ يَهْجُرُ أَخَاهُ الْمُسْلِمَ",
+   "arab": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" تُفْتَحُ أَبْوَابُ الْجَنَّةِ كُلَّ يَوْمِ اثْنَيْنِ وَخَمِيسٍ فَيُغْفَرُ فِي ذَلِكَ الْيَوْمَيْنِ لِكُلِّ عَبْدٍ لاَ يُشْرِكُ بِاللَّهِ شَيْئًا إِلاَّ مَنْ بَيْنَهُ وَبَيْنَ أَخِيهِ شَحْنَاءُ فَيُقَالُ أَنْظِرُوا هَذَيْنِ حَتَّى يَصْطَلِحَا \" . قَالَ أَبُو دَاوُدَ النَّبِيُّ صلى الله عليه وسلم هَجَرَ بَعْضَ نِسَائِهِ أَرْبَعِينَ يَوْمًا وَابْنُ عُمَرَ هَجَرَ ابْنًا لَهُ إِلَى أَنْ مَاتَ . قَالَ أَبُو دَاوُدَ إِذَا كَانَتِ الْهِجْرَةُ لِلَّهِ فَلَيْسَ مِنْ هَذَا بِشَىْءٍ وَإِنَّ عُمَرَ بْنَ عَبْدِ الْعَزِيزِ غَطَّى وَجْهَهُ عَنْ رَجُلٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4916"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4916"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4917",
+   "kitab": "abudawud",
+   "nomor": 4917,
+   "nomor_kutip": 4917,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الظَّنِّ",
+   "arab": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" إِيَّاكُمْ وَالظَّنَّ فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ وَلاَ تَحَسَّسُوا وَلاَ تَجَسَّسُوا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4917"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4917"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4918",
+   "kitab": "abudawud",
+   "nomor": 4918,
+   "nomor_kutip": 4918,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي النَّصِيحَةِ وَالْحِيَاطَةِ",
+   "arab": "حَدَّثَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ الْمُؤَذِّنُ، حَدَّثَنَا ابْنُ وَهْبٍ، عَنْ سُلَيْمَانَ، - يَعْنِي ابْنَ بِلاَلٍ - عَنْ كَثِيرِ بْنِ زَيْدٍ، عَنِ الْوَلِيدِ بْنِ رَبَاحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ \" الْمُؤْمِنُ مِرْآةُ الْمُؤْمِنِ وَالْمُؤْمِنُ أَخُو الْمُؤْمِنِ يَكُفُّ عَلَيْهِ ضَيْعَتَهُ وَيَحُوطُهُ مِنْ وَرَائِهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4918"
+    },
+    {
+     "hukum": "Sanadnya Hasan karena Katsir ibn Zaid—yaitu al-Aslami—ia shaduq hasan al-hadits",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4918"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4919",
+   "kitab": "abudawud",
+   "nomor": 4919,
+   "nomor_kutip": 4919,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي إِصْلَاحِ ذَاتِ الْبَيْنِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلاَءِ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ سَالِمٍ، عَنْ أُمِّ الدَّرْدَاءِ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَلاَ أُخْبِرُكُمْ بِأَفْضَلَ مِنْ دَرَجَةِ الصِّيَامِ وَالصَّلاَةِ وَالصَّدَقَةِ \" . قَالُوا بَلَى . قَالَ \" إِصْلاَحُ ذَاتِ الْبَيْنِ وَفَسَادُ ذَاتِ الْبَيْنِ الْحَالِقَةُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4919"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4919"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4920",
+   "kitab": "abudawud",
+   "nomor": 4920,
+   "nomor_kutip": 4920,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي إِصْلَاحِ ذَاتِ الْبَيْنِ",
+   "arab": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، أَخْبَرَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، ح وَحَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا إِسْمَاعِيلُ، ح وَحَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ شَبُّويَةَ الْمَرْوَزِيُّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أُمِّهِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" لَمْ يَكْذِبْ مَنْ نَمَى بَيْنَ اثْنَيْنِ لِيُصْلِحَ \" . وَقَالَ أَحْمَدُ بْنُ مُحَمَّدٍ وَمُسَدَّدٌ \" لَيْسَ بِالْكَاذِبِ مَنْ أَصْلَحَ بَيْنَ النَّاسِ فَقَالَ خَيْرًا أَوْ نَمَى خَيْرًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4920"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4920"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4921",
+   "kitab": "abudawud",
+   "nomor": 4921,
+   "nomor_kutip": 4921,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي إِصْلَاحِ ذَاتِ الْبَيْنِ",
+   "arab": "حَدَّثَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ الْجِيزِيُّ، حَدَّثَنَا أَبُو الأَسْوَدِ، عَنْ نَافِعٍ، - يَعْنِي ابْنَ يَزِيدَ - عَنِ ابْنِ الْهَادِ، أَنَّ عَبْدَ الْوَهَّابِ بْنَ أَبِي بَكْرٍ، حَدَّثَهُ عَنِ ابْنِ شِهَابٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أُمِّهِ أُمِّ كُلْثُومٍ بِنْتِ عُقْبَةَ، قَالَتْ مَا سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يُرَخِّصُ فِي شَىْءٍ مِنَ الْكَذِبِ إِلاَّ فِي ثَلاَثٍ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَقُولُ \" لاَ أَعُدُّهُ كَاذِبًا الرَّجُلُ يُصْلِحُ بَيْنَ النَّاسِ يَقُولُ الْقَوْلَ وَلاَ يُرِيدُ بِهِ إِلاَّ الإِصْلاَحَ وَالرَّجُلُ يَقُولُ فِي الْحَرْبِ وَالرَّجُلُ يُحَدِّثُ امْرَأَتَهُ وَالْمَرْأَةُ تُحَدِّثُ زَوْجَهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4921"
+    },
+    {
+     "hukum": "Hadis ini tidak sahih dirafakkan kepada Nabi ﷺ, ia hanyalah mudraj dari ucapan az-Zuhri",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4921"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4922",
+   "kitab": "abudawud",
+   "nomor": 4922,
+   "nomor_kutip": 4922,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي النَّهْيِ عَنِ الْغِنَاءِ",
+   "arab": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا بِشْرٌ، عَنْ خَالِدِ بْنِ ذَكْوَانَ، عَنِ الرُّبَيِّعِ بِنْتِ مُعَوِّذِ بْنِ عَفْرَاءَ، قَالَتْ جَاءَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَدَخَلَ عَلَىَّ صَبِيحَةَ بُنِيَ بِي فَجَلَسَ عَلَى فِرَاشِي كَمَجْلِسِكَ مِنِّي فَجَعَلَتْ جُوَيْرِيَاتٌ يَضْرِبْنَ بِدُفٍّ لَهُنَّ وَيَنْدُبْنَ مَنْ قُتِلَ مِنْ آبَائِي يَوْمَ بَدْرٍ إِلَى أَنْ قَالَتْ إِحْدَاهُنَّ وَفِينَا نَبِيُّ يَعْلَمُ مَا فِي غَدٍ . فَقَالَ \" دَعِي هَذِهِ وَقُولِي الَّذِي كُنْتِ تَقُولِينَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4922"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4922"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4923",
+   "kitab": "abudawud",
+   "nomor": 4923,
+   "nomor_kutip": 4923,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي النَّهْيِ عَنِ الْغِنَاءِ",
+   "arab": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ لَمَّا قَدِمَ رَسُولُ اللَّهِ صلى الله عليه وسلم الْمَدِينَةَ لَعِبَتِ الْحَبَشَةُ لِقُدُومِهِ فَرَحًا بِذَلِكَ لَعِبُوا بِحِرَابِهِمْ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4923"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4923"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4924",
+   "kitab": "abudawud",
+   "nomor": 4924,
+   "nomor_kutip": 4924,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابُ كَرَاهِيَةِ الْغِنَاءِ وَالزَّمْرِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ عُبَيْدِ اللَّهِ الْغُدَانِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا سَعِيدُ بْنُ عَبْدِ الْعَزِيزِ، عَنْ سُلَيْمَانَ بْنِ مُوسَى، عَنْ نَافِعٍ، قَالَ سَمِعَ ابْنُ عُمَرَ، مِزْمَارًا - قَالَ - فَوَضَعَ أُصْبُعَيْهِ عَلَى أُذُنَيْهِ وَنَأَى عَنِ الطَّرِيقِ وَقَالَ لِي يَا نَافِعُ هَلْ تَسْمَعُ شَيْئًا قَالَ فَقُلْتُ لاَ . قَالَ فَرَفَعَ أُصْبُعَيْهِ مِنْ أُذُنَيْهِ وَقَالَ كُنْتُ مَعَ النَّبِيِّ صلى الله عليه وسلم فَسَمِعَ مِثْلَ هَذَا فَصَنَعَ مِثْلَ هَذَا . قَالَ أَبُو عَلِيٍّ اللُّؤْلُؤِيُّ سَمِعْتُ أَبَا دَاوُدَ يَقُولُ هَذَا حَدِيثٌ مُنْكَرٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4924"
+    },
+    {
+     "hukum": "Hadis Hasan, al-Walid ibn Muslim meskipun melakukan tadlis taswiyah namun ia telah dimutaba'ah, dan Sulaiman ibn Musa faqih shaduq hasan al-hadits, dan al-Muth'im ibn al-Miqdam serta Maimun ibn Mahran memutaba'ahnya di sisi penyusun",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4924"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4925",
+   "kitab": "abudawud",
+   "nomor": 4925,
+   "nomor_kutip": 4925,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابُ كَرَاهِيَةِ الْغِنَاءِ وَالزَّمْرِ",
+   "arab": "حَدَّثَنَا مَحْمُودُ بْنُ خَالِدٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا مُطْعِمُ بْنُ الْمِقْدَامِ، قَالَ حَدَّثَنَا نَافِعٌ، قَالَ كُنْتُ رِدْفَ ابْنِ عُمَرَ إِذْ مَرَّ بِرَاعٍ يَزْمُرُ فَذَكَرَ نَحْوَهُ . قَالَ أَبُو دَاوُدَ أُدْخِلَ بَيْنَ مُطْعِمٍ وَنَافِعٍ سُلَيْمَانُ بْنُ مُوسَى .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4925"
+    },
+    {
+     "hukum": "Hadis Hasan, ayah Mahmud yaitu Khalid ibn Yazid as-Sulami shaduq hasan al-hadits",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4925"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4926",
+   "kitab": "abudawud",
+   "nomor": 4926,
+   "nomor_kutip": 4926,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابُ كَرَاهِيَةِ الْغِنَاءِ وَالزَّمْرِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ جَعْفَرٍ الرَّقِّيُّ، قَالَ حَدَّثَنَا أَبُو الْمَلِيحِ، عَنْ مَيْمُونٍ، عَنْ نَافِعٍ، قَالَ كُنَّا مَعَ ابْنِ عُمَرَ فَسَمِعَ صَوْتَ، زَامِرٍ فَذَكَرَ نَحْوَهُ . قَالَ أَبُو دَاوُدَ وَهَذَا أَنْكَرُهَا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4926"
+    },
+    {
+     "hukum": "Hadis Hasan, dan sanad ini kuat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4926"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4927",
+   "kitab": "abudawud",
+   "nomor": 4927,
+   "nomor_kutip": 4927,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابُ كَرَاهِيَةِ الْغِنَاءِ وَالزَّمْرِ",
+   "arab": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا سَلاَّمُ بْنُ مِسْكِينٍ، عَنْ شَيْخٍ، شَهِدَ أَبَا وَائِلٍ فِي وَلِيمَةٍ فَجَعَلُوا يَلْعَبُونَ يَتَلَعَّبُونَ يُغَنُّونَ فَحَلَّ أَبُو وَائِلٍ حَبْوَتَهُ وَقَالَ سَمِعْتُ عَبْدَ اللَّهِ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" الْغِنَاءُ يُنْبِتُ النِّفَاقَ فِي الْقَلْبِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4927"
+    },
+    {
+     "hukum": "Sanadnya dhaif karena tidak dikenalnya syaikh yang meriwayatkan dari Abu Wa'il",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4927"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4928",
+   "kitab": "abudawud",
+   "nomor": 4928,
+   "nomor_kutip": 4928,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْحُكْمِ فِي الْمُخَنَّثِينَ",
+   "arab": "حَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ، وَمُحَمَّدُ بْنُ الْعَلاَءِ، أَنَّ أَبَا أُسَامَةَ، أَخْبَرَهُمْ عَنْ مُفَضَّلِ بْنِ يُونُسَ، عَنِ الأَوْزَاعِيِّ، عَنْ أَبِي يَسَارٍ الْقُرَشِيِّ، عَنْ أَبِي هَاشِمٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم أُتِيَ بِمُخَنَّثٍ قَدْ خَضَبَ يَدَيْهِ وَرِجْلَيْهِ بِالْحِنَّاءِ فَقَالَ النَّبِيُّ صلى الله عليه وسلم \" مَا بَالُ هَذَا \" . فَقِيلَ يَا رَسُولَ اللَّهِ يَتَشَبَّهُ بِالنِّسَاءِ . فَأُمِرَ بِهِ فَنُفِيَ إِلَى النَّقِيعِ فَقَالُوا يَا رَسُولَ اللَّهِ أَلاَ نَقْتُلُهُ فَقَالَ \" إِنِّي نُهِيتُ عَنْ قَتْلِ الْمُصَلِّينَ \" . قَالَ أَبُو أُسَامَةَ وَالنَّقِيعُ نَاحِيَةٌ عَنِ الْمَدِينَةِ وَلَيْسَ بِالْبَقِيعِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4928"
+    },
+    {
+     "hukum": "Sanadnya dhaif karena tidak dikenalnya Abu Yasar dan Abu Hasyim—yaitu ad-Dausi—dan al-Hafizh al-Mundziri mengingkari matannya",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4928"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4929",
+   "kitab": "abudawud",
+   "nomor": 4929,
+   "nomor_kutip": 4929,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْحُكْمِ فِي الْمُخَنَّثِينَ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامٍ، - يَعْنِي ابْنَ عُرْوَةَ - عَنْ أَبِيهِ، عَنْ زَيْنَبَ بِنْتِ أُمِّ سَلَمَةَ، عَنْ أُمِّ سَلَمَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم دَخَلَ عَلَيْهَا وَعِنْدَهَا مُخَنَّثٌ وَهُوَ يَقُولُ لِعَبْدِ اللَّهِ أَخِيهَا إِنْ يَفْتَحِ اللَّهُ الطَّائِفَ غَدًا دَلَلْتُكَ عَلَى امْرَأَةٍ تُقْبِلُ بِأَرْبَعٍ وَتُدْبِرُ بِثَمَانٍ . فَقَالَ النَّبِيُّ صلى الله عليه وسلم \" أَخْرِجُوهُمْ مِنْ بُيُوتِكُمْ \" . قَالَ أَبُو دَاوُدَ الْمَرْأَةُ كَانَ لَهَا أَرْبَعُ عُكَنٍ فِي بَطْنِهَا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4929"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4929"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4930",
+   "kitab": "abudawud",
+   "nomor": 4930,
+   "nomor_kutip": 4930,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْحُكْمِ فِي الْمُخَنَّثِينَ",
+   "arab": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم لَعَنَ الْمُخَنَّثِينَ مِنَ الرِّجَالِ وَالْمُتَرَجِّلاَتِ مِنَ النِّسَاءِ وَقَالَ \" أَخْرِجُوهُمْ مِنْ بُيُوتِكُمْ وَأَخْرِجُوا فُلاَنًا وَفُلاَنًا \" . يَعْنِي الْمُخَنَّثِينَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4930"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4930"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4931",
+   "kitab": "abudawud",
+   "nomor": 4931,
+   "nomor_kutip": 4931,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي اللَّعِبِ بِالْبَنَاتِ",
+   "arab": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا حَمَّادٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ كُنْتُ أَلْعَبُ بِالْبَنَاتِ فَرُبَّمَا دَخَلَ عَلَىَّ رَسُولُ اللَّهِ صلى الله عليه وسلم وَعِنْدِي الْجَوَارِي فَإِذَا دَخَلَ خَرَجْنَ وَإِذَا خَرَجَ دَخَلْنَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4931"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4931"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4932",
+   "kitab": "abudawud",
+   "nomor": 4932,
+   "nomor_kutip": 4932,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي اللَّعِبِ بِالْبَنَاتِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ عَوْفٍ، حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، أَخْبَرَنَا يَحْيَى بْنُ أَيُّوبَ، قَالَ حَدَّثَنِي عُمَارَةُ بْنُ غَزِيَّةَ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ، حَدَّثَهُ عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَائِشَةَ، رضي الله عنها قَالَتْ قَدِمَ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنْ غَزْوَةِ تَبُوكَ أَوْ خَيْبَرَ وَفِي سَهْوَتِهَا سِتْرٌ فَهَبَّتْ رِيحٌ فَكَشَفَتْ نَاحِيَةَ السِّتْرِ عَنْ بَنَاتٍ لِعَائِشَةَ لُعَبٍ فَقَالَ \" مَا هَذَا يَا عَائِشَةُ \" . قَالَتْ بَنَاتِي . وَرَأَى بَيْنَهُنَّ فَرَسًا لَهُ جَنَاحَانِ مِنْ رِقَاعٍ فَقَالَ \" مَا هَذَا الَّذِي أَرَى وَسْطَهُنَّ \" . قَالَتْ فَرَسٌ . قَالَ \" وَمَا هَذَا الَّذِي عَلَيْهِ \" . قَالَتْ جَنَاحَانِ . قَالَ \" فَرَسٌ لَهُ جَنَاحَانِ \" . قَالَتْ أَمَا سَمِعْتَ أَنَّ لِسُلَيْمَانَ خَيْلاً لَهَا أَجْنِحَةٌ قَالَتْ فَضَحِكَ حَتَّى رَأَيْتُ نَوَاجِذَهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4932"
+    },
+    {
+     "hukum": "Hadis Shahih, dan sanad ini Hasan karena Yahya ibn Ayyub—yaitu al-Ghafiqi—shaduq, perawi lainnya tsiqah",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4932"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4933",
+   "kitab": "abudawud",
+   "nomor": 4933,
+   "nomor_kutip": 4933,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْأُرْجُوحَةِ",
+   "arab": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادٌ، ح وَحَدَّثَنَا بِشْرُ بْنُ خَالِدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، قَالاَ حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم تَزَوَّجَنِي وَأَنَا بِنْتُ سَبْعِ سِنِينَ فَلَمَّا قَدِمْنَا الْمَدِينَةَ أَتَيْنَ نِسْوَةٌ - وَقَالَ بِشْرٌ فَأَتَتْنِي أُمُّ رُومَانَ - وَأَنَا عَلَى أُرْجُوحَةٍ فَذَهَبْنَ بِي وَهَيَّأْنَنِي وَصَنَعْنَنِي فَأُتِيَ بِي رَسُولُ اللَّهِ صلى الله عليه وسلم فَبَنَى بِي وَأَنَا ابْنَةُ تِسْعٍ فَوَقَفَتْ بِي عَلَى الْبَابِ فَقُلْتُ هِيهْ هِيهْ - قَالَ أَبُو دَاوُدَ أَىْ تَنَفَّسَتْ - فَأُدْخِلْتُ بَيْتًا فَإِذَا فِيهِ نِسْوَةٌ مِنَ الأَنْصَارِ فَقُلْنَ عَلَى الْخَيْرِ وَالْبَرَكَةِ . دَخَلَ حَدِيثُ أَحَدِهِمَا فِي الآخَرِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4933"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4933"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4934",
+   "kitab": "abudawud",
+   "nomor": 4934,
+   "nomor_kutip": 4934,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْأُرْجُوحَةِ",
+   "arab": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، مِثْلَهُ قَالَ عَلَى خَيْرِ طَائِرٍ فَسَلَّمَتْنِي إِلَيْهِنَّ فَغَسَلْنَ رَأْسِي وَأَصْلَحْنَنِي فَلَمْ يَرُعْنِي إِلاَّ رَسُولُ اللَّهِ صلى الله عليه وسلم ضُحًى فَأَسْلَمْنَنِي إِلَيْهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4934"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4934"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4935",
+   "kitab": "abudawud",
+   "nomor": 4935,
+   "nomor_kutip": 4935,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْأُرْجُوحَةِ",
+   "arab": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادٌ، أَخْبَرَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، رضي الله عنها، قَالَتْ فَلَمَّا قَدِمْنَا الْمَدِينَةَ جَاءَنِي نِسْوَةٌ وَأَنَا أَلْعَبُ عَلَى أُرْجُوحَةٍ وَأَنَا مُجَمَّمَةٌ فَذَهَبْنَ بِي فَهَيَّأْنَنِي وَصَنَّعْنَنِي ثُمَّ أَتَيْنَ بِي رَسُولَ اللَّهِ صلى الله عليه وسلم فَبَنَى بِي وَأَنَا ابْنَةُ تِسْعِ سِنِينَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4935"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4935"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4936",
+   "kitab": "abudawud",
+   "nomor": 4936,
+   "nomor_kutip": 4936,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْأُرْجُوحَةِ",
+   "arab": "حَدَّثَنَا بِشْرُ بْنُ خَالِدٍ، أَخْبَرَنَا أَبُو أُسَامَةَ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، بِإِسْنَادِهِ فِي هَذَا الْحَدِيثِ قَالَتْ وَأَنَا عَلَى الأُرْجُوحَةِ، وَمَعِي، صَوَاحِبَاتِي فَأَدْخَلْنَنِي بَيْتًا فَإِذَا نِسْوَةٌ مِنَ الأَنْصَارِ فَقُلْنَ عَلَى الْخَيْرِ وَالْبَرَكَةِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4936"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4936"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4937",
+   "kitab": "abudawud",
+   "nomor": 4937,
+   "nomor_kutip": 4937,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْأُرْجُوحَةِ",
+   "arab": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا مُحَمَّدٌ، - يَعْنِي ابْنَ عَمْرٍو - عَنْ يَحْيَى، - يَعْنِي ابْنَ عَبْدِ الرَّحْمَنِ بْنِ حَاطِبٍ - قَالَ قَالَتْ عَائِشَةُ رضي الله عنها فَقَدِمْنَا الْمَدِينَةَ فَنَزَلْنَا فِي بَنِي الْحَارِثِ بْنِ الْخَزْرَجِ - قَالَتْ - فَوَاللَّهِ إِنِّي لَعَلَى أُرْجُوحَةٍ بَيْنَ عَذْقَيْنِ فَجَاءَتْنِي أُمِّي فَأَنْزَلَتْنِي وَلِي جُمَيْمَةٌ . وَسَاقَ الْحَدِيثَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4937"
+    },
+    {
+     "hukum": "Hadis Shahih, dan sanad ini Hasan karena Muhammad ibn Amr—yaitu Ibnu Alqamah—perawi lainnya tsiqah",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4937"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4938",
+   "kitab": "abudawud",
+   "nomor": 4938,
+   "nomor_kutip": 4938,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي النَّهْيِ عَنِ اللَّعِبِ بِالنَّرْدِ",
+   "arab": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ مُوسَى بْنِ مَيْسَرَةَ، عَنْ سَعِيدِ بْنِ أَبِي هِنْدٍ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" مَنْ لَعِبَ بِالنَّرْدِ فَقَدْ عَصَى اللَّهَ وَرَسُولَهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4938"
+    },
+    {
+     "hukum": "Hadis Hasan, dan sanad ini dhaif karena terputus, sebab Sa'id ibn Abi Hind tidak bertemu Abu Musa al-Asy'ari",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4938"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4939",
+   "kitab": "abudawud",
+   "nomor": 4939,
+   "nomor_kutip": 4939,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي النَّهْيِ عَنِ اللَّعِبِ بِالنَّرْدِ",
+   "arab": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، عَنْ سُلَيْمَانَ بْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" مَنْ لَعِبَ بِالنَّرْدَشِيرِ فَكَأَنَّمَا غَمَسَ يَدَهُ فِي لَحْمِ خِنْزِيرٍ وَدَمِهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4939"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4939"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4940",
+   "kitab": "abudawud",
+   "nomor": 4940,
+   "nomor_kutip": 4940,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي اللَّعِبِ بِالْحَمَامِ",
+   "arab": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادٌ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم رَأَى رَجُلاً يَتْبَعُ حَمَامَةً فَقَالَ \" شَيْطَانٌ يَتْبَعُ شَيْطَانَةً \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4940"
+    },
+    {
+     "hukum": "Sanadnya Hasan, Muhammad ibn Amr—yaitu Ibnu Alqamah ibn Waqqash—shaduq hasan al-hadits, perawi lainnya tsiqah",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4940"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4941",
+   "kitab": "abudawud",
+   "nomor": 4941,
+   "nomor_kutip": 4941,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الرَّحْمَةِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُسَدَّدٌ، - الْمَعْنَى - قَالاَ حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ أَبِي قَابُوسَ، مَوْلًى لِعَبْدِ اللَّهِ بْنِ عَمْرٍو عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، يَبْلُغُ بِهِ النَّبِيَّ صلى الله عليه وسلم \" الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ ارْحَمُوا أَهْلَ الأَرْضِ يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ \" . لَمْ يَقُلْ مُسَدَّدٌ مَوْلَى عَبْدِ اللَّهِ بْنِ عَمْرٍو وَقَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4941"
+    },
+    {
+     "hukum": "Hadis Shahih li ghairihi, Abu Qabus maula Abdullah ibn Amr disebut Ibnu Hibban dalam ats-Tsiqat, at-Tirmidzi dan al-Hakim menshahihkan hadisnya, perawi lainnya tsiqah",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4941"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4942",
+   "kitab": "abudawud",
+   "nomor": 4942,
+   "nomor_kutip": 4942,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الرَّحْمَةِ",
+   "arab": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، قَالَ حَدَّثَنَا ح، وَحَدَّثَنَا ابْنُ كَثِيرٍ، قَالَ أَخْبَرَنَا شُعْبَةُ، قَالَ كَتَبَ إِلَىَّ مَنْصُورٌ - قَالَ ابْنُ كَثِيرٍ فِي حَدِيثِهِ وَقَرَأْتُهُ عَلَيْهِ وَقُلْتُ أَقُولُ حَدَّثَنِي مَنْصُورٌ فَقَالَ إِذَا قَرَأْتَهُ عَلَىَّ فَقَدْ حَدَّثْتُكَ بِهِ ثُمَّ اتَّفَقَا - عَنْ أَبِي عُثْمَانَ مَوْلَى الْمُغِيرَةِ بْنِ شُعْبَةَ عَنْ أَبِي هُرَيْرَةَ قَالَ سَمِعْتُ أَبَا الْقَاسِمِ الصَّادِقَ الْمَصْدُوقَ صلى الله عليه وسلم صَاحِبَ هَذِهِ الْحُجْرَةِ يَقُولُ \" لاَ تُنْزَعُ الرَّحْمَةُ إِلاَّ مِنْ شَقِيٍّ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4942"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4942"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4943",
+   "kitab": "abudawud",
+   "nomor": 4943,
+   "nomor_kutip": 4943,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الرَّحْمَةِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَابْنُ السَّرْحِ، قَالاَ حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ أَبِي نَجِيحٍ، عَنِ ابْنِ عَامِرٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، يَرْوِيهِ - قَالَ ابْنُ السَّرْحِ - عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" مَنْ لَمْ يَرْحَمْ صَغِيرَنَا وَيَعْرِفْ حَقَّ كَبِيرِنَا فَلَيْسَ مِنَّا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4943"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4943"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4944",
+   "kitab": "abudawud",
+   "nomor": 4944,
+   "nomor_kutip": 4944,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي النَّصِيحَةِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ يُونُسَ، حَدَّثَنَا زُهَيْرٌ، حَدَّثَنَا سُهَيْلُ بْنُ أَبِي صَالِحٍ، عَنْ عَطَاءِ بْنِ يَزِيدَ، عَنْ تَمِيمٍ الدَّارِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" إِنَّ الدِّينَ النَّصِيحَةُ إِنَّ الدِّينَ النَّصِيحَةُ إِنَّ الدِّينَ النَّصِيحَةُ \" . قَالُوا لِمَنْ يَا رَسُولَ اللَّهِ قَالَ \" لِلَّهِ وَكِتَابِهِ وَرَسُولِهِ وَأَئِمَّةِ الْمُؤْمِنِينَ وَعَامَّتِهِمْ وَأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4944"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4944"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4945",
+   "kitab": "abudawud",
+   "nomor": 4945,
+   "nomor_kutip": 4945,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي النَّصِيحَةِ",
+   "arab": "حَدَّثَنَا عَمْرُو بْنُ عَوْنٍ، حَدَّثَنَا خَالِدٌ، عَنْ يُونُسَ، عَنْ عَمْرِو بْنِ سَعِيدٍ، عَنْ أَبِي زُرْعَةَ بْنِ عَمْرِو بْنِ جَرِيرٍ، عَنْ جَرِيرٍ، قَالَ بَايَعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَلَى السَّمْعِ وَالطَّاعَةِ وَأَنْ أَنْصَحَ لِكُلِّ مُسْلِمٍ - قَالَ - وَكَانَ إِذَا بَاعَ الشَّىْءَ أَوِ اشْتَرَاهُ قَالَ \" أَمَا إِنَّ الَّذِي أَخَذْنَا مِنْكَ أَحَبُّ إِلَيْنَا مِمَّا أَعْطَيْنَاكَ فَاخْتَرْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4945"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4945"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4946",
+   "kitab": "abudawud",
+   "nomor": 4946,
+   "nomor_kutip": 4946,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْمَعُونَةِ لِلْمُسْلِمِ",
+   "arab": "حَدَّثَنَا أَبُو بَكْرٍ، وَعُثْمَانُ، ابْنَا أَبِي شَيْبَةَ - الْمَعْنَى قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، قَالَ عُثْمَانُ وَجَرِيرٌ الرَّازِيُّ ح وَحَدَّثَنَا وَاصِلُ بْنُ عَبْدِ الأَعْلَى، حَدَّثَنَا أَسْبَاطٌ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، - وَقَالَ وَاصِلٌ قَالَ حُدِّثْتُ عَنْ أَبِي صَالِحٍ، ثُمَّ اتَّفَقُوا - عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" مَنْ نَفَّسَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ - وَمَنْ يَسَّرَ عَلَى مُعْسِرٍ يَسَّرَ اللَّهُ عَلَيْهِ فِي الدُّنْيَا وَالآخِرَةِ وَمَنْ سَتَرَ عَلَى مُسْلِمٍ سَتَرَ اللَّهُ عَلَيْهِ فِي الدُّنْيَا وَالآخِرَةِ وَاللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ \" . قَالَ أَبُو دَاوُدَ لَمْ يَذْكُرْ عُثْمَانُ عَنْ أَبِي مُعَاوِيَةَ \" وَمَنْ يَسَّرَ عَلَى مُعْسِرٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4946"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4946"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4947",
+   "kitab": "abudawud",
+   "nomor": 4947,
+   "nomor_kutip": 4947,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي الْمَعُونَةِ لِلْمُسْلِمِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، أَخْبَرَنَا سُفْيَانُ، عَنْ أَبِي مَالِكٍ الأَشْجَعِيِّ، عَنْ رِبْعِيِّ بْنِ حِرَاشٍ، عَنْ حُذَيْفَةَ، قَالَ قَالَ نَبِيُّكُمْ صلى الله عليه وسلم \" كُلُّ مَعْرُوفٍ صَدَقَةٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4947"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4947"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4948",
+   "kitab": "abudawud",
+   "nomor": 4948,
+   "nomor_kutip": 4948,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي تَغْيِيرِ الْأَسْمَاءِ",
+   "arab": "حَدَّثَنَا عَمْرُو بْنُ عَوْنٍ، قَالَ أَخْبَرَنَا ح، وَحَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا هُشَيْمٌ، عَنْ دَاوُدَ بْنِ عَمْرٍو، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي زَكَرِيَّاءَ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" إِنَّكُمْ تُدْعَوْنَ يَوْمَ الْقِيَامَةِ بِأَسْمَائِكُمْ وَأَسْمَاءِ آبَائِكُمْ فَأَحْسِنُوا أَسْمَاءَكُمْ \" . قَالَ أَبُو دَاوُدَ ابْنُ أَبِي زَكَرِيَّاءَ لَمْ يُدْرِكْ أَبَا الدَّرْدَاءِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4948"
+    },
+    {
+     "hukum": "Para perawinya tsiqah kecuali Abdullah ibn Abi Zakariya tidak menjumpai Abu ad-Darda' sebagaimana ditegaskan al-Hafizh Ibnu Hajar, al-Mundziri dan lainnya, maka ia munqathi'",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4948"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4949",
+   "kitab": "abudawud",
+   "nomor": 4949,
+   "nomor_kutip": 4949,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي تَغْيِيرِ الْأَسْمَاءِ",
+   "arab": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ زِيَادٍ، سَبَلاَنُ حَدَّثَنَا عَبَّادُ بْنُ عَبَّادٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَحَبُّ الأَسْمَاءِ إِلَى اللَّهِ تَعَالَى عَبْدُ اللَّهِ وَعَبْدُ الرَّحْمَنِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4949"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4949"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:4950",
+   "kitab": "abudawud",
+   "nomor": 4950,
+   "nomor_kutip": 4950,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 43,
+   "bab": "بَابٌ فِي تَغْيِيرِ الْأَسْمَاءِ",
+   "arab": "حَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا هِشَامُ بْنُ سَعِيدٍ الطَّالْقَانِيُّ، أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُهَاجِرِ الأَنْصَارِيُّ، قَالَ حَدَّثَنِي عَقِيلُ بْنُ شَبِيبٍ، عَنْ أَبِي وَهْبٍ الْجُشَمِيِّ، وَكَانَتْ، لَهُ صُحْبَةٌ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" تَسَمَّوْا بِأَسْمَاءِ الأَنْبِيَاءِ وَأَحَبُّ الأَسْمَاءِ إِلَى اللَّهِ عَبْدُ اللَّهِ وَعَبْدُ الرَّحْمَنِ وَأَصْدَقُهَا حَارِثٌ وَهَمَّامٌ وَأَقْبَحُهَا حَرْبٌ وَمُرَّةُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, kecuali ucapannya: 'Berilah nama dengan nama para nabi'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan Abi Dawud (al-Mukhtashar), no. 4950"
+    },
+    {
+     "hukum": "Hadis Hasan, kecuali ucapannya: 'Berilah nama dengan nama para nabi', dan sanad ini para perawinya tsiqah selain Aqil ibn Syabib, ia termasuk orang-orang majhul",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 4950"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  }
+ ]
+}

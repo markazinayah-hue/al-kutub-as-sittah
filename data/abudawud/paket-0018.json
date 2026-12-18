@@ -1,0 +1,1497 @@
+{
+ "kitab": "abudawud",
+ "paket": "0018",
+ "versi": "1.1.0",
+ "hadis": [
+  {
+   "id": "abudawud:851",
+   "kitab": "abudawud",
+   "nomor": 851,
+   "nomor_kutip": 851,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ رَفْعِ النِّسَاءِ إِذَا كُنَّ مَعَ الرِّجَالِ رُءُوسَهُنَّ مِنَ السَّجْدَةِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُتَوَكِّلِ الْعَسْقَلاَنِيُّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ عَبْدِ اللَّهِ بْنِ مُسْلِمٍ، أَخِي الزُّهْرِيِّ عَنْ مَوْلًى، لأَسْمَاءَ ابْنَةِ أَبِي بَكْرٍ عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، قَالَتْ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" مَنْ كَانَ مِنْكُنَّ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلاَ تَرْفَعْ رَأْسَهَا حَتَّى يَرْفَعَ الرِّجَالُ رُءُوسَهُمْ \" . كَرَاهَةَ أَنْ يَرَيْنَ مِنْ عَوْرَاتِ الرِّجَالِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih li ghairihi, sedangkan sanad ini dhaif karena maula Asma tidak disebutkan namanya",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 851"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 851"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:852",
+   "kitab": "abudawud",
+   "nomor": 852,
+   "nomor_kutip": 852,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ طُولِ الْقِيَامِ مِنَ الرُّكُوعِ وَبَيْنَ السَّجْدَتَيْنِ",
+   "arab": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، عَنِ ابْنِ أَبِي لَيْلَى، عَنِ الْبَرَاءِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ سُجُودُهُ وَرُكُوعُهُ وَقُعُودُهُ وَمَا بَيْنَ السَّجْدَتَيْنِ قَرِيبًا مِنَ السَّوَاءِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 852"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 852"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:853",
+   "kitab": "abudawud",
+   "nomor": 853,
+   "nomor_kutip": 853,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ طُولِ الْقِيَامِ مِنَ الرُّكُوعِ وَبَيْنَ السَّجْدَتَيْنِ",
+   "arab": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادٌ، أَخْبَرَنَا ثَابِتٌ، وَحُمَيْدٌ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ مَا صَلَّيْتُ خَلْفَ رَجُلٍ أَوْجَزَ صَلاَةً مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي تَمَامٍ وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا قَالَ \" سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ \" . قَامَ حَتَّى نَقُولَ قَدْ أَوْهَمَ ثُمَّ يُكَبِّرُ وَيَسْجُدُ وَكَانَ يَقْعُدُ بَيْنَ السَّجْدَتَيْنِ حَتَّى نَقُولَ قَدْ أَوْهَمَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 853"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 853"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:854",
+   "kitab": "abudawud",
+   "nomor": 854,
+   "nomor_kutip": 854,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ طُولِ الْقِيَامِ مِنَ الرُّكُوعِ وَبَيْنَ السَّجْدَتَيْنِ",
+   "arab": "حَدَّثَنَا مُسَدَّدٌ، وَأَبُو كَامِلٍ - دَخَلَ حَدِيثُ أَحَدِهِمَا فِي الآخَرِ - قَالاَ حَدَّثَنَا أَبُو عَوَانَةَ عَنْ هِلاَلِ بْنِ أَبِي حُمَيْدٍ عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى عَنِ الْبَرَاءِ بْنِ عَازِبٍ قَالَ رَمَقْتُ مُحَمَّدًا صلى الله عليه وسلم - وَقَالَ أَبُو كَامِلٍ رَسُولَ اللَّهِ صلى الله عليه وسلم - فِي الصَّلاَةِ فَوَجَدْتُ قِيَامَهُ كَرَكْعَتِهِ وَسَجْدَتِهِ وَاعْتِدَالَهُ فِي الرَّكْعَةِ كَسَجْدَتِهِ وَجَلْسَتَهُ بَيْنَ السَّجْدَتَيْنِ وَسَجْدَتَهُ مَا بَيْنَ التَّسْلِيمِ وَالاِنْصِرَافِ قَرِيبًا مِنَ السَّوَاءِ . قَالَ أَبُو دَاوُدَ قَالَ مُسَدَّدٌ فَرَكْعَتَهُ وَاعْتِدَالَهُ بَيْنَ الرَّكْعَتَيْنِ فَسَجْدَتَهُ فَجَلْسَتَهُ بَيْنَ السَّجْدَتَيْنِ فَسَجْدَتَهُ فَجَلْسَتَهُ بَيْنَ التَّسْلِيمِ وَالاِنْصِرَافِ قَرِيبًا مِنَ السَّوَاءِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 854"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 854"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:855",
+   "kitab": "abudawud",
+   "nomor": 855,
+   "nomor_kutip": 855,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صَلَاةِ مَنْ لَا يُقِيمُ صُلْبَهُ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ النَّمَرِيُّ، حَدَّثَنَا شُعْبَةُ، عَنْ سُلَيْمَانَ، عَنْ عُمَارَةَ بْنِ عُمَيْرٍ، عَنْ أَبِي مَعْمَرٍ، عَنْ أَبِي مَسْعُودٍ الْبَدْرِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ تُجْزِئُ صَلاَةُ الرَّجُلِ حَتَّى يُقِيمَ ظَهْرَهُ فِي الرُّكُوعِ وَالسُّجُودِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/62FTg3lR?sims=1"
+    },
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 855"
+    },
+    {
+     "hukum": "Hasan shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "https://dorar.net/h/62FTg3lR?sims=1"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:856",
+   "kitab": "abudawud",
+   "nomor": 856,
+   "nomor_kutip": 856,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صَلَاةِ مَنْ لَا يُقِيمُ صُلْبَهُ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنِي الْقَعْنَبِيُّ، حَدَّثَنَا أَنَسٌ يَعْنِي ابْنَ عِيَاضٍ، ح وَحَدَّثَنَا ابْنُ الْمُثَنَّى، حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، عَنْ عُبَيْدِ اللَّهِ، - وَهَذَا لَفْظُ ابْنِ الْمُثَنَّى - حَدَّثَنِي سَعِيدُ بْنُ أَبِي سَعِيدٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم دَخَلَ الْمَسْجِدَ فَدَخَلَ رَجُلٌ فَصَلَّى ثُمَّ جَاءَ فَسَلَّمَ عَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَرَدَّ رَسُولُ اللَّهِ صلى الله عليه وسلم عَلَيْهِ السَّلاَمَ وَقَالَ \" ارْجِعْ فَصَلِّ فَإِنَّكَ لَمْ تُصَلِّ \" . فَرَجَعَ الرَّجُلُ فَصَلَّى كَمَا كَانَ صَلَّى ثُمَّ جَاءَ إِلَى النَّبِيِّ صلى الله عليه وسلم فَسَلَّمَ عَلَيْهِ فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم \" وَعَلَيْكَ السَّلاَمُ \" . ثُمَّ قَالَ \" ارْجِعْ فَصَلِّ فَإِنَّكَ لَمْ تُصَلِّ \" . حَتَّى فَعَلَ ذَلِكَ ثَلاَثَ مِرَارٍ فَقَالَ الرَّجُلُ وَالَّذِي بَعَثَكَ بِالْحَقِّ مَا أُحْسِنُ غَيْرَ هَذَا فَعَلِّمْنِي . قَالَ \" إِذَا قُمْتَ إِلَى الصَّلاَةِ فَكَبِّرْ ثُمَّ اقْرَأْ مَا تَيَسَّرَ مَعَكَ مِنَ الْقُرْآنِ ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا ثُمَّ اجْلِسْ حَتَّى تَطْمَئِنَّ جَالِسًا ثُمَّ افْعَلْ ذَلِكَ فِي صَلاَتِكَ كُلِّهَا \" . قَالَ أَبُو دَاوُدَ قَالَ الْقَعْنَبِيُّ عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ الْمَقْبُرِيِّ عَنْ أَبِي هُرَيْرَةَ وَقَالَ فِي آخِرِهِ \" فَإِذَا فَعَلْتَ هَذَا فَقَدْ تَمَّتْ صَلاَتُكَ وَمَا انْتَقَصْتَ مِنْ هَذَا شَيْئًا فَإِنَّمَا انْتَقَصْتَهُ مِنْ صَلاَتِكَ \" . وَقَالَ فِيهِ \" إِذَا قُمْتَ إِلَى الصَّلاَةِ فَأَسْبِغِ الْوُضُوءَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 856"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 856"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:857",
+   "kitab": "abudawud",
+   "nomor": 857,
+   "nomor_kutip": 857,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صَلَاةِ مَنْ لَا يُقِيمُ صُلْبَهُ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادٌ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ عَلِيِّ بْنِ يَحْيَى بْنِ خَلاَّدٍ، عَنْ عَمِّهِ، أَنَّ رَجُلاً، دَخَلَ الْمَسْجِدَ فَذَكَرَ نَحْوَهُ قَالَ فِيهِ فَقَالَ النَّبِيُّ صلى الله عليه وسلم \" إِنَّهُ لاَ تَتِمُّ صَلاَةٌ لأَحَدٍ مِنَ النَّاسِ حَتَّى يَتَوَضَّأَ فَيَضَعَ الْوُضُوءَ \" . يَعْنِي مَوَاضِعَهُ \" ثُمَّ يُكَبِّرُ وَيَحْمَدُ اللَّهَ جَلَّ وَعَزَّ وَيُثْنِي عَلَيْهِ وَيَقْرَأُ بِمَا تَيَسَّرَ مِنَ الْقُرْآنِ ثُمَّ يَقُولُ اللَّهُ أَكْبَرُ ثُمَّ يَرْكَعُ حَتَّى تَطْمَئِنَّ مَفَاصِلُهُ ثُمَّ يَقُولُ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ حَتَّى يَسْتَوِيَ قَائِمًا ثُمَّ يَقُولُ اللَّهُ أَكْبَرُ ثُمَّ يَسْجُدُ حَتَّى تَطْمَئِنَّ مَفَاصِلُهُ ثُمَّ يَقُولُ اللَّهُ أَكْبَرُ وَيَرْفَعُ رَأْسَهُ حَتَّى يَسْتَوِيَ قَاعِدًا ثُمَّ يَقُولُ اللَّهُ أَكْبَرُ ثُمَّ يَسْجُدُ حَتَّى تَطْمَئِنَّ مَفَاصِلُهُ ثُمَّ يَرْفَعُ رَأْسَهُ فَيُكَبِّرُ فَإِذَا فَعَلَ ذَلِكَ فَقَدْ تَمَّتْ صَلاَتُهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hadisnya shahih, sanad ini perawinya tsiqat, tetapi diperselisihkan atas Ali ibn Yahya ibn Khallad",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 857"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 857"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:858",
+   "kitab": "abudawud",
+   "nomor": 858,
+   "nomor_kutip": 858,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صَلَاةِ مَنْ لَا يُقِيمُ صُلْبَهُ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ، حَدَّثَنَا هِشَامُ بْنُ عَبْدِ الْمَلِكِ، وَالْحَجَّاجُ بْنُ مِنْهَالٍ، قَالاَ حَدَّثَنَا هَمَّامٌ، حَدَّثَنَا إِسْحَاقُ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ عَلِيِّ بْنِ يَحْيَى بْنِ خَلاَّدٍ، عَنْ أَبِيهِ، عَنْ عَمِّهِ، رِفَاعَةَ بْنِ رَافِعٍ بِمَعْنَاهُ قَالَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" إِنَّهَا لاَ تَتِمُّ صَلاَةُ أَحَدِكُمْ حَتَّى يُسْبِغَ الْوُضُوءَ كَمَا أَمَرَهُ اللَّهُ عَزَّ وَجَلَّ فَيَغْسِلَ وَجْهَهُ وَيَدَيْهِ إِلَى الْمِرْفَقَيْنِ وَيَمْسَحَ بِرَأْسِهِ وَرِجْلَيْهِ إِلَى الْكَعْبَيْنِ ثُمَّ يُكَبِّرُ اللَّهَ عَزَّ وَجَلَّ وَيَحْمَدُهُ ثُمَّ يَقْرَأُ مِنَ الْقُرْآنِ مَا أُذِنَ لَهُ فِيهِ وَتَيَسَّرَ \" . فَذَكَرَ نَحْوَ حَدِيثِ حَمَّادٍ قَالَ \" ثُمَّ يُكَبِّرُ فَيَسْجُدُ فَيُمَكِّنُ وَجْهَهُ \" . قَالَ هَمَّامٌ وَرُبَّمَا قَالَ \" جَبْهَتَهُ مِنَ الأَرْضِ حَتَّى تَطْمَئِنَّ مَفَاصِلُهُ وَتَسْتَرْخِيَ ثُمَّ يُكَبِّرُ فَيَسْتَوِي قَاعِدًا عَلَى مَقْعَدِهِ وَيُقِيمُ صُلْبَهُ \" . فَوَصَفَ الصَّلاَةَ هَكَذَا أَرْبَعَ رَكَعَاتٍ حَتَّى فَرَغَ \" لاَ تَتِمُّ صَلاَةُ أَحَدِكُمْ حَتَّى يَفْعَلَ ذَلِكَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 858"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 858"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:859",
+   "kitab": "abudawud",
+   "nomor": 859,
+   "nomor_kutip": 859,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صَلَاةِ مَنْ لَا يُقِيمُ صُلْبَهُ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا وَهْبُ بْنُ بَقِيَّةَ، عَنْ خَالِدٍ، عَنْ مُحَمَّدٍ، - يَعْنِي ابْنَ عَمْرٍو - عَنْ عَلِيِّ بْنِ يَحْيَى بْنِ خَلاَّدٍ، عَنْ أَبِيهِ، عَنْ رِفَاعَةَ بْنِ رَافِعٍ، بِهَذِهِ الْقِصَّةِ قَالَ \" إِذَا قُمْتَ فَتَوَجَّهْتَ إِلَى الْقِبْلَةِ فَكَبِّرْ ثُمَّ اقْرَأْ بِأُمِّ الْقُرْآنِ وَبِمَا شَاءَ اللَّهُ أَنْ تَقْرَأَ وَإِذَا رَكَعْتَ فَضَعْ رَاحَتَيْكَ عَلَى رُكْبَتَيْكَ وَامْدُدْ ظَهْرَكَ \" . وَقَالَ \" إِذَا سَجَدْتَ فَمَكِّنْ لِسُجُودِكَ فَإِذَا رَفَعْتَ فَاقْعُدْ عَلَى فَخِذِكَ الْيُسْرَى \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, sanadnya diperselisihkan atas Ali ibn Yahya ibn Khallad; Muhammad ibn Amr shaduq hasan hadisnya, perawi lainnya tsiqat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 859"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 859"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:860",
+   "kitab": "abudawud",
+   "nomor": 860,
+   "nomor_kutip": 860,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صَلَاةِ مَنْ لَا يُقِيمُ صُلْبَهُ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا مُؤَمَّلُ بْنُ هِشَامٍ، حَدَّثَنَا إِسْمَاعِيلُ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، حَدَّثَنِي عَلِيُّ بْنُ يَحْيَى بْنِ خَلاَّدِ بْنِ رَافِعٍ، عَنْ أَبِيهِ، عَنْ عَمِّهِ، رِفَاعَةَ بْنِ رَافِعٍ عَنِ النَّبِيِّ صلى الله عليه وسلم بِهَذِهِ الْقِصَّةِ قَالَ \" إِذَا أَنْتَ قُمْتَ فِي صَلاَتِكَ فَكَبِّرِ اللَّهَ تَعَالَى ثُمَّ اقْرَأْ مَا تَيَسَّرَ عَلَيْكَ مِنَ الْقُرْآنِ \" . وَقَالَ فِيهِ \" فَإِذَا جَلَسْتَ فِي وَسَطِ الصَّلاَةِ فَاطْمَئِنَّ وَافْتَرِشْ فَخِذَكَ الْيُسْرَى ثُمَّ تَشَهَّدْ ثُمَّ إِذَا قُمْتَ فَمِثْلَ ذَلِكَ حَتَّى تَفْرُغَ مِنْ صَلاَتِكَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya hasan; Muhammad ibn Ishaq shaduq hasan hadisnya, perawi lainnya tsiqat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 860"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 860"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:861",
+   "kitab": "abudawud",
+   "nomor": 861,
+   "nomor_kutip": 861,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صَلَاةِ مَنْ لَا يُقِيمُ صُلْبَهُ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا عَبَّادُ بْنُ مُوسَى الْخُتَّلِيُّ، حَدَّثَنَا إِسْمَاعِيلُ، - يَعْنِي ابْنَ جَعْفَرٍ - أَخْبَرَنِي يَحْيَى بْنُ عَلِيِّ بْنِ يَحْيَى بْنِ خَلاَّدِ بْنِ رَافِعٍ الزُّرَقِيُّ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنْ رِفَاعَةَ بْنِ رَافِعٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَصَّ هَذَا الْحَدِيثَ قَالَ فِيهِ \" فَتَوَضَّأْ كَمَا أَمَرَكَ اللَّهُ جَلَّ وَعَزَّ ثُمَّ تَشَهَّدْ فَأَقِمْ ثُمَّ كَبِّرْ فَإِنْ كَانَ مَعَكَ قُرْآنٌ فَاقْرَأْ بِهِ وَإِلاَّ فَاحْمَدِ اللَّهَ وَكَبِّرْهُ وَهَلِّلْهُ \" . وَقَالَ فِيهِ \" وَإِنِ انْتَقَصْتَ مِنْهُ شَيْئًا انْتَقَصْتَ مِنْ صَلاَتِكَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan li ghairihi, sedangkan sanad ini dhaif karena Yahya ibn Ali ibn Yahya majhul",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 861"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 861"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:862",
+   "kitab": "abudawud",
+   "nomor": 862,
+   "nomor_kutip": 862,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صَلَاةِ مَنْ لَا يُقِيمُ صُلْبَهُ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا أَبُو الْوَلِيدِ الطَّيَالِسِيُّ، حَدَّثَنَا اللَّيْثُ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ جَعْفَرِ بْنِ الْحَكَمِ، ح وَحَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ جَعْفَرِ بْنِ عَبْدِ اللَّهِ الأَنْصَارِيِّ، عَنْ تَمِيمِ بْنِ مَحْمُودٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ شِبْلٍ، قَالَ نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ نَقْرَةِ الْغُرَابِ وَافْتِرَاشِ السَّبُعِ وَأَنْ يُوَطِّنَ الرَّجُلُ الْمَكَانَ فِي الْمَسْجِدِ كَمَا يُوَطِّنُ الْبَعِيرُ . هَذَا لَفْظُ قُتَيْبَةَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/hadith-category/cat/31ee3409c828f6aff4d36bc1195c6bc5?&all&page=2"
+    },
+    {
+     "hukum": "Sanadnya dhaif karena Tamim ibn Mahmud majhul",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 862"
+    },
+    {
+     "hukum": "Pada sanadnya banyak perselisihan",
+     "oleh": "Ibnu Rajab",
+     "sumber": "https://dorar.net/hadith-category/cat/31ee3409c828f6aff4d36bc1195c6bc5?&all&page=2"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:863",
+   "kitab": "abudawud",
+   "nomor": 863,
+   "nomor_kutip": 863,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صَلَاةِ مَنْ لَا يُقِيمُ صُلْبَهُ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ سَالِمٍ الْبَرَّادِ، قَالَ أَتَيْنَا عُقْبَةَ بْنَ عَمْرٍو الأَنْصَارِيَّ أَبَا مَسْعُودٍ فَقُلْنَا لَهُ حَدِّثْنَا عَنْ صَلاَةِ، رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَامَ بَيْنَ أَيْدِينَا فِي الْمَسْجِدِ فَكَبَّرَ فَلَمَّا رَكَعَ وَضَعَ يَدَيْهِ عَلَى رُكْبَتَيْهِ وَجَعَلَ أَصَابِعَهُ أَسْفَلَ مِنْ ذَلِكَ وَجَافَى بَيْنَ مِرْفَقَيْهِ حَتَّى اسْتَقَرَّ كُلُّ شَىْءٍ مِنْهُ ثُمَّ قَالَ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ فَقَامَ حَتَّى اسْتَقَرَّ كُلُّ شَىْءٍ مِنْهُ ثُمَّ كَبَّرَ وَسَجَدَ وَوَضَعَ كَفَّيْهِ عَلَى الأَرْضِ ثُمَّ جَافَى بَيْنَ مِرْفَقَيْهِ حَتَّى اسْتَقَرَّ كُلُّ شَىْءٍ مِنْهُ ثُمَّ رَفَعَ رَأْسَهُ فَجَلَسَ حَتَّى اسْتَقَرَّ كُلُّ شَىْءٍ مِنْهُ فَفَعَلَ مِثْلَ ذَلِكَ أَيْضًا ثُمَّ صَلَّى أَرْبَعَ رَكَعَاتٍ مِثْلَ هَذِهِ الرَّكْعَةِ فَصَلَّى صَلاَتَهُ ثُمَّ قَالَ هَكَذَا رَأَيْنَا رَسُولَ اللَّهِ صلى الله عليه وسلم يُصَلِّي .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih; Jarir meski meriwayatkan dari Atha' ibn as-Saib setelah ikhtilathnya, ia diikuti Hammam ibn Yahya dan Zaidah ibn Qudamah",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 863"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 863"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:864",
+   "kitab": "abudawud",
+   "nomor": 864,
+   "nomor_kutip": 864,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ قَوْلِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «كُلُّ صَلَاةٍ لَا يُتِمُّهَا صَاحِبُهَا تُتَمُّ مِنْ تَطَوُّعِهِ»",
+   "arab": "حَدَّثَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا إِسْمَاعِيلُ، حَدَّثَنَا يُونُسُ، عَنِ الْحَسَنِ، عَنْ أَنَسِ بْنِ حَكِيمٍ الضَّبِّيِّ، قَالَ خَافَ مِنْ زِيَادٍ أَوِ ابْنِ زِيَادٍ فَأَتَى الْمَدِينَةَ فَلَقِيَ أَبَا هُرَيْرَةَ قَالَ فَنَسَبَنِي فَانْتَسَبْتُ لَهُ فَقَالَ يَا فَتَى أَلاَ أُحَدِّثُكَ حَدِيثًا قَالَ قُلْتُ بَلَى رَحِمَكَ اللَّهُ . قَالَ يُونُسُ أَحْسِبُهُ ذَكَرَهُ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" إِنَّ أَوَّلَ مَا يُحَاسَبُ النَّاسُ بِهِ يَوْمَ الْقِيَامَةِ مِنْ أَعْمَالِهِمُ الصَّلاَةُ قَالَ يَقُولُ رَبُّنَا جَلَّ وَعَزَّ لِمَلاَئِكَتِهِ وَهُوَ أَعْلَمُ انْظُرُوا فِي صَلاَةِ عَبْدِي أَتَمَّهَا أَمْ نَقَصَهَا فَإِنْ كَانَتْ تَامَّةً كُتِبَتْ لَهُ تَامَّةً وَإِنْ كَانَ انْتَقَصَ مِنْهَا شَيْئًا قَالَ انْظُرُوا هَلْ لِعَبْدِي مِنْ تَطَوُّعٍ فَإِنْ كَانَ لَهُ تَطَوُّعٌ قَالَ أَتِمُّوا لِعَبْدِي فَرِيضَتَهُ مِنْ تَطَوُّعِهِ ثُمَّ تُؤْخَذُ الأَعْمَالُ عَلَى ذَاكُمْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hadisnya shahih dengan jalur-jalur dan syahid-syahidnya; sanadnya banyak diperselisihkan atas al-Hasan, dan Anas ibn Hakim ada kejahilan padanya tetapi ia diikuti",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 864"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 864"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:865",
+   "kitab": "abudawud",
+   "nomor": 865,
+   "nomor_kutip": 865,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ قَوْلِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «كُلُّ صَلَاةٍ لَا يُتِمُّهَا صَاحِبُهَا تُتَمُّ مِنْ تَطَوُّعِهِ»",
+   "arab": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادٌ، عَنْ حُمَيْدٍ، عَنِ الْحَسَنِ، عَنْ رَجُلٍ، مِنْ بَنِي سَلِيطٍ عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم بِنَحْوِهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hadisnya shahih seperti sebelumnya, sedangkan sanad ini dhaif karena perawi dari Abu Hurairah tidak disebutkan namanya",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 865"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:866",
+   "kitab": "abudawud",
+   "nomor": 866,
+   "nomor_kutip": 866,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ قَوْلِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «كُلُّ صَلَاةٍ لَا يُتِمُّهَا صَاحِبُهَا تُتَمُّ مِنْ تَطَوُّعِهِ»",
+   "arab": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادٌ، عَنْ دَاوُدَ بْنِ أَبِي هِنْدٍ، عَنْ زُرَارَةَ بْنِ أَوْفَى، عَنْ تَمِيمٍ الدَّارِيِّ، عَنِ النَّبِيِّ صلى الله عليه وسلم بِهَذَا الْمَعْنَى قَالَ \" ثُمَّ الزَّكَاةُ مِثْلُ ذَلِكَ ثُمَّ تُؤْخَذُ الأَعْمَالُ عَلَى حَسَبِ ذَلِكَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 866"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 866"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:867",
+   "kitab": "abudawud",
+   "nomor": 867,
+   "nomor_kutip": 867,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ تَفْرِيعِ أَبْوَابِ الرُّكُوعِ وَالسُّجُودِ وَضْعِ الْيَدَيْنِ عَلَى الرُّكْبَتَيْنِ",
+   "arab": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي يَعْفُورٍ، - قَالَ أَبُو دَاوُدَ وَاسْمُهُ وَقْدَانُ - عَنْ مُصْعَبِ بْنِ سَعْدٍ، قَالَ صَلَّيْتُ إِلَى جَنْبِ أَبِي فَجَعَلْتُ يَدَىَّ بَيْنَ رُكْبَتَىَّ فَنَهَانِي عَنْ ذَلِكَ، فَعُدْتُ فَقَالَ لاَ تَصْنَعْ هَذَا فَإِنَّا كُنَّا نَفْعَلُهُ فَنُهِينَا عَنْ ذَلِكَ وَأُمِرْنَا أَنْ نَضَعَ أَيْدِيَنَا عَلَى الرُّكَبِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/gnRLXlW5?sims=1"
+    },
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 867"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:868",
+   "kitab": "abudawud",
+   "nomor": 868,
+   "nomor_kutip": 868,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ تَفْرِيعِ أَبْوَابِ الرُّكُوعِ وَالسُّجُودِ وَضْعِ الْيَدَيْنِ عَلَى الرُّكْبَتَيْنِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا الأَعْمَشُ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، وَالأَسْوَدِ، عَنْ عَبْدِ اللَّهِ، قَالَ إِذَا رَكَعَ أَحَدُكُمْ فَلْيَفْرِشْ ذِرَاعَيْهِ عَلَى فَخِذِهِ وَلْيُطَبِّقْ بَيْنَ كَفَّيْهِ فَكَأَنِّي أَنْظُرُ إِلَى اخْتِلاَفِ أَصَابِعِ رَسُولِ اللَّهِ صلى الله عليه وسلم .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 868"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 868"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:869",
+   "kitab": "abudawud",
+   "nomor": 869,
+   "nomor_kutip": 869,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مَا يَقُولُ الرَّجُلُ فِي رُكُوعِهِ وَسُجُودِهِ",
+   "arab": "حَدَّثَنَا الرَّبِيعُ بْنُ نَافِعٍ أَبُو تَوْبَةَ، وَمُوسَى بْنُ إِسْمَاعِيلَ، - الْمَعْنَى - قَالاَ حَدَّثَنَا ابْنُ الْمُبَارَكِ، عَنْ مُوسَى، - قَالَ أَبُو سَلَمَةَ مُوسَى بْنِ أَيُّوبَ - عَنْ عَمِّهِ، عَنْ عُقْبَةَ بْنِ عَامِرٍ، قَالَ لَمَّا نَزَلَتْ { فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ } قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" اجْعَلُوهَا فِي رُكُوعِكُمْ \" . فَلَمَّا نَزَلَتْ { سَبِّحِ اسْمَ رَبِّكَ الأَعْلَى } قَالَ \" اجْعَلُوهَا فِي سُجُودِكُمْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya hasan karena paman Musa ibn Ayyub, yaitu Iyas ibn Amir al-Ghafiqi, perawi lainnya tsiqat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 869"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/hadith-category/cat/289634714db31ab758e5b931819f0b96"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:870",
+   "kitab": "abudawud",
+   "nomor": 870,
+   "nomor_kutip": 870,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مَا يَقُولُ الرَّجُلُ فِي رُكُوعِهِ وَسُجُودِهِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ يُونُسَ، حَدَّثَنَا اللَّيْثُ، - يَعْنِي ابْنَ سَعْدٍ - عَنْ أَيُّوبَ بْنِ مُوسَى، - أَوْ مُوسَى بْنِ أَيُّوبَ - عَنْ رَجُلٍ، مِنْ قَوْمِهِ عَنْ عُقْبَةَ بْنِ عَامِرٍ، بِمَعْنَاهُ زَادَ قَالَ فَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا رَكَعَ قَالَ \" سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ \" . ثَلاَثًا وَإِذَا سَجَدَ قَالَ \" سُبْحَانَ رَبِّيَ الأَعْلَى وَبِحَمْدِهِ \" . ثَلاَثًا . قَالَ أَبُو دَاوُدَ وَهَذِهِ الزِّيَادَةُ نَخَافُ أَنْ لاَ تَكُونَ مَحْفُوظَةً . قَالَ أَبُو دَاوُدَ انْفَرَدَ أَهْلُ مِصْرَ بِإِسْنَادِ هَذَيْنِ الْحَدِيثَيْنِ حَدِيثِ الرَّبِيعِ وَحَدِيثِ أَحْمَدَ بْنِ يُونُسَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya seperti sebelumnya; laki-laki yang tidak disebutkan namanya adalah paman Musa ibn Ayyub, Iyas ibn Amir al-Ghafiqi",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 870"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/hadith-category/cat/96e7645232?&all&page=5"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:871",
+   "kitab": "abudawud",
+   "nomor": 871,
+   "nomor_kutip": 871,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مَا يَقُولُ الرَّجُلُ فِي رُكُوعِهِ وَسُجُودِهِ",
+   "arab": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، حَدَّثَنَا شُعْبَةُ، قَالَ قُلْتُ لِسُلَيْمَانَ أَدْعُو فِي الصَّلاَةِ إِذَا مَرَرْتُ بِآيَةِ تَخَوُّفٍ فَحَدَّثَنِي عَنْ سَعْدِ بْنِ عُبَيْدَةَ عَنْ مُسْتَوْرِدٍ عَنْ صِلَةَ بْنِ زُفَرَ عَنْ حُذَيْفَةَ أَنَّهُ صَلَّى مَعَ النَّبِيِّ صلى الله عليه وسلم فَكَانَ يَقُولُ فِي رُكُوعِهِ \" سُبْحَانَ رَبِّيَ الْعَظِيمِ \" . وَفِي سُجُودِهِ \" سُبْحَانَ رَبِّيَ الأَعْلَى \" . وَمَا مَرَّ بِآيَةِ رَحْمَةٍ إِلاَّ وَقَفَ عِنْدَهَا فَسَأَلَ وَلاَ بِآيَةِ عَذَابٍ إِلاَّ وَقَفَ عِنْدَهَا فَتَعَوَّذَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/uRwJgKlo?sims=1"
+    },
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 871"
+    },
+    {
+     "hukum": "Hasan shahih",
+     "oleh": "At-Tirmidzi",
+     "sumber": "https://dorar.net/h/uRwJgKlo?sims=1"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Muslim",
+     "sumber": "https://dorar.net/h/uRwJgKlo?sims=1"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:872",
+   "kitab": "abudawud",
+   "nomor": 872,
+   "nomor_kutip": 872,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مَا يَقُولُ الرَّجُلُ فِي رُكُوعِهِ وَسُجُودِهِ",
+   "arab": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا هِشَامٌ، حَدَّثَنَا قَتَادَةُ، عَنْ مُطَرِّفٍ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَقُولُ فِي رُكُوعِهِ وَسُجُودِهِ \" سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلاَئِكَةِ وَالرُّوحِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 872"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 872"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:873",
+   "kitab": "abudawud",
+   "nomor": 873,
+   "nomor_kutip": 873,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مَا يَقُولُ الرَّجُلُ فِي رُكُوعِهِ وَسُجُودِهِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ صَالِحٍ، حَدَّثَنَا ابْنُ وَهْبٍ، حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ، عَنْ عَمْرِو بْنِ قَيْسٍ، عَنْ عَاصِمِ بْنِ حُمَيْدٍ، عَنْ عَوْفِ بْنِ مَالِكٍ الأَشْجَعِيِّ، قَالَ قُمْتُ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم لَيْلَةً فَقَامَ فَقَرَأَ سُورَةَ الْبَقَرَةِ لاَ يَمُرُّ بِآيَةِ رَحْمَةٍ إِلاَّ وَقَفَ فَسَأَلَ وَلاَ يَمُرُّ بِآيَةِ عَذَابٍ إِلاَّ وَقَفَ فَتَعَوَّذَ - قَالَ - ثُمَّ رَكَعَ بِقَدْرِ قِيَامِهِ يَقُولُ فِي رُكُوعِهِ \" سُبْحَانَ ذِي الْجَبَرُوتِ وَالْمَلَكُوتِ وَالْكِبْرِيَاءِ وَالْعَظَمَةِ \" . ثُمَّ سَجَدَ بِقَدْرِ قِيَامِهِ ثُمَّ قَالَ فِي سُجُودِهِ مِثْلَ ذَلِكَ - ثُمَّ قَامَ فَقَرَأَ بِآلِ عِمْرَانَ ثُمَّ قَرَأَ سُورَةً سُورَةً .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya kuat karena Mu'awiyah ibn Shalih dan Ashim ibn Humaid, perawi lainnya tsiqat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 873"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 873"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:874",
+   "kitab": "abudawud",
+   "nomor": 874,
+   "nomor_kutip": 874,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مَا يَقُولُ الرَّجُلُ فِي رُكُوعِهِ وَسُجُودِهِ",
+   "arab": "حَدَّثَنَا أَبُو الْوَلِيدِ الطَّيَالِسِيُّ، وَعَلِيُّ بْنُ الْجَعْدِ، قَالاَ حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي حَمْزَةَ، مَوْلَى الأَنْصَارِ عَنْ رَجُلٍ، مِنْ بَنِي عَبْسٍ عَنْ حُذَيْفَةَ، أَنَّهُ رَأَى رَسُولَ اللَّهِ صلى الله عليه وسلم يُصَلِّي مِنَ اللَّيْلِ فَكَانَ يَقُولُ \" اللَّهُ أَكْبَرُ - ثَلاَثًا - ذُو الْمَلَكُوتِ وَالْجَبَرُوتِ وَالْكِبْرِيَاءِ وَالْعَظَمَةِ \" . ثُمَّ اسْتَفْتَحَ فَقَرَأَ الْبَقَرَةَ ثُمَّ رَكَعَ فَكَانَ رُكُوعُهُ نَحْوًا مِنْ قِيَامِهِ وَكَانَ يَقُولُ فِي رُكُوعِهِ \" سُبْحَانَ رَبِّيَ الْعَظِيمِ سُبْحَانَ رَبِّيَ الْعَظِيمِ \" . ثُمَّ رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ فَكَانَ قِيَامُهُ نَحْوًا مِنْ رُكُوعِهِ يَقُولُ \" لِرَبِّيَ الْحَمْدُ \" . ثُمَّ سَجَدَ فَكَانَ سُجُودُهُ نَحْوًا مِنْ قِيَامِهِ فَكَانَ يَقُولُ فِي سُجُودِهِ \" سُبْحَانَ رَبِّيَ الأَعْلَى \" . ثُمَّ رَفَعَ رَأْسَهُ مِنَ السُّجُودِ وَكَانَ يَقْعُدُ فِيمَا بَيْنَ السَّجْدَتَيْنِ نَحْوًا مِنْ سُجُودِهِ وَكَانَ يَقُولُ \" رَبِّ اغْفِرْ لِي رَبِّ اغْفِرْ لِي \" . فَصَلَّى أَرْبَعَ رَكَعَاتٍ فَقَرَأَ فِيهِنَّ الْبَقَرَةَ وَآلَ عِمْرَانَ وَالنِّسَاءَ وَالْمَائِدَةَ أَوِ الأَنْعَامَ شَكَّ شُعْبَةُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hadisnya shahih; sanad ini ada Abu Hamzah maula al-Anshar yang tidak diriwayatkan darinya selain oleh Amr ibn Murrah, disebut Ibnu Hibban dalam ats-Tsiqat, dan laki-laki yang tidak disebutkan namanya tampaknya Shilah ibn Zufar",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 874"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 874"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:875",
+   "kitab": "abudawud",
+   "nomor": 875,
+   "nomor_kutip": 875,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابٌ فِي الدُّعَاءِ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ صَالِحٍ، وَأَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ، وَمُحَمَّدُ بْنُ سَلَمَةَ، قَالُوا حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنَا عَمْرٌو، - يَعْنِي ابْنَ الْحَارِثِ - عَنْ عُمَارَةَ بْنِ غَزِيَّةَ، عَنْ سُمَىٍّ، مَوْلَى أَبِي بَكْرٍ أَنَّهُ سَمِعَ أَبَا صَالِحٍ، ذَكْوَانَ يُحَدِّثُ عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ فَأَكْثِرُوا الدُّعَاءَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 875"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 875"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:876",
+   "kitab": "abudawud",
+   "nomor": 876,
+   "nomor_kutip": 876,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابٌ فِي الدُّعَاءِ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا سُفْيَانُ، عَنْ سُلَيْمَانَ بْنِ سُحَيْمٍ، عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ اللَّهِ بْنِ مَعْبَدٍ، عَنْ أَبِيهِ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَشَفَ السِّتَارَةَ وَالنَّاسُ صُفُوفٌ خَلْفَ أَبِي بَكْرٍ فَقَالَ \" يَا أَيُّهَا النَّاسُ إِنَّهُ لَمْ يَبْقَ مِنْ مُبَشِّرَاتِ النُّبُوَّةِ إِلاَّ الرُّؤْيَا الصَّالِحَةُ يَرَاهَا الْمُسْلِمُ أَوْ تُرَى لَهُ وَإِنِّي نُهِيتُ أَنْ أَقْرَأَ رَاكِعًا أَوْ سَاجِدًا فَأَمَّا الرُّكُوعُ فَعَظِّمُوا الرَّبَّ فِيهِ وَأَمَّا السُّجُودُ فَاجْتَهِدُوا فِي الدُّعَاءِ فَقَمِنٌ أَنْ يُسْتَجَابَ لَكُمْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 876"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 876"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:877",
+   "kitab": "abudawud",
+   "nomor": 877,
+   "nomor_kutip": 877,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابٌ فِي الدُّعَاءِ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ أَبِي الضُّحَى، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُكْثِرُ أَنْ يَقُولَ فِي رُكُوعِهِ وَسُجُودِهِ \" سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ اللَّهُمَّ اغْفِرْ لِي \" . يَتَأَوَّلُ الْقُرْآنَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 877"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 877"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:878",
+   "kitab": "abudawud",
+   "nomor": 878,
+   "nomor_kutip": 878,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابٌ فِي الدُّعَاءِ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ صَالِحٍ، حَدَّثَنَا ابْنُ وَهْبٍ، ح حَدَّثَنَا أَحْمَدُ بْنُ السَّرْحِ، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يَحْيَى بْنُ أَيُّوبَ، عَنْ عُمَارَةَ بْنِ غَزِيَّةَ، عَنْ سُمَىٍّ، مَوْلَى أَبِي بَكْرٍ عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَقُولُ فِي سُجُودِهِ \" اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ دِقَّهُ وَجِلَّهُ وَأَوَّلَهُ وَآخِرَهُ \" . زَادَ ابْنُ السَّرْحِ \" عَلاَنِيَتَهُ وَسِرَّهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 878"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 878"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:879",
+   "kitab": "abudawud",
+   "nomor": 879,
+   "nomor_kutip": 879,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابٌ فِي الدُّعَاءِ فِي الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ سُلَيْمَانَ الأَنْبَارِيُّ، حَدَّثَنَا عَبْدَةُ، عَنْ عُبَيْدِ اللَّهِ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، عَنْ عَبْدِ الرَّحْمَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، عَنْ عَائِشَةَ، - رضي الله عنها - قَالَتْ فَقَدْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم ذَاتَ لَيْلَةٍ فَلَمَسْتُ الْمَسْجِدَ فَإِذَا هُوَ سَاجِدٌ وَقَدَمَاهُ مَنْصُوبَتَانِ وَهُوَ يَقُولُ \" أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ وَأَعُوذُ بِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ وَأَعُوذُ بِكَ مِنْكَ لاَ أُحْصِي ثَنَاءً عَلَيْكَ أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 879"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 879"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:880",
+   "kitab": "abudawud",
+   "nomor": 880,
+   "nomor_kutip": 880,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ الدُّعَاءِ فِي الصَّلَاةِ",
+   "arab": "حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ، حَدَّثَنَا بَقِيَّةُ، حَدَّثَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، أَنَّ عَائِشَةَ، أَخْبَرَتْهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَدْعُو فِي صَلاَتِهِ \" اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ \" . فَقَالَ لَهُ قَائِلٌ مَا أَكْثَرَ مَا تَسْتَعِيذُ مِنَ الْمَغْرَمِ فَقَالَ \" إِنَّ الرَّجُلَ إِذَا غَرِمَ حَدَّثَ فَكَذَبَ وَوَعَدَ فَأَخْلَفَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hadisnya shahih; Baqiyyah diikuti, perawi lainnya tsiqat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 880"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 880"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:881",
+   "kitab": "abudawud",
+   "nomor": 881,
+   "nomor_kutip": 881,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ الدُّعَاءِ فِي الصَّلَاةِ",
+   "arab": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دَاوُدَ، عَنِ ابْنِ أَبِي لَيْلَى، عَنْ ثَابِتٍ الْبُنَانِيِّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ أَبِيهِ، قَالَ صَلَّيْتُ إِلَى جَنْبِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي صَلاَةِ تَطَوُّعٍ فَسَمِعْتُهُ يَقُولُ \" أَعُوذُ بِاللَّهِ مِنَ النَّارِ وَيْلٌ لأَهْلِ النَّارِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif karena dhaifnya Ibnu Abi Laila, yaitu Muhammad ibn Abdurrahman",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 881"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 881"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:882",
+   "kitab": "abudawud",
+   "nomor": 882,
+   "nomor_kutip": 882,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ الدُّعَاءِ فِي الصَّلَاةِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ صَالِحٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّ أَبَا هُرَيْرَةَ، قَالَ قَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِلَى الصَّلاَةِ وَقُمْنَا مَعَهُ فَقَالَ أَعْرَابِيٌّ فِي الصَّلاَةِ اللَّهُمَّ ارْحَمْنِي وَمُحَمَّدًا وَلاَ تَرْحَمْ مَعَنَا أَحَدًا فَلَمَّا سَلَّمَ رَسُولُ اللَّهِ صلى الله عليه وسلم قَالَ لِلأَعْرَابِيِّ \" لَقَدْ تَحَجَّرْتَ وَاسِعًا \" . يُرِيدُ رَحْمَةَ اللَّهِ عَزَّ وَجَلَّ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 882"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 882"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:883",
+   "kitab": "abudawud",
+   "nomor": 883,
+   "nomor_kutip": 883,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ الدُّعَاءِ فِي الصَّلَاةِ",
+   "arab": "حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، عَنْ مُسْلِمٍ الْبَطِينِ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا قَرَأَ { سَبِّحِ اسْمَ رَبِّكَ الأَعْلَى } قَالَ \" سُبْحَانَ رَبِّيَ الأَعْلَى \" . قَالَ أَبُو دَاوُدَ خُولِفَ وَكِيعٌ فِي هَذَا الْحَدِيثِ وَرَوَاهُ أَبُو وَكِيعٍ وَشُعْبَةُ عَنْ أَبِي إِسْحَاقَ عَنْ سَعِيدِ بْنِ جُبَيْرٍ عَنِ ابْنِ عَبَّاسٍ مَوْقُوفًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih secara mauquf; sanad ini perawinya tsiqat, hanya saja diperselisihkan rafa' dan waqfnya, dan waqf lebih shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 883"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 883"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:884",
+   "kitab": "abudawud",
+   "nomor": 884,
+   "nomor_kutip": 884,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ الدُّعَاءِ فِي الصَّلَاةِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنِي مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ مُوسَى بْنِ أَبِي عَائِشَةَ، قَالَ كَانَ رَجُلٌ يُصَلِّي فَوْقَ بَيْتِهِ وَكَانَ إِذَا قَرَأَ { أَلَيْسَ ذَلِكَ بِقَادِرٍ عَلَى أَنْ يُحْيِيَ الْمَوْتَى } قَالَ سُبْحَانَكَ فَبَلَى فَسَأَلُوهُ عَنْ ذَلِكَ فَقَالَ سَمِعْتُهُ مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم . قَالَ أَبُو دَاوُدَ قَالَ أَحْمَدُ يُعْجِبُنِي فِي الْفَرِيضَةِ أَنْ يَدْعُوَ بِمَا فِي الْقُرْآنِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Perawinya tsiqat, kecuali Musa ibn Abi Aisyah tidak meriwayatkan dari seorang pun sahabat, riwayatnya hanya dari tabi'in, dan disebutkan ia banyak mengirsal",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 884"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 884"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:885",
+   "kitab": "abudawud",
+   "nomor": 885,
+   "nomor_kutip": 885,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مِقْدَارِ الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا خَالِدُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا سَعِيدٌ الْجُرَيْرِيُّ، عَنِ السَّعْدِيِّ، عَنْ أَبِيهِ، أَوْ عَنْ عَمِّهِ، قَالَ رَمَقْتُ النَّبِيَّ صلى الله عليه وسلم فِي صَلاَتِهِ فَكَانَ يَتَمَكَّنُ فِي رُكُوعِهِ وَسُجُودِهِ قَدْرَ مَا يَقُولُ \" سُبْحَانَ اللَّهِ وَبِحَمْدِهِ \" . ثَلاَثًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan li ghairihi, sedangkan sanad ini dhaif; Sa'id al-Jurairi ikhtilath, dan as-Sa'di tidak dikenal dan tidak disebutkan namanya",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 885"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 885"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:886",
+   "kitab": "abudawud",
+   "nomor": 886,
+   "nomor_kutip": 886,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مِقْدَارِ الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ مَرْوَانَ الأَهْوَازِيُّ، حَدَّثَنَا أَبُو عَامِرٍ، وَأَبُو دَاوُدَ عَنِ ابْنِ أَبِي ذِئْبٍ، عَنْ إِسْحَاقَ بْنِ يَزِيدَ الْهُذَلِيِّ، عَنْ عَوْنِ بْنِ عَبْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" إِذَا رَكَعَ أَحَدُكُمْ فَلْيَقُلْ ثَلاَثَ مَرَّاتٍ سُبْحَانَ رَبِّيَ الْعَظِيمِ وَذَلِكَ أَدْنَاهُ وَإِذَا سَجَدَ فَلْيَقُلْ سُبْحَانَ رَبِّيَ الأَعْلَى ثَلاَثًا وَذَلِكَ أَدْنَاهُ \" . قَالَ أَبُو دَاوُدَ هَذَا مُرْسَلٌ عَوْنٌ لَمْ يُدْرِكْ عَبْدَ اللَّهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan li ghairihi, sedangkan sanad ini dhaif karena terputus; Aun ibn Abdullah ibn Utbah tidak bertemu Ibnu Mas'ud",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 886"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 886"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:887",
+   "kitab": "abudawud",
+   "nomor": 887,
+   "nomor_kutip": 887,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مِقْدَارِ الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ الزُّهْرِيُّ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنِي إِسْمَاعِيلُ بْنُ أُمَيَّةَ، سَمِعْتُ أَعْرَابِيًّا، يَقُولُ سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَنْ قَرَأَ مِنْكُمْ { وَالتِّينِ وَالزَّيْتُونِ } فَانْتَهَى إِلَى آخِرِهَا { أَلَيْسَ اللَّهُ بِأَحْكَمِ الْحَاكِمِينَ } فَلْيَقُلْ بَلَى وَأَنَا عَلَى ذَلِكَ مِنَ الشَّاهِدِينَ وَمَنْ قَرَأَ { لاَ أُقْسِمُ بِيَوْمِ الْقِيَامَةِ } فَانْتَهَى إِلَى { أَلَيْسَ ذَلِكَ بِقَادِرٍ عَلَى أَنْ يُحْيِيَ الْمَوْتَى } فَلْيَقُلْ بَلَى وَمَنْ قَرَأَ { وَالْمُرْسَلاَتِ } فَبَلَغَ { فَبِأَىِّ حَدِيثٍ بَعْدَهُ يُؤْمِنُونَ } فَلْيَقُلْ آمَنَّا بِاللَّهِ \" . قَالَ إِسْمَاعِيلُ ذَهَبْتُ أُعِيدُ عَلَى الرَّجُلِ الأَعْرَابِيِّ وَأَنْظُرُ لَعَلَّهُ فَقَالَ يَا ابْنَ أَخِي أَتَظُنُّ أَنِّي لَمْ أَحْفَظْهُ لَقَدْ حَجَجْتُ سِتِّينَ حَجَّةً مَا مِنْهَا حَجَّةٌ إِلاَّ وَأَنَا أَعْرِفُ الْبَعِيرَ الَّذِي حَجَجْتُ عَلَيْهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif karena perawi dari Abu Hurairah tidak disebutkan namanya",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 887"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 887"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:888",
+   "kitab": "abudawud",
+   "nomor": 888,
+   "nomor_kutip": 888,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ مِقْدَارِ الرُّكُوعِ وَالسُّجُودِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ صَالِحٍ، وَابْنُ، رَافِعٍ قَالاَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِبْرَاهِيمَ بْنِ عُمَرَ بْنِ كَيْسَانَ، حَدَّثَنِي أَبِي، عَنْ وَهْبِ بْنِ مَانُوسٍ، قَالَ سَمِعْتُ سَعِيدَ بْنَ جُبَيْرٍ، يَقُولُ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ مَا صَلَّيْتُ وَرَاءَ أَحَدٍ بَعْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم أَشْبَهَ صَلاَةً بِرَسُولِ اللَّهِ صلى الله عليه وسلم مِنْ هَذَا الْفَتَى يَعْنِي عُمَرَ بْنَ عَبْدِ الْعَزِيزِ . قَالَ فَحَزَرْنَا فِي رُكُوعِهِ عَشْرَ تَسْبِيحَاتٍ وَفِي سُجُودِهِ عَشْرَ تَسْبِيحَاتٍ . قَالَ أَبُو دَاوُدَ قَالَ أَحْمَدُ بْنُ صَالِحٍ قُلْتُ لَهُ مَانُوسٌ أَوْ مَابُوسٌ قَالَ أَمَّا عَبْدُ الرَّزَّاقِ فَيَقُولُ مَابُوسٌ وَأَمَّا حِفْظِي فَمَانُوسٌ وَهَذَا لَفْظُ ابْنِ رَافِعٍ . قَالَ أَحْمَدُ عَنْ سَعِيدِ بْنِ جُبَيْرٍ عَنْ أَنَسِ بْنِ مَالِكٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/hadith-category/cat/a404e919aca24e1375d856dda3302f9c"
+    },
+    {
+     "hukum": "Hadisnya hasan selain ucapannya: kami perkirakan rukuknya sepuluh tasbih dan sujudnya sepuluh tasbih; sanad ini dhaif, Wahb ibn Manus tidak diriwayatkan darinya selain oleh dua orang, dan disebut Ibnu Hibban dalam ats-Tsiqat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 888"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Ibnu Hajar al-'Asqalani",
+     "sumber": "https://dorar.net/hadith-category/cat/a404e919aca24e1375d856dda3302f9c"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:889",
+   "kitab": "abudawud",
+   "nomor": 889,
+   "nomor_kutip": 889,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ أَعْضَاءِ السُّجُودِ",
+   "arab": "حَدَّثَنَا مُسَدَّدٌ، وَسُلَيْمَانُ بْنُ حَرْبٍ، قَالاَ حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" أُمِرْتُ \" . قَالَ حَمَّادٌ أُمِرَ نَبِيُّكُمْ صلى الله عليه وسلم - أَنْ يَسْجُدَ عَلَى سَبْعَةٍ وَلاَ يَكُفَّ شَعْرًا وَلاَ ثَوْبًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/KdKyGbmp?sims=1"
+    },
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 889"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Bukhari",
+     "sumber": "https://dorar.net/h/KdKyGbmp?sims=1"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Muslim",
+     "sumber": "https://dorar.net/h/KdKyGbmp?sims=1"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:890",
+   "kitab": "abudawud",
+   "nomor": 890,
+   "nomor_kutip": 890,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ أَعْضَاءِ السُّجُودِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، أَخْبَرَنَا شُعْبَةُ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" أُمِرْتُ \" . وَرُبَّمَا قَالَ أُمِرَ نَبِيُّكُمْ صلى الله عليه وسلم أَنْ يَسْجُدَ عَلَى سَبْعَةِ آرَابٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/KdKyGbmp?sims=1"
+    },
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 890"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:891",
+   "kitab": "abudawud",
+   "nomor": 891,
+   "nomor_kutip": 891,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ أَعْضَاءِ السُّجُودِ",
+   "arab": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا بَكْرٌ، - يَعْنِي ابْنَ مُضَرَ - عَنِ ابْنِ الْهَادِ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَامِرِ بْنِ سَعْدٍ، عَنِ الْعَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" إِذَا سَجَدَ الْعَبْدُ سَجَدَ مَعَهُ سَبْعَةُ آرَابٍ وَجْهُهُ وَكَفَّاهُ وَرُكْبَتَاهُ وَقَدَمَاهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/KdKyGbmp?sims=1"
+    },
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 891"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Muslim",
+     "sumber": "https://dorar.net/h/KdKyGbmp?sims=1"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:892",
+   "kitab": "abudawud",
+   "nomor": 892,
+   "nomor_kutip": 892,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ أَعْضَاءِ السُّجُودِ",
+   "arab": "حَدَّثَنَا أَحْمَدُ بْنُ حَنْبَلٍ، حَدَّثَنَا إِسْمَاعِيلُ، - يَعْنِي ابْنَ إِبْرَاهِيمَ - عَنْ أَيُّوبَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، رَفَعَهُ قَالَ \" إِنَّ الْيَدَيْنِ تَسْجُدَانِ كَمَا يَسْجُدُ الْوَجْهُ فَإِذَا وَضَعَ أَحَدُكُمْ وَجْهَهُ فَلْيَضَعْ يَدَيْهِ وَإِذَا رَفَعَ فَلْيَرْفَعْهُمَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 892"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 892"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:893",
+   "kitab": "abudawud",
+   "nomor": 893,
+   "nomor_kutip": 893,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابٌ فِي الرَّجُلِ يُدْرِكُ الْإِمَامَ سَاجِدًا كَيْفَ يَصْنَعُ؟",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى بْنِ فَارِسٍ، أَنَّ سَعِيدَ بْنَ الْحَكَمِ، حَدَّثَهُمْ أَخْبَرَنَا نَافِعُ بْنُ يَزِيدَ، حَدَّثَنِي يَحْيَى بْنُ أَبِي سُلَيْمَانَ، عَنْ زَيْدِ بْنِ أَبِي الْعَتَّابِ، وَابْنِ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" إِذَا جِئْتُمْ إِلَى الصَّلاَةِ وَنَحْنُ سُجُودٌ فَاسْجُدُوا وَلاَ تَعُدُّوهَا شَيْئًا وَمَنْ أَدْرَكَ الرَّكْعَةَ فَقَدْ أَدْرَكَ الصَّلاَةَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif karena dhaifnya Yahya ibn Abi Sulaiman, kecuali ucapannya: siapa mendapati rakaat maka ia mendapati shalat, shahih dari jalur selain ini",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 893"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 893"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:894",
+   "kitab": "abudawud",
+   "nomor": 894,
+   "nomor_kutip": 894,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ السُّجُودِ عَلَى الْأَنْفِ وَالْجَبْهَةِ",
+   "arab": "حَدَّثَنَا ابْنُ الْمُثَنَّى، حَدَّثَنَا صَفْوَانُ بْنُ عِيسَى، حَدَّثَنَا مَعْمَرٌ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم رُئِيَ عَلَى جَبْهَتِهِ وَعَلَى أَرْنَبَتِهِ أَثَرُ طِينٍ مِنْ صَلاَةٍ صَلاَّهَا بِالنَّاسِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 894"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 894"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:895",
+   "kitab": "abudawud",
+   "nomor": 895,
+   "nomor_kutip": 895,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ السُّجُودِ عَلَى الْأَنْفِ وَالْجَبْهَةِ",
+   "arab": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، نَحْوَهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 895"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://shamela.ws/book/1726/1201"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:896",
+   "kitab": "abudawud",
+   "nomor": 896,
+   "nomor_kutip": 896,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صِفَةِ السُّجُودِ",
+   "arab": "حَدَّثَنَا الرَّبِيعُ بْنُ نَافِعٍ أَبُو تَوْبَةَ، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاقَ، قَالَ وَصَفَ لَنَا الْبَرَاءُ بْنُ عَازِبٍ فَوَضَعَ يَدَيْهِ وَاعْتَمَدَ عَلَى رُكْبَتَيْهِ وَرَفَعَ عَجِيزَتَهُ وَقَالَ هَكَذَا كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَسْجُدُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hadisnya shahih, sedangkan sanad ini dhaif karena dhaifnya Syarik, perawi lainnya tsiqat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 896"
+    },
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Mukhtashar Sunan Abi Dawud lil-Mundziri tahqiq Hallaq (hukum Al-Albani), no. 896"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:897",
+   "kitab": "abudawud",
+   "nomor": 897,
+   "nomor_kutip": 897,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صِفَةِ السُّجُودِ",
+   "arab": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" اعْتَدِلُوا فِي السُّجُودِ وَلاَ يَفْتَرِشْ أَحَدُكُمْ ذِرَاعَيْهِ افْتِرَاشَ الْكَلْبِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 897"
+    },
+    {
+     "hukum": "Sanadnya shahih menurut syarat al-Bukhari dan Muslim",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih Sunan Abi Dawud (al-Umm), no. 834"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:898",
+   "kitab": "abudawud",
+   "nomor": 898,
+   "nomor_kutip": 898,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صِفَةِ السُّجُودِ",
+   "arab": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا سُفْيَانُ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ عَمِّهِ، يَزِيدَ بْنِ الأَصَمِّ عَنْ مَيْمُونَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا سَجَدَ جَافَى بَيْنَ يَدَيْهِ حَتَّى لَوْ أَنَّ بَهْمَةً أَرَادَتْ أَنْ تَمُرَّ تَحْتَ يَدَيْهِ مَرَّتْ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya shahih",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 898"
+    },
+    {
+     "hukum": "Sanadnya shahih menurut syarat Muslim",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih Sunan Abi Dawud (al-Umm), no. 835"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:899",
+   "kitab": "abudawud",
+   "nomor": 899,
+   "nomor_kutip": 899,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صِفَةِ السُّجُودِ",
+   "arab": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ النُّفَيْلِيُّ، حَدَّثَنَا زُهَيْرٌ، حَدَّثَنَا أَبُو إِسْحَاقَ، عَنِ التَّمِيمِيِّ الَّذِي، يُحَدِّثُ بِالتَّفْسِيرِ عَنِ ابْنِ عَبَّاسٍ، قَالَ أَتَيْتُ النَّبِيَّ صلى الله عليه وسلم مِنْ خَلْفِهِ فَرَأَيْتُ بَيَاضَ إِبْطَيْهِ وَهُوَ مُجَخٍّ قَدْ فَرَّجَ بَيْنَ يَدَيْهِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih li ghairihi, sedangkan sanad ini dhaif; at-Tamimi yang meriwayatkan tafsir tidak diriwayatkan darinya selain oleh Abu Ishaq as-Sabi'i, dan tidak ditautsiq selain oleh al-Ijli dan Ibnu Hibban",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 899"
+    },
+    {
+     "hukum": "Hadis shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih Sunan Abi Dawud (al-Umm), no. 836"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/BPd10FM4?sims=1"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "abudawud:900",
+   "kitab": "abudawud",
+   "nomor": 900,
+   "nomor_kutip": 900,
+   "penomoran": "Muhammad Muhyi al-Din 'Abdul Hamid",
+   "kitab_ke": 2,
+   "bab": "بَابُ صِفَةِ السُّجُودِ",
+   "arab": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا عَبَّادُ بْنُ رَاشِدٍ، حَدَّثَنَا الْحَسَنُ، حَدَّثَنَا أَحْمَرُ بْنُ جَزْءٍ، صَاحِبُ رَسُولِ اللَّهِ صلى الله عليه وسلم أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا سَجَدَ جَافَى عَضُدَيْهِ عَنْ جَنْبَيْهِ حَتَّى نَأْوِيَ لَهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih li ghairihi, sedangkan sanad ini hasan dalam mutaba'ah dan syawahid karena Abbad ibn Rasyid, perawi lainnya tsiqat",
+     "oleh": "Syu'aib al-Arnauth",
+     "sumber": "Sunan Abi Dawud tahqiq Syu'aib al-Arnauth, no. 900"
+    },
+    {
+     "hukum": "Sanadnya hasan, hadisnya shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih Sunan Abi Dawud (al-Umm), no. 837/1"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  }
+ ]
+}

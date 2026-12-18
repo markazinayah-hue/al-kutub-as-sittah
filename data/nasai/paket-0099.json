@@ -1,0 +1,1372 @@
+{
+ "kitab": "nasai",
+ "paket": "0099",
+ "versi": "1.1.0",
+ "hadis": [
+  {
+   "id": "nasai:4895",
+   "kitab": "nasai",
+   "nomor": 4895,
+   "nomor_kutip": 4895,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ الزُّهْرِيِّ فِي الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ أَيُّوبَ بْنِ مُوسَى، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ امْرَأَةً، سَرَقَتْ فَأُتِيَ بِهَا النَّبِيُّ صلى الله عليه وسلم فَقَالُوا مَنْ يَجْتَرِئُ عَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم إِلاَّ أَنْ يَكُونَ أُسَامَةَ فَكَلَّمُوا أُسَامَةَ فَكَلَّمَهُ فَقَالَ النَّبِيُّ صلى الله عليه وسلم \" يَا أُسَامَةُ إِنَّمَا هَلَكَتْ بَنُو إِسْرَائِيلَ حِينَ كَانُوا إِذَا أَصَابَ الشَّرِيفُ فِيهِمُ الْحَدَّ تَرَكُوهُ وَلَمْ يُقِيمُوا عَلَيْهِ وَإِذَا أَصَابَ الْوَضِيعُ أَقَامُوا عَلَيْهِ لَوْ كَانَتْ فَاطِمَةَ بِنْتَ مُحَمَّدٍ لَقَطَعْتُهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4895"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4895"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4896",
+   "kitab": "nasai",
+   "nomor": 4896,
+   "nomor_kutip": 4896,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ الزُّهْرِيِّ فِي الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ",
+   "arab": "أَخْبَرَنَا رِزْقُ اللَّهِ بْنُ مُوسَى، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ أَيُّوبَ بْنِ مُوسَى، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ أُتِيَ النَّبِيُّ صلى الله عليه وسلم بِسَارِقٍ فَقَطَعَهُ قَالُوا مَا كُنَّا نُرِيدُ أَنْ يَبْلُغَ مِنْهُ هَذَا . قَالَ \" لَوْ كَانَتْ فَاطِمَةَ لَقَطَعْتُهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4896"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4896"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4897",
+   "kitab": "nasai",
+   "nomor": 4897,
+   "nomor_kutip": 4897,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ الزُّهْرِيِّ فِي الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ",
+   "arab": "أَخْبَرَنَا عَلِيُّ بْنُ سَعِيدِ بْنِ مَسْرُوقٍ، قَالَ حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، عَنْ سُفْيَانَ بْنِ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ امْرَأَةً، سَرَقَتْ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالُوا مَا نُكَلِّمُهُ فِيهَا مَا مِنْ أَحَدٍ يُكَلِّمُهُ إِلاَّ حِبُّهُ أُسَامَةُ . فَكَلَّمَهُ فَقَالَ \" يَا أُسَامَةُ إِنَّ بَنِي إِسْرَائِيلَ هَلَكُوا بِمِثْلِ هَذَا كَانَ إِذَا سَرَقَ فِيهِمُ الشَّرِيفُ تَرَكُوهُ وَإِنْ سَرَقَ فِيهِمُ الدُّونُ قَطَعُوهُ وَإِنَّهَا لَوْ كَانَتْ فَاطِمَةَ بِنْتَ مُحَمَّدٍ لَقَطَعْتُهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4897"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4897"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4898",
+   "kitab": "nasai",
+   "nomor": 4898,
+   "nomor_kutip": 4898,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ الزُّهْرِيِّ فِي الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ",
+   "arab": "أَخْبَرَنَا عِمْرَانُ بْنُ بَكَّارٍ، قَالَ حَدَّثَنَا بِشْرُ بْنُ شُعَيْبٍ، قَالَ أَخْبَرَنِي أَبِي، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتِ اسْتَعَارَتِ امْرَأَةٌ عَلَى أَلْسِنَةِ أُنَاسٍ يُعْرَفُونَ - وَهِيَ لاَ تُعْرَفُ - حُلِيًّا فَبَاعَتْهُ وَأَخَذَتْ ثَمَنَهُ فَأُتِيَ بِهَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَسَعَى أَهْلُهَا إِلَى أُسَامَةَ بْنِ زَيْدٍ فَكَلَّمَ رَسُولَ اللَّهِ صلى الله عليه وسلم فِيهَا فَتَلَوَّنَ وَجْهُ رَسُولِ اللَّهِ صلى الله عليه وسلم وَهُوَ يُكَلِّمُهُ ثُمَّ قَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَتَشْفَعُ إِلَىَّ فِي حَدٍّ مِنْ حُدُودِ اللَّهِ \" . فَقَالَ أُسَامَةُ اسْتَغْفِرْ لِي يَا رَسُولَ اللَّهِ . ثُمَّ قَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَشِيَّتَئِذٍ فَأَثْنَى عَلَى اللَّهِ عَزَّ وَجَلَّ بِمَا هُوَ أَهْلُهُ ثُمَّ قَالَ \" أَمَّا بَعْدُ فَإِنَّمَا هَلَكَ النَّاسُ قَبْلَكُمْ أَنَّهُمْ كَانُوا إِذَا سَرَقَ الشَّرِيفُ فِيهِمْ تَرَكُوهُ وَإِذَا سَرَقَ الضَّعِيفُ فِيهِمْ أَقَامُوا عَلَيْهِ الْحَدَّ وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ لَوْ أَنَّ فَاطِمَةَ بِنْتَ مُحَمَّدٍ سَرَقَتْ لَقَطَعْتُ يَدَهَا \" . ثُمَّ قَطَعَ تِلْكَ الْمَرْأَةَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4898"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4899",
+   "kitab": "nasai",
+   "nomor": 4899,
+   "nomor_kutip": 4899,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ الزُّهْرِيِّ فِي الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ قُرَيْشًا، أَهَمَّهُمْ شَأْنُ الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ فَقَالُوا مَنْ يُكَلِّمُ فِيهَا رَسُولَ اللَّهِ صلى الله عليه وسلم قَالُوا وَمَنْ يَجْتَرِئُ عَلَيْهِ إِلاَّ أُسَامَةُ بْنُ زَيْدٍ حِبُّ رَسُولِ اللَّهِ صلى الله عليه وسلم فَكَلَّمَهُ أُسَامَةُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَتَشْفَعُ فِي حَدٍّ مِنْ حُدُودِ اللَّهِ \" . ثُمَّ قَامَ فَخَطَبَ فَقَالَ \" إِنَّمَا هَلَكَ الَّذِينَ قَبْلَكُمْ أَنَّهُمْ كَانُوا إِذَا سَرَقَ فِيهِمُ الشَّرِيفُ تَرَكُوهُ وَإِذَا سَرَقَ فِيهِمُ الضَّعِيفُ أَقَامُوا عَلَيْهِ الْحَدَّ وَايْمُ اللَّهِ لَوْ أَنَّ فَاطِمَةَ بِنْتَ مُحَمَّدٍ سَرَقَتْ لَقَطَعْتُ يَدَهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4899"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4899"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4900",
+   "kitab": "nasai",
+   "nomor": 4900,
+   "nomor_kutip": 4900,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ الزُّهْرِيِّ فِي الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ",
+   "arab": "أَخْبَرَنَا أَبُو بَكْرِ بْنُ إِسْحَاقَ، قَالَ حَدَّثَنَا أَبُو الْجَوَّابِ، قَالَ حَدَّثَنَا عَمَّارُ بْنُ رُزَيْقٍ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ إِسْمَاعِيلَ بْنِ أُمَيَّةَ، عَنْ مُحَمَّدِ بْنِ مُسْلِمٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ سَرَقَتِ امْرَأَةٌ مِنْ قُرَيْشٍ مِنْ بَنِي مَخْزُومٍ فَأُتِيَ بِهَا النَّبِيُّ صلى الله عليه وسلم فَقَالُوا مَنْ يُكَلِّمُهُ فِيهَا قَالُوا أُسَامَةُ بْنُ زَيْدٍ . فَأَتَاهُ فَكَلَّمَهُ فَزَبَرَهُ وَقَالَ \" إِنَّ بَنِي إِسْرَائِيلَ كَانُوا إِذَا سَرَقَ فِيهِمُ الشَّرِيفُ تَرَكُوهُ وَإِذَا سَرَقَ الْوَضِيعُ قَطَعُوهُ وَالَّذِي نَفْسِي بِيَدِهِ لَوْ أَنَّ فَاطِمَةَ بِنْتَ مُحَمَّدٍ سَرَقَتْ لَقَطَعْتُهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4900"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4900"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4901",
+   "kitab": "nasai",
+   "nomor": 4901,
+   "nomor_kutip": 4901,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ الزُّهْرِيِّ فِي الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ جَبَلَةَ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ مُوسَى بْنِ أَعْيَنَ، قَالَ حَدَّثَنَا أَبِي، عَنْ إِسْحَاقَ بْنِ رَاشِدٍ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ قُرَيْشًا، أَهَمَّهُمْ شَأْنُ الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ فَقَالُوا مَنْ يُكَلِّمُ فِيهَا قَالُوا مَنْ يَجْتَرِئُ عَلَيْهِ إِلاَّ أُسَامَةُ بْنُ زَيْدٍ حِبُّ رَسُولِ اللَّهِ صلى الله عليه وسلم . فَكَلَّمَهُ أُسَامَةُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" إِنَّمَا هَلَكَ الَّذِينَ مِنْ قَبْلِكُمْ أَنَّهُمْ كَانُوا إِذَا سَرَقَ فِيهِمُ الشَّرِيفُ تَرَكُوهُ وَإِذَا سَرَقَ فِيهِمُ الضَّعِيفُ أَقَامُوا عَلَيْهِ الْحَدَّ وَايْمُ اللَّهِ لَوْ سَرَقَتْ فَاطِمَةُ بِنْتُ مُحَمَّدٍ لَقَطَعْتُ يَدَهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4901"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4901"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4902",
+   "kitab": "nasai",
+   "nomor": 4902,
+   "nomor_kutip": 4902,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ الزُّهْرِيِّ فِي الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ",
+   "arab": "قَالَ الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ، عَنِ ابْنِ وَهْبٍ، قَالَ أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، أَنَّ عُرْوَةَ بْنَ الزُّبَيْرِ، أَخْبَرَهُ عَنْ عَائِشَةَ، أَنَّ امْرَأَةً، سَرَقَتْ فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي غَزْوَةِ الْفَتْحِ فَأُتِيَ بِهَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَكَلَّمَهُ فِيهَا أُسَامَةُ بْنُ زَيْدٍ فَلَمَّا كَلَّمَهُ تَلَوَّنَ وَجْهُ رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَتَشْفَعُ فِي حَدٍّ مِنْ حُدُودِ اللَّهِ \" . فَقَالَ لَهُ أُسَامَةُ اسْتَغْفِرْ لِي يَا رَسُولَ اللَّهِ . فَلَمَّا كَانَ الْعَشِيُّ قَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَثْنَى عَلَى اللَّهِ عَزَّ وَجَلَّ بِمَا هُوَ أَهْلُهُ ثُمَّ قَالَ \" أَمَّا بَعْدُ إِنَّمَا هَلَكَ النَّاسُ قَبْلَكُمْ أَنَّهُمْ كَانُوا إِذَا سَرَقَ فِيهِمُ الشَّرِيفُ تَرَكُوهُ وَإِذَا سَرَقَ فِيهِمُ الضَّعِيفُ أَقَامُوا عَلَيْهِ الْحَدَّ \" . ثُمَّ قَالَ \" وَالَّذِي نَفْسِي بِيَدِهِ لَوْ أَنَّ فَاطِمَةَ بِنْتَ مُحَمَّدٍ سَرَقَتْ قَطَعْتُ يَدَهَا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4902"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4903",
+   "kitab": "nasai",
+   "nomor": 4903,
+   "nomor_kutip": 4903,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ الزُّهْرِيِّ فِي الْمَخْزُومِيَّةِ الَّتِي سَرَقَتْ",
+   "arab": "أَخْبَرَنَا سُوَيْدٌ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ يُونُسَ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، أَنَّ امْرَأَةً، سَرَقَتْ فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي غَزْوَةِ الْفَتْحِ - مُرْسَلٌ - فَفَزِعَ قَوْمُهَا إِلَى أُسَامَةَ بْنِ زَيْدٍ يَسْتَشْفِعُونَهُ - قَالَ عُرْوَةُ - فَلَمَّا كَلَّمَهُ أُسَامَةُ فِيهَا تَلَوَّنَ وَجْهُ رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ \" أَتُكَلِّمُنِي فِي حَدٍّ مِنْ حُدُودِ اللَّهِ \" . قَالَ أُسَامَةُ اسْتَغْفِرْ لِي يَا رَسُولَ اللَّهِ . فَلَمَّا كَانَ الْعَشِيُّ قَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم خَطِيبًا فَأَثْنَى عَلَى اللَّهِ بِمَا هُوَ أَهْلُهُ ثُمَّ قَالَ \" أَمَّا بَعْدُ فَإِنَّمَا هَلَكَ النَّاسُ قَبْلَكُمْ أَنَّهُمْ كَانُوا إِذَا سَرَقَ فِيهِمُ الشَّرِيفُ تَرَكُوهُ وَإِذَا سَرَقَ فِيهِمُ الضَّعِيفُ أَقَامُوا عَلَيْهِ الْحَدَّ وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ لَوْ أَنَّ فَاطِمَةَ بِنْتَ مُحَمَّدٍ سَرَقَتْ لَقَطَعْتُ يَدَهَا \" . ثُمَّ أَمَرَ رَسُولُ اللَّهِ صلى الله عليه وسلم بِيَدِ تِلْكَ الْمَرْأَةِ فَقُطِعَتْ فَحَسُنَتْ تَوْبَتُهَا بَعْدَ ذَلِكَ . قَالَتْ عَائِشَةُ رضي الله عنها وَكَانَتْ تَأْتِينِي بَعْدَ ذَلِكَ فَأَرْفَعُ حَاجَتَهَا إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4903"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4903"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4904",
+   "kitab": "nasai",
+   "nomor": 4904,
+   "nomor_kutip": 4904,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "التَّرْغِيبُ فِي إِقَامَةِ الْحَدِّ",
+   "arab": "أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ عِيسَى بْنِ يَزِيدَ، قَالَ حَدَّثَنِي جَرِيرُ بْنُ يَزِيدَ، أَنَّهُ سَمِعَ أَبَا زُرْعَةَ بْنَ عَمْرِو بْنِ جَرِيرٍ، يُحَدِّثُ أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" حَدٌّ يُعْمَلُ فِي الأَرْضِ خَيْرٌ لأَهْلِ الأَرْضِ مِنْ أَنْ يُمْطَرُوا ثَلاَثِينَ صَبَاحًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan dengan lafaz \"empat puluh\" sebagaimana hadis sesudahnya no. 4905",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4904"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4904"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4905",
+   "kitab": "nasai",
+   "nomor": 4905,
+   "nomor_kutip": 4905,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "التَّرْغِيبُ فِي إِقَامَةِ الْحَدِّ",
+   "arab": "أَخْبَرَنَا عَمْرُو بْنُ زُرَارَةَ، قَالَ أَنْبَأَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنَا يُونُسُ بْنُ عُبَيْدٍ، عَنْ جَرِيرِ بْنِ يَزِيدَ، عَنْ أَبِي زُرْعَةَ، قَالَ قَالَ أَبُو هُرَيْرَةَ إِقَامَةُ حَدٍّ بِأَرْضٍ خَيْرٌ لأَهْلِهَا مِنْ مَطَرِ أَرْبَعِينَ لَيْلَةً .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan, mauquf yang berhukum marfu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4905"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4905"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4906",
+   "kitab": "nasai",
+   "nomor": 4906,
+   "nomor_kutip": 4906,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "الْقَدْرُ الَّذِي إِذَا سَرَقَهُ السَّارِقُ قُطِعَتْ يَدُهُ",
+   "arab": "أَخْبَرَنَا عَبْدُ الْحَمِيدِ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا مَخْلَدٌ، قَالَ حَدَّثَنَا حَنْظَلَةُ، قَالَ سَمِعْتُ نَافِعًا، قَالَ سَمِعْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ، يَقُولُ قَطَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي مِجَنٍّ قِيمَتُهُ خَمْسَةُ دَرَاهِمَ . كَذَا قَالَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih dengan lafaz \"tiga\" pada hadis berikutnya no. 4907",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4906"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4907",
+   "kitab": "nasai",
+   "nomor": 4907,
+   "nomor_kutip": 4907,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "الْقَدْرُ الَّذِي إِذَا سَرَقَهُ السَّارِقُ قُطِعَتْ يَدُهُ",
+   "arab": "أَخْبَرَنَا يُونُسُ بْنُ عَبْدِ الأَعْلَى، قَالَ حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ حَدَّثَنَا حَنْظَلَةُ، أَنَّ نَافِعًا، حَدَّثَهُمْ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ قَالَ قَطَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي مِجَنٍّ ثَمَنُهُ ثَلاَثَةُ دَرَاهِمَ . قَالَ أَبُو عَبْدِ الرَّحْمَنِ هَذَا الصَّوَابُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4907"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4908",
+   "kitab": "nasai",
+   "nomor": 4908,
+   "nomor_kutip": 4908,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "الْقَدْرُ الَّذِي إِذَا سَرَقَهُ السَّارِقُ قُطِعَتْ يَدُهُ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَطَعَ فِي مِجَنٍّ ثَمَنُهُ ثَلاَثَةُ دَرَاهِمَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4908"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4908"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4909",
+   "kitab": "nasai",
+   "nomor": 4909,
+   "nomor_kutip": 4909,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "الْقَدْرُ الَّذِي إِذَا سَرَقَهُ السَّارِقُ قُطِعَتْ يَدُهُ",
+   "arab": "أَخْبَرَنَا يُوسُفُ بْنُ سَعِيدٍ، قَالَ حَدَّثَنَا حَجَّاجٌ، عَنِ ابْنِ جُرَيْجٍ، قَالَ حَدَّثَنِي إِسْمَاعِيلُ بْنُ أُمَيَّةَ، أَنَّ نَافِعًا، حَدَّثَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ حَدَّثَهُ أَنَّ النَّبِيَّ صلى الله عليه وسلم قَطَعَ يَدَ سَارِقٍ سَرَقَ تُرْسًا مِنْ صُفَّةِ النِّسَاءِ ثَمَنُهُ ثَلاَثَةُ دَرَاهِمَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4909"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4909"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4910",
+   "kitab": "nasai",
+   "nomor": 4910,
+   "nomor_kutip": 4910,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "الْقَدْرُ الَّذِي إِذَا سَرَقَهُ السَّارِقُ قُطِعَتْ يَدُهُ",
+   "arab": "أَخْبَرَنِي مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا أَبُو نُعَيْمٍ، عَنْ سُفْيَانَ، عَنْ أَيُّوبَ، وَإِسْمَاعِيلَ بْنِ أُمَيَّةَ، وَعُبَيْدِ اللَّهِ، وَمُوسَى بْنِ عُقْبَةَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَطَعَ فِي مِجَنٍّ قِيمَتُهُ ثَلاَثَةُ دَرَاهِمَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4910"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4910"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4911",
+   "kitab": "nasai",
+   "nomor": 4911,
+   "nomor_kutip": 4911,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "الْقَدْرُ الَّذِي إِذَا سَرَقَهُ السَّارِقُ قُطِعَتْ يَدُهُ",
+   "arab": "أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الصَّبَّاحِ، قَالَ حَدَّثَنَا أَبُو عَلِيٍّ الْحَنَفِيُّ، قَالَ حَدَّثَنَا هِشَامٌ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَطَعَ فِي مِجَنٍّ . قَالَ أَبُو عَبْدِ الرَّحْمَنِ هَذَا خَطَأٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih berdasarkan hadis sebelumnya no. 4910",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4911"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4911"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4912",
+   "kitab": "nasai",
+   "nomor": 4912,
+   "nomor_kutip": 4912,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "الْقَدْرُ الَّذِي إِذَا سَرَقَهُ السَّارِقُ قُطِعَتْ يَدُهُ",
+   "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ نَصْرٍ، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْوَلِيدِ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ قَطَعَ أَبُو بَكْرٍ رضي الله عنه فِي مِجَنٍّ قِيمَتُهُ خَمْسَةُ دَرَاهِمَ . هَذَا الصَّوَابُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4912"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4913",
+   "kitab": "nasai",
+   "nomor": 4913,
+   "nomor_kutip": 4913,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "الْقَدْرُ الَّذِي إِذَا سَرَقَهُ السَّارِقُ قُطِعَتْ يَدُهُ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، عَنْ أَبِي دَاوُدَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قَالَ سَمِعْتُ أَنَسًا، يَقُولُ سَرَقَ رَجُلٌ مِجَنًّا عَلَى عَهْدِ أَبِي بَكْرٍ فَقُوِّمَ خَمْسَةَ دَرَاهِمَ فَقُطِعَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4913"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4913"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4914",
+   "kitab": "nasai",
+   "nomor": 4914,
+   "nomor_kutip": 4914,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ، عَنْ حَفْصِ بْنِ حَسَّانَ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، رَضِيَ اللَّهُ عَنْهَا قَطَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي رُبُعِ دِينَارٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4914"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4915",
+   "kitab": "nasai",
+   "nomor": 4915,
+   "nomor_kutip": 4915,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَنْبَأَنَا هَارُونُ بْنُ سَعِيدٍ، قَالَ حَدَّثَنِي خَالِدُ بْنُ نِزَارٍ، قَالَ حَدَّثَنَا الْقَاسِمُ بْنُ مَبْرُورٍ، عَنْ يُونُسَ، عَنِ ابْنِ شِهَابٍ، أَخْبَرَنِي عُرْوَةُ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" لاَ تُقْطَعُ الْيَدُ إِلاَّ فِي ثَمَنِ الْمِجَنِّ ثُلُثِ دِينَارٍ أَوْ نِصْفِ دِينَارٍ فَصَاعِدًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Munkar",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4915"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4916",
+   "kitab": "nasai",
+   "nomor": 4916,
+   "nomor_kutip": 4916,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ حَاتِمٍ، قَالَ أَنْبَأَنَا حِبَّانُ بْنُ مُوسَى، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ، عَنْ يُونُسَ، عَنِ الزُّهْرِيِّ، قَالَ قَالَتْ عَمْرَةُ عَنْ عَائِشَةَ، رضي الله عنها عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم \" تُقْطَعُ يَدُ السَّارِقِ فِي رُبُعِ دِينَارٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4916"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4916"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4917",
+   "kitab": "nasai",
+   "nomor": 4917,
+   "nomor_kutip": 4917,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "قَالَ الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ، عَنِ ابْنِ وَهْبٍ، عَنْ يُونُسَ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، وَعَمْرَةَ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" تُقْطَعُ يَدُ السَّارِقِ فِي رُبُعِ دِينَارٍ فَصَاعِدًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4917"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4917"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4918",
+   "kitab": "nasai",
+   "nomor": 4918,
+   "nomor_kutip": 4918,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا الْحَسَنُ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا عَبْدُ الْوَهَّابِ، عَنْ سَعِيدٍ، عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" تُقْطَعُ يَدُ السَّارِقِ فِي رُبُعِ دِينَارٍ فَصَاعِدًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4918"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4918"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4919",
+   "kitab": "nasai",
+   "nomor": 4919,
+   "nomor_kutip": 4919,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ \" تُقْطَعُ يَدُ السَّارِقِ فِي رُبُعِ دِينَارٍ فَصَاعِدًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4919"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4919"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4920",
+   "kitab": "nasai",
+   "nomor": 4920,
+   "nomor_kutip": 4920,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ مَعْمَرٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ تُقْطَعُ الْيَدُ فِي رُبُعِ دِينَارٍ فَصَاعِدًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4920"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4921",
+   "kitab": "nasai",
+   "nomor": 4921,
+   "nomor_kutip": 4921,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَقُتَيْبَةُ بْنُ سَعِيدٍ، عَنْ سُفْيَانَ، عَنِ الزُّهْرِيِّ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم - قَالَ قُتَيْبَةُ كَانَ النَّبِيُّ صلى الله عليه وسلم - يَقْطَعُ فِي رُبُعِ دِينَارٍ فَصَاعِدًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4921"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4922",
+   "kitab": "nasai",
+   "nomor": 4922,
+   "nomor_kutip": 4922,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا الْحَسَنُ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا عَبْدُ الْوَهَّابِ، عَنْ سَعِيدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم \" تُقْطَعُ يَدُ السَّارِقِ فِي رُبُعِ دِينَارٍ فَصَاعِدًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4922"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4922"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4923",
+   "kitab": "nasai",
+   "nomor": 4923,
+   "nomor_kutip": 4923,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنِي يَزِيدُ بْنُ مُحَمَّدِ بْنِ فُضَيْلٍ، قَالَ أَنْبَأَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا أَبَانُ، قَالَ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" تُقْطَعُ يَدُ السَّارِقِ فِي رُبُعِ دِينَارٍ فَصَاعِدًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4923"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4924",
+   "kitab": "nasai",
+   "nomor": 4924,
+   "nomor_kutip": 4924,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، أَنَّهَا سَمِعَتْ عَائِشَةَ، تَقُولُ يُقْطَعُ فِي رُبُعِ دِينَارٍ فَصَاعِدًا . قَالَ أَبُو عَبْدِ الرَّحْمَنِ هَذَا الصَّوَابُ مِنْ حَدِيثِ يَحْيَى .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, mauquf, dan tidak menafikan riwayat marfu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4924"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4924"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4925",
+   "kitab": "nasai",
+   "nomor": 4925,
+   "nomor_kutip": 4925,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ الْعَلاَءِ، قَالَ حَدَّثَنَا ابْنُ إِدْرِيسَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتِ الْقَطْعُ فِي رُبُعِ دِينَارٍ فَصَاعِدًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4925"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4925"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4926",
+   "kitab": "nasai",
+   "nomor": 4926,
+   "nomor_kutip": 4926,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، وَعَبْدِ، رَبِّهِ وَرُزَيْقٍ صَاحِبِ أَيْلَةَ أَنَّهُمْ سَمِعُوا عَمْرَةَ عَنْ عَائِشَةَ قَالَتِ الْقَطْعُ فِي رُبُعِ دِينَارٍ فَصَاعِدًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4926"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4926"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4927",
+   "kitab": "nasai",
+   "nomor": 4927,
+   "nomor_kutip": 4927,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى الزُّهْرِيِّ",
+   "arab": "قَالَ الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ، عَنِ ابْنِ الْقَاسِمِ، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ مَا طَالَ عَلَىَّ وَلاَ نَسِيتُ الْقَطْعُ فِي رُبُعِ دِينَارٍ فَصَاعِدًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4927"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4928",
+   "kitab": "nasai",
+   "nomor": 4928,
+   "nomor_kutip": 4928,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا أَبُو صَالِحٍ، مُحَمَّدُ بْنُ زُنْبُورٍ قَالَ حَدَّثَنَا ابْنُ أَبِي حَازِمٍ، عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي بَكْرِ بْنِ مُحَمَّدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" لاَ يُقْطَعُ السَّارِقُ إِلاَّ فِي رُبُعِ دِينَارٍ فَصَاعِدًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4928"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4928"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4929",
+   "kitab": "nasai",
+   "nomor": 4929,
+   "nomor_kutip": 4929,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ، قَالَ حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ أَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ سَلْمَانَ، { عَنِ ابْنِ الْهَادِ، } عَنْ أَبِي بَكْرِ بْنِ مُحَمَّدِ بْنِ حَزْمٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم مِثْلَ الأَوَّلِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih; sanad ini Hasan dalam mutaba'at dan syawahid karena 'Abdurrahman ibn Salman",
+     "oleh": "Muhaqqiq Sunan an-Nasa'i (ar-Risalah)",
+     "sumber": "https://mail.shamela.ws/book/1339/3553"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4930",
+   "kitab": "nasai",
+   "nomor": 4930,
+   "nomor_kutip": 4930,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "قَالَ الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ، عَنِ ابْنِ الْقَاسِمِ، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ أَبِي بَكْرٍ، عَنْ عَمْرَةَ، قَالَتْ قَالَتْ عَائِشَةُ الْقَطْعُ فِي رُبُعِ دِينَارٍ فَصَاعِدًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, mauquf",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4930"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4930"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4931",
+   "kitab": "nasai",
+   "nomor": 4931,
+   "nomor_kutip": 4931,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنِي إِبْرَاهِيمُ بْنُ يَعْقُوبَ، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبِي الرِّجَالِ، عَنْ أَبِيهِ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" يُقْطَعُ يَدُ السَّارِقِ فِي ثَمَنِ الْمِجَنِّ وَثَمَنُ الْمِجَنِّ رُبُعُ دِينَارٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4931"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4931"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4932",
+   "kitab": "nasai",
+   "nomor": 4932,
+   "nomor_kutip": 4932,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنِي يَحْيَى بْنُ دُرُسْتَ، قَالَ حَدَّثَنَا أَبُو إِسْمَاعِيلَ، قَالَ حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، أَنَّ مُحَمَّدَ بْنَ عَبْدِ الرَّحْمَنِ، حَدَّثَهُ عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَقْطَعُ الْيَدَ فِي رُبُعِ دِينَارٍ فَصَاعِدًا .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4932"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4933",
+   "kitab": "nasai",
+   "nomor": 4933,
+   "nomor_kutip": 4933,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، قَالَ حَدَّثَنَا عَبْدُ الْوَارِثِ، قَالَ حَدَّثَنَا حُسَيْنٌ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، ثُمَّ ذَكَرَ كَلِمَةً مَعْنَاهَا عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ تُقْطَعُ الْيَدُ إِلاَّ فِي رُبُعِ دِينَارٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4933"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4933"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4934",
+   "kitab": "nasai",
+   "nomor": 4934,
+   "nomor_kutip": 4934,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا أَبُو بَكْرٍ، مُحَمَّدُ بْنُ إِسْمَاعِيلَ الطَّبَرَانِيُّ قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ بَحْرٍ أَبُو عَلِيٍّ، قَالَ حَدَّثَنَا مُبَارَكُ بْنُ سَعِيدٍ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، قَالَ حَدَّثَنِي عِكْرِمَةُ، أَنَّ امْرَأَةً، أَخْبَرَتْهُ أَنَّ عَائِشَةَ أُمَّ الْمُؤْمِنِينَ أَخْبَرَتْهَا أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" تُقْطَعُ الْيَدُ فِي الْمِجَنِّ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih berdasarkan hadis sebelumnya no. 4933",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4934"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4935",
+   "kitab": "nasai",
+   "nomor": 4935,
+   "nomor_kutip": 4935,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ سَعْدِ بْنِ إِبْرَاهِيمَ بْنِ سَعْدٍ، قَالَ حَدَّثَنَا عَمِّي، قَالَ حَدَّثَنَا أَبِي، عَنِ ابْنِ إِسْحَاقَ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، أَنَّ بُكَيْرَ بْنَ عَبْدِ اللَّهِ بْنِ الأَشَجِّ، حَدَّثَهُ أَنَّ سُلَيْمَانَ بْنَ يَسَارٍ حَدَّثَهُ أَنَّ عَمْرَةَ ابْنَةَ عَبْدِ الرَّحْمَنِ حَدَّثَتْهُ أَنَّهَا، سَمِعَتْ عَائِشَةَ، تَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ تُقْطَعُ يَدُ السَّارِقِ فِيمَا دُونَ الْمِجَنِّ \" . قِيلَ لِعَائِشَةَ مَا ثَمَنُ الْمِجَنِّ قَالَتْ رُبُعُ دِينَارٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih berdasarkan hadis sebelumnya no. 4934 dan sesudahnya no. 4936",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4935"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4935"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4936",
+   "kitab": "nasai",
+   "nomor": 4936,
+   "nomor_kutip": 4936,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنِي أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ، قَالَ حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ أَخْبَرَنِي مَخْرَمَةُ، عَنْ أَبِيهِ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" لاَ تُقْطَعُ يَدُ السَّارِقِ إِلاَّ فِي رُبُعِ دِينَارٍ فَصَاعِدًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4936"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4936"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4937",
+   "kitab": "nasai",
+   "nomor": 4937,
+   "nomor_kutip": 4937,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنِي هَارُونُ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا قُدَامَةُ بْنُ مُحَمَّدٍ، قَالَ أَنْبَأَنَا مَخْرَمَةُ، عَنْ أَبِيهِ، قَالَ سَمِعْتُ عُثْمَانَ بْنَ أَبِي الْوَلِيدِ، مَوْلَى الأَخْنَسِيِّينَ يَقُولُ سَمِعْتُ عُرْوَةَ بْنَ الزُّبَيْرِ، يَقُولُ كَانَتْ عَائِشَةُ تُحَدِّثُ عَنِ النَّبِيِّ صلى الله عليه وسلم يَقُولُ \" لاَ تُقْطَعُ الْيَدُ إِلاَّ فِي الْمِجَنِّ أَوْ ثَمَنِهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4937"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4938",
+   "kitab": "nasai",
+   "nomor": 4938,
+   "nomor_kutip": 4938,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا أَبُو بَكْرِ بْنُ إِسْحَاقَ، قَالَ حَدَّثَنِي قُدَامَةُ بْنُ مُحَمَّدٍ، قَالَ أَخْبَرَنِي مَخْرَمَةُ بْنُ بُكَيْرٍ، عَنْ أَبِيهِ، قَالَ سَمِعْتُ عُثْمَانَ بْنَ أَبِي الْوَلِيدِ، يَقُولُ سَمِعْتُ عُرْوَةَ بْنَ الزُّبَيْرِ، يَقُولُ كَانَتْ عَائِشَةُ تُحَدِّثُ عَنْ نَبِيِّ اللَّهِ صلى الله عليه وسلم أَنَّهُ قَالَ \" لاَ تُقْطَعُ الْيَدُ إِلاَّ فِي الْمِجَنِّ أَوْ ثَمَنِهِ \" . وَزَعَمَ أَنَّ عُرْوَةَ قَالَ الْمِجَنُّ أَرْبَعَةُ دَرَاهِمَ .. قَالَ وَسَمِعْتُ سُلَيْمَانَ بْنَ يَسَارٍ، يَزْعُمُ أَنَّهُ سَمِعَ عَمْرَةَ، تَقُولُ سَمِعْتُ عَائِشَةَ، تُحَدِّثُ أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" لاَ تُقْطَعُ الْيَدُ إِلاَّ فِي رُبُعِ دِينَارٍ فَمَا فَوْقَهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4938"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4939",
+   "kitab": "nasai",
+   "nomor": 4939,
+   "nomor_kutip": 4939,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا أَبُو بَكْرِ بْنُ إِسْحَاقَ، قَالَ حَدَّثَنِي قُدَامَةُ بْنُ مُحَمَّدٍ، قَالَ أَخْبَرَنِي مَخْرَمَةُ بْنُ بُكَيْرٍ، عَنْ أَبِيهِ، قَالَ سَمِعْتُ عُثْمَانَ بْنَ أَبِي الْوَلِيدِ، يَقُولُ سَمِعْتُ عُرْوَةَ بْنَ الزُّبَيْرِ، يَقُولُ كَانَتْ عَائِشَةُ تُحَدِّثُ عَنْ نَبِيِّ اللَّهِ صلى الله عليه وسلم أَنَّهُ قَالَ \" لاَ تُقْطَعُ الْيَدُ إِلاَّ فِي الْمِجَنِّ أَوْ ثَمَنِهِ \" . وَزَعَمَ أَنَّ عُرْوَةَ قَالَ الْمِجَنُّ أَرْبَعَةُ دَرَاهِمَ .. قَالَ وَسَمِعْتُ سُلَيْمَانَ بْنَ يَسَارٍ، يَزْعُمُ أَنَّهُ سَمِعَ عَمْرَةَ، تَقُولُ سَمِعْتُ عَائِشَةَ، تُحَدِّثُ أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" لاَ تُقْطَعُ الْيَدُ إِلاَّ فِي رُبُعِ دِينَارٍ فَمَا فَوْقَهُ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih (fragmen pertama riwayat gabungan ini, jalur 'Utsman ibn Abi al-Walid dari 'Urwah, no. 4938 pada teks primer)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4938"
+    },
+    {
+     "hukum": "Shahih seperti hadis sebelumnya (fragmen kedua riwayat gabungan ini, jalur Sulaiman ibn Yasar dari 'Amrah, no. 4939 pada teks primer)",
+     "oleh": "Muhaqqiq Sunan an-Nasa'i (ar-Risalah)",
+     "sumber": "https://ftp.shamela.ws/book/1339/3557"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4940",
+   "kitab": "nasai",
+   "nomor": 4940,
+   "nomor_kutip": 4940,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، قَالَ حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ عَبْدِ اللَّهِ الدَّانَاجِ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، قَالَ لاَ تُقْطَعُ الْخَمْسُ إِلاَّ فِي الْخَمْسِ . قَالَ هَمَّامٌ فَلَقِيتُ عَبْدَ اللَّهِ الدَّانَاجَ فَحَدَّثَنِي عَنْ سُلَيْمَانَ بْنِ يَسَارٍ قَالَ لاَ تُقْطَعُ الْخَمْسُ إِلاَّ فِي الْخَمْسِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih, maqthu', menyelisihi riwayat marfu'",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4940"
+    },
+    {
+     "hukum": "Sanadnya Shahih, maqthu'",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4940"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4941",
+   "kitab": "nasai",
+   "nomor": 4941,
+   "nomor_kutip": 4941,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ لَمْ تُقْطَعْ يَدُ سَارِقٍ فِي أَدْنَى مِنْ حَجَفَةٍ أَوْ تُرْسٍ وَكُلُّ وَاحِدٍ مِنْهُمَا ذُو ثَمَنٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4941"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4941"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4942",
+   "kitab": "nasai",
+   "nomor": 4942,
+   "nomor_kutip": 4942,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ، عَنْ سُفْيَانَ، عَنْ عِيسَى، عَنِ الشَّعْبِيِّ، عَنْ عَبْدِ اللَّهِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَطَعَ فِي قِيمَةِ خَمْسَةِ دَرَاهِمَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Dhaif",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4942"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4943",
+   "kitab": "nasai",
+   "nomor": 4943,
+   "nomor_kutip": 4943,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "وَأَخْبَرَنَا مَحْمُودُ بْنُ غَيْلاَنَ، قَالَ حَدَّثَنَا مُعَاوِيَةُ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ مُجَاهِدٍ، عَنْ عَطَاءٍ، عَنْ أَيْمَنَ، قَالَ لَمْ يَقْطَعِ النَّبِيُّ صلى الله عليه وسلم السَّارِقَ إِلاَّ فِي ثَمَنِ الْمِجَنِّ وَثَمَنُ الْمِجَنِّ يَوْمَئِذٍ دِينَارٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Munkar",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4943"
+    },
+    {
+     "hukum": "Sanadnya dhaif karena irsalnya",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4943"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:4944",
+   "kitab": "nasai",
+   "nomor": 4944,
+   "nomor_kutip": 4944,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 46,
+   "bab": "ذِكْرُ اخْتِلَافِ أَبِي بَكْرِ بْنِ مُحَمَّدٍ وَعَبْدِ اللهِ بْنِ أَبِي بَكْرٍ عَنْ عَمْرَةَ فِي هَذَا الْحَدِيثِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ مُجَاهِدٍ، عَنْ أَيْمَنَ، قَالَ لَمْ تَكُنْ تُقْطَعُ الْيَدُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم إِلاَّ فِي ثَمَنِ الْمِجَنِّ وَقِيمَتُهُ يَوْمَئِذٍ دِينَارٌ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Munkar",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 4944"
+    },
+    {
+     "hukum": "Sanadnya dhaif",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 4944"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  }
+ ]
+}

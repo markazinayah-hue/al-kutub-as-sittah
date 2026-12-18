@@ -1,0 +1,1357 @@
+{
+ "kitab": "nasai",
+ "paket": "0048",
+ "versi": "1.1.0",
+ "hadis": [
+  {
+   "id": "nasai:2349",
+   "kitab": "nasai",
+   "nomor": 2349,
+   "nomor_kutip": 2349,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، قَالَ سَأَلْتُ عَائِشَةَ عَنْ صِيَامِ النَّبِيِّ، صلى الله عليه وسلم قَالَتْ كَانَ يَصُومُ حَتَّى نَقُولَ قَدْ صَامَ وَيُفْطِرُ حَتَّى نَقُولَ قَدْ أَفْطَرَ وَمَا صَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم شَهْرًا كَامِلاً مُنْذُ قَدِمَ الْمَدِينَةَ إِلاَّ رَمَضَانَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2349"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2349"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2350",
+   "kitab": "nasai",
+   "nomor": 2350,
+   "nomor_kutip": 2350,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، قَالَ حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ، أَنَّ عَبْدَ اللَّهِ بْنَ أَبِي قَيْسٍ، حَدَّثَهُ أَنَّهُ، سَمِعَ عَائِشَةَ، تَقُولُ كَانَ أَحَبَّ الشُّهُورِ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم أَنْ يَصُومَهُ شَعْبَانُ بَلْ كَانَ يَصِلُهُ بِرَمَضَانَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2350"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2350"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2351",
+   "kitab": "nasai",
+   "nomor": 2351,
+   "nomor_kutip": 2351,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ بْنِ دَاوُدَ، قَالَ حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ أَخْبَرَنِي مَالِكٌ، وَعَمْرُو بْنُ الْحَارِثِ، وَذَكَرَ، آخَرَ قَبْلَهُمَا أَنَّ أَبَا النَّضْرِ، حَدَّثَهُمْ عَنْ أَبِي سَلَمَةَ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ حَتَّى نَقُولَ مَا يُفْطِرُ وَيُفْطِرُ حَتَّى نَقُولَ مَا يَصُومُ وَمَا رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم فِي شَهْرٍ أَكْثَرَ صِيَامًا مِنْهُ فِي شَعْبَانَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2351"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2351"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2352",
+   "kitab": "nasai",
+   "nomor": 2352,
+   "nomor_kutip": 2352,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا مَحْمُودُ بْنُ غَيْلاَنَ، قَالَ حَدَّثَنَا أَبُو دَاوُدَ، قَالَ أَنْبَأَنَا شُعْبَةُ، عَنْ مَنْصُورٍ، قَالَ سَمِعْتُ سَالِمَ بْنَ أَبِي الْجَعْدِ، عَنْ أَبِي سَلَمَةَ، عَنْ أُمِّ سَلَمَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ لاَ يَصُومُ شَهْرَيْنِ مُتَتَابِعَيْنِ إِلاَّ شَعْبَانَ وَرَمَضَانَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2352"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2352"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2353",
+   "kitab": "nasai",
+   "nomor": 2353,
+   "nomor_kutip": 2353,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ الْوَلِيدِ، قَالَ حَدَّثَنَا مُحَمَّدٌ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ تَوْبَةَ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ أَبِي سَلَمَةَ، عَنْ أُمِّ سَلَمَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ لَمْ يَكُنْ يَصُومُ مِنَ السَّنَةِ شَهْرًا تَامًّا إِلاَّ شَعْبَانَ وَيَصِلُ بِهِ رَمَضَانَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2353"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2353"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2354",
+   "kitab": "nasai",
+   "nomor": 2354,
+   "nomor_kutip": 2354,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعْدِ بْنِ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا عَمِّي، قَالَ حَدَّثَنَا أَبِي، عَنِ ابْنِ إِسْحَاقَ، قَالَ حَدَّثَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ، عَنْ أَبِي سَلَمَةَ، عَنْ عَائِشَةَ، قَالَتْ لَمْ يَكُنْ رَسُولُ اللَّهِ صلى الله عليه وسلم لِشَهْرٍ أَكْثَرَ صِيَامًا مِنْهُ لِشَعْبَانَ كَانَ يَصُومُهُ أَوْ عَامَّتَهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2354"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2354"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2355",
+   "kitab": "nasai",
+   "nomor": 2355,
+   "nomor_kutip": 2355,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنِي عَمْرُو بْنُ هِشَامٍ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ، عَنِ ابْنِ إِسْحَاقَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي سَلَمَةَ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ شَعْبَانَ إِلاَّ قَلِيلاً .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2355"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2355"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2356",
+   "kitab": "nasai",
+   "nomor": 2356,
+   "nomor_kutip": 2356,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا عَمْرُو بْنُ عُثْمَانَ، قَالَ حَدَّثَنَا بَقِيَّةُ، قَالَ حَدَّثَنَا بَحِيرٌ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ جُبَيْرِ بْنِ نُفَيْرٍ، أَنَّ عَائِشَةَ، قَالَتْ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَصُومُ شَعْبَانَ كُلَّهُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2356"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2357",
+   "kitab": "nasai",
+   "nomor": 2357,
+   "nomor_kutip": 2357,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، عَنْ عَبْدِ الرَّحْمَنِ، قَالَ حَدَّثَنَا ثَابِتُ بْنُ قَيْسٍ أَبُو الْغُصْنِ، - شَيْخٌ مِنْ أَهْلِ الْمَدِينَةِ - قَالَ حَدَّثَنِي أَبُو سَعِيدٍ الْمَقْبُرِيُّ، قَالَ حَدَّثَنِي أُسَامَةُ بْنُ زَيْدٍ، قَالَ قُلْتُ يَا رَسُولَ اللَّهِ لَمْ أَرَكَ تَصُومُ شَهْرًا مِنَ الشُّهُورِ مَا تَصُومُ مِنْ شَعْبَانَ . قَالَ \" ذَلِكَ شَهْرٌ يَغْفُلُ النَّاسُ عَنْهُ بَيْنَ رَجَبٍ وَرَمَضَانَ وَهُوَ شَهْرٌ تُرْفَعُ فِيهِ الأَعْمَالُ إِلَى رَبِّ الْعَالَمِينَ فَأُحِبُّ أَنْ يُرْفَعَ عَمَلِي وَأَنَا صَائِمٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2357"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2357"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2358",
+   "kitab": "nasai",
+   "nomor": 2358,
+   "nomor_kutip": 2358,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، عَنْ عَبْدِ الرَّحْمَنِ، قَالَ حَدَّثَنَا ثَابِتُ بْنُ قَيْسٍ أَبُو الْغُصْنِ، - شَيْخٌ مِنْ أَهْلِ الْمَدِينَةِ - قَالَ حَدَّثَنِي أَبُو سَعِيدٍ الْمَقْبُرِيُّ، قَالَ حَدَّثَنِي أُسَامَةُ بْنُ زَيْدٍ، قَالَ قُلْتُ يَا رَسُولَ اللَّهِ إِنَّكَ تَصُومُ حَتَّى لاَ تَكَادَ تُفْطِرُ وَتُفْطِرُ حَتَّى لاَ تَكَادَ أَنْ تَصُومَ إِلاَّ يَوْمَيْنِ إِنْ دَخَلاَ فِي صِيَامِكَ وَإِلاَّ صُمْتَهُمَا . قَالَ \" أَىُّ يَوْمَيْنِ \" . قُلْتُ يَوْمَ الاِثْنَيْنِ وَيَوْمَ الْخَمِيسِ . قَالَ \" ذَانِكَ يَوْمَانِ تُعْرَضُ فِيهِمَا الأَعْمَالُ عَلَى رَبِّ الْعَالَمِينَ فَأُحِبُّ أَنْ يُعْرَضَ عَمَلِي وَأَنَا صَائِمٌ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2358"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2358"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2359",
+   "kitab": "nasai",
+   "nomor": 2359,
+   "nomor_kutip": 2359,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ، قَالَ حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، قَالَ أَخْبَرَنِي ثَابِتُ بْنُ قَيْسٍ الْغِفَارِيُّ، قَالَ حَدَّثَنِي أَبُو سَعِيدٍ الْمَقْبُرِيُّ، قَالَ حَدَّثَنِي أَبُو هُرَيْرَةَ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَسْرُدُ الصَّوْمَ فَيُقَالُ لاَ يُفْطِرُ وَيُفْطِرُ فَيُقَالُ لاَ يَصُومُ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2359"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2359"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2360",
+   "kitab": "nasai",
+   "nomor": 2360,
+   "nomor_kutip": 2360,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا عَمْرُو بْنُ عُثْمَانَ، عَنْ بَقِيَّةَ، قَالَ حَدَّثَنَا بَحِيرٌ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ جُبَيْرِ بْنِ نُفَيْرٍ، أَنَّ عَائِشَةَ، قَالَتْ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَتَحَرَّى صِيَامَ الاِثْنَيْنِ وَالْخَمِيسِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2360"
+    },
+    {
+     "hukum": "Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2360"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2361",
+   "kitab": "nasai",
+   "nomor": 2361,
+   "nomor_kutip": 2361,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دَاوُدَ، قَالَ أَخْبَرَنِي ثَوْرٌ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ رَبِيعَةَ الْجُرَشِيِّ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَتَحَرَّى يَوْمَ الاِثْنَيْنِ وَالْخَمِيسِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2361"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2362",
+   "kitab": "nasai",
+   "nomor": 2362,
+   "nomor_kutip": 2362,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ أَنْبَأَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ الأُمَوِيُّ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ ثَوْرٍ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَتَحَرَّى الاِثْنَيْنِ وَالْخَمِيسَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2362"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2362"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2363",
+   "kitab": "nasai",
+   "nomor": 2363,
+   "nomor_kutip": 2363,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ، قَالَ حَدَّثَنَا أَبُو دَاوُدَ، عَنْ سُفْيَانَ، عَنْ مَنْصُورٍ، عَنْ خَالِدِ بْنِ سَعْدٍ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَتَحَرَّى يَوْمَ الاِثْنَيْنِ وَالْخَمِيسِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2363"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2363"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2364",
+   "kitab": "nasai",
+   "nomor": 2364,
+   "nomor_kutip": 2364,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ بْنِ حَبِيبِ بْنِ الشَّهِيدِ، قَالَ حَدَّثَنَا يَحْيَى بْنُ يَمَانٍ، عَنْ سُفْيَانَ، عَنْ عَاصِمٍ، عَنِ الْمُسَيَّبِ بْنِ رَافِعٍ، عَنْ سَوَاءٍ الْخُزَاعِيِّ، عَنْ عَائِشَةَ، قَالَتْ كَانَ النَّبِيُّ صلى الله عليه وسلم يَصُومُ الاِثْنَيْنِ وَالْخَمِيسَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2364"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2365",
+   "kitab": "nasai",
+   "nomor": 2365,
+   "nomor_kutip": 2365,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنِي أَبُو بَكْرِ بْنُ عَلِيٍّ، قَالَ حَدَّثَنَا أَبُو نَصْرٍ التَّمَّارُ، قَالَ حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ عَاصِمٍ، عَنْ سَوَاءٍ، عَنْ أُمِّ سَلَمَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ مِنْ كُلِّ شَهْرٍ ثَلاَثَةَ أَيَّامٍ الاِثْنَيْنِ وَالْخَمِيسَ مِنْ هَذِهِ الْجُمُعَةِ وَالاِثْنَيْنِ مِنَ الْمُقْبِلَةِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan, tetapi yang lebih sahih dengan lafaz \"dan Kamis\" sebagaimana akan datang (no. 2236)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2365"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2366",
+   "kitab": "nasai",
+   "nomor": 2366,
+   "nomor_kutip": 2366,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنِي زَكَرِيَّا بْنُ يَحْيَى، قَالَ حَدَّثَنَا إِسْحَاقُ، قَالَ أَنْبَأَنَا النَّضْرُ، قَالَ أَنْبَأَنَا حَمَّادٌ، عَنْ عَاصِمِ بْنِ أَبِي النَّجُودِ، عَنْ سَوَاءٍ، عَنْ حَفْصَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ مِنْ كُلِّ شَهْرٍ يَوْمَ الْخَمِيسِ وَيَوْمَ الاِثْنَيْنِ وَمِنَ الْجُمُعَةِ الثَّانِيَةِ يَوْمَ الاِثْنَيْنِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2366"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2367",
+   "kitab": "nasai",
+   "nomor": 2367,
+   "nomor_kutip": 2367,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا الْقَاسِمُ بْنُ زَكَرِيَّا بْنِ دِينَارٍ، قَالَ حَدَّثَنَا حُسَيْنٌ، عَنْ زَائِدَةَ، عَنْ عَاصِمٍ، عَنِ الْمُسَيَّبِ، عَنْ حَفْصَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا أَخَذَ مَضْجَعَهُ جَعَلَ كَفَّهُ الْيُمْنَى تَحْتَ خَدِّهِ الأَيْمَنِ وَكَانَ يَصُومُ الاِثْنَيْنَ وَالْخَمِيسَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2367"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2367"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2368",
+   "kitab": "nasai",
+   "nomor": 2368,
+   "nomor_kutip": 2368,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عَلِيِّ بْنِ الْحَسَنِ بْنِ شَقِيقٍ، قَالَ أَبِي أَنْبَأَنَا أَبُو حَمْزَةَ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ ثَلاَثَةَ أَيَّامٍ مِنْ غُرَّةِ كُلِّ شَهْرٍ وَقَلَّمَا يُفْطِرُ يَوْمَ الْجُمُعَةِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Hasan",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2368"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2369",
+   "kitab": "nasai",
+   "nomor": 2369,
+   "nomor_kutip": 2369,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا زَكَرِيَّا بْنُ يَحْيَى، قَالَ حَدَّثَنَا أَبُو كَامِلٍ، قَالَ حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ عَاصِمِ بْنِ بَهْدَلَةَ، عَنْ رَجُلٍ، عَنِ الأَسْوَدِ بْنِ هِلاَلٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ أَمَرَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم بِرَكْعَتَىِ الضُّحَى وَأَنْ لاَ أَنَامَ إِلاَّ عَلَى وِتْرٍ وَصِيَامِ ثَلاَثَةِ أَيَّامٍ مِنَ الشَّهْرِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2369"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2370",
+   "kitab": "nasai",
+   "nomor": 2370,
+   "nomor_kutip": 2370,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ عُبَيْدِ اللَّهِ، أَنَّهُ سَمِعَ ابْنَ عَبَّاسٍ، وَسُئِلَ، عَنْ صِيَامِ، عَاشُورَاءَ قَالَ مَا عَلِمْتُ النَّبِيَّ صلى الله عليه وسلم صَامَ يَوْمًا يَتَحَرَّى فَضْلَهُ عَلَى الأَيَّامِ إِلاَّ هَذَا الْيَوْمَ يَعْنِي شَهْرَ رَمَضَانَ وَيَوْمَ عَاشُورَاءَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2369"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2370"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2371",
+   "kitab": "nasai",
+   "nomor": 2371,
+   "nomor_kutip": 2371,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، عَنْ سُفْيَانَ، عَنِ الزُّهْرِيِّ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، قَالَ سَمِعْتُ مُعَاوِيَةَ، يَوْمَ عَاشُورَاءَ وَهُوَ عَلَى الْمِنْبَرِ يَقُولُ يَا أَهْلَ الْمَدِينَةِ أَيْنَ عُلَمَاؤُكُمْ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ فِي هَذَا الْيَوْمِ \" إِنِّي صَائِمٌ فَمَنْ شَاءَ أَنْ يَصُومَ فَلْيَصُمْ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2371"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2371"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2372",
+   "kitab": "nasai",
+   "nomor": 2372,
+   "nomor_kutip": 2372,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِأَبِي هُوَ وَأُمِّي - وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنِي زَكَرِيَّا بْنُ يَحْيَى، قَالَ حَدَّثَنَا شَيْبَانُ، قَالَ حَدَّثَنَا أَبُو عَوَانَةَ، عَنِ الْحُرِّ بْنِ صَيَّاحٍ، عَنْ هُنَيْدَةَ بْنِ خَالِدٍ، عَنِ امْرَأَتِهِ، قَالَتْ حَدَّثَتْنِي بَعْضُ، نِسَاءِ النَّبِيِّ صلى الله عليه وسلم أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَصُومُ يَوْمَ عَاشُورَاءَ وَتِسْعًا مِنْ ذِي الْحِجَّةِ وَثَلاَثَةَ أَيَّامٍ مِنَ الشَّهْرِ أَوَّلَ اثْنَيْنِ مِنَ الشَّهْرِ وَخَمِيسَيْنِ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2372"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2373",
+   "kitab": "nasai",
+   "nomor": 2373,
+   "nomor_kutip": 2373,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى عَطَاءٍ فِي الْخَبَرِ فِيهِ",
+   "arab": "أَخْبَرَنِي حَاجِبُ بْنُ سُلَيْمَانَ، قَالَ حَدَّثَنَا الْحَارِثُ بْنُ عَطِيَّةَ، قَالَ حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَنْ صَامَ الأَبَدَ فَلاَ صَامَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2373"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2374",
+   "kitab": "nasai",
+   "nomor": 2374,
+   "nomor_kutip": 2374,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى عَطَاءٍ فِي الْخَبَرِ فِيهِ",
+   "arab": "حَدَّثَنَا عِيسَى بْنُ مُسَاوِرٍ، عَنِ الْوَلِيدِ، قَالَ حَدَّثَنَا الأَوْزَاعِيُّ، قَالَ أَخْبَرَنِي عَطَاءٌ، عَنْ عَبْدِ اللَّهِ، ح وَأَنْبَأَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنِي الْوَلِيدُ، عَنِ الأَوْزَاعِيِّ، قَالَ حَدَّثَنَا عَطَاءٌ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَنْ صَامَ الأَبَدَ فَلاَ صَامَ وَلاَ أَفْطَرَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2374"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2374"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2375",
+   "kitab": "nasai",
+   "nomor": 2375,
+   "nomor_kutip": 2375,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى عَطَاءٍ فِي الْخَبَرِ فِيهِ",
+   "arab": "أَخْبَرَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ، قَالَ حَدَّثَنَا أَبِي وَعُقْبَةُ، عَنِ الأَوْزَاعِيِّ، قَالَ حَدَّثَنِي عَطَاءٌ، قَالَ حَدَّثَنِي مَنْ، سَمِعَ ابْنَ عُمَرَ، يَقُولُ قَالَ النَّبِيُّ صلى الله عليه وسلم \" مَنْ صَامَ الأَبَدَ فَلاَ صَامَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2375"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2375"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2376",
+   "kitab": "nasai",
+   "nomor": 2376,
+   "nomor_kutip": 2376,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى عَطَاءٍ فِي الْخَبَرِ فِيهِ",
+   "arab": "أَخْبَرَنَا إِسْمَاعِيلُ بْنُ يَعْقُوبَ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ مُوسَى، قَالَ حَدَّثَنَا أَبِي، عَنِ الأَوْزَاعِيِّ، عَنْ عَطَاءٍ، قَالَ حَدَّثَنِي مَنْ، سَمِعَ ابْنَ عُمَرَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" مَنْ صَامَ الأَبَدَ فَلاَ صَامَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2376"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2376"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2377",
+   "kitab": "nasai",
+   "nomor": 2377,
+   "nomor_kutip": 2377,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى عَطَاءٍ فِي الْخَبَرِ فِيهِ",
+   "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ إِبْرَاهِيمَ بْنِ مُحَمَّدٍ، قَالَ حَدَّثَنَا ابْنُ عَائِذٍ، قَالَ حَدَّثَنَا يَحْيَى، عَنِ الأَوْزَاعِيِّ، عَنْ عَطَاءٍ، أَنَّهُ حَدَّثَهُ قَالَ حَدَّثَنِي مَنْ، سَمِعَ عَبْدَ اللَّهِ بْنَ عَمْرِو بْنِ الْعَاصِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَنْ صَامَ الأَبَدَ فَلاَ صَامَ وَلاَ أَفْطَرَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2377"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2378",
+   "kitab": "nasai",
+   "nomor": 2378,
+   "nomor_kutip": 2378,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى عَطَاءٍ فِي الْخَبَرِ فِيهِ",
+   "arab": "أَخْبَرَنِي إِبْرَاهِيمُ بْنُ الْحَسَنِ، قَالَ حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، قَالَ قَالَ ابْنُ جُرَيْجٍ سَمِعْتُ عَطَاءً، أَنَّ أَبَا الْعَبَّاسِ الشَّاعِرَ، أَخْبَرَهُ أَنَّهُ، سَمِعَ عَبْدَ اللَّهِ بْنَ عَمْرِو بْنِ الْعَاصِ، قَالَ بَلَغَ النَّبِيَّ صلى الله عليه وسلم أَنِّي أَصُومُ أَسْرُدُ الصَّوْمَ وَسَاقَ الْحَدِيثَ . قَالَ قَالَ عَطَاءٌ لاَ أَدْرِي كَيْفَ ذَكَرَ صِيَامَ الأَبَدِ لاَ صَامَ مَنْ صَامَ الأَبَدَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2378"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2378"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2379",
+   "kitab": "nasai",
+   "nomor": 2379,
+   "nomor_kutip": 2379,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "النَّهْيُ عَنْ صِيَامِ الدَّهْرِ، وَذِكْرُ الِاخْتِلَافِ عَلَى مُطَرِّفِ بْنِ عَبْدِ اللهِ فِي الْخَبَرِ فِيهِ",
+   "arab": "أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ أَنْبَأَنَا إِسْمَاعِيلُ، عَنِ الْجُرَيْرِيِّ، عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ الشِّخِّيرِ، عَنْ أَخِيهِ، مُطَرِّفٍ عَنْ عِمْرَانَ، قَالَ قِيلَ يَا رَسُولَ اللَّهِ إِنَّ فُلاَنًا لاَ يُفْطِرُ نَهَارًا الدَّهْرَ . قَالَ \" لاَ صَامَ وَلاَ أَفْطَرَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2379"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2380",
+   "kitab": "nasai",
+   "nomor": 2380,
+   "nomor_kutip": 2380,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "النَّهْيُ عَنْ صِيَامِ الدَّهْرِ، وَذِكْرُ الِاخْتِلَافِ عَلَى مُطَرِّفِ بْنِ عَبْدِ اللهِ فِي الْخَبَرِ فِيهِ",
+   "arab": "أَخْبَرَنِي عَمْرُو بْنُ هِشَامٍ، قَالَ حَدَّثَنَا مَخْلَدٌ، عَنِ الأَوْزَاعِيِّ، عَنْ قَتَادَةَ، عَنْ مُطَرِّفِ بْنِ عَبْدِ اللَّهِ بْنِ الشِّخِّيرِ، أَخْبَرَنِي أَبِي أَنَّهُ، سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم وَذُكِرَ عِنْدَهُ رَجُلٌ يَصُومُ الدَّهْرَ قَالَ \" لاَ صَامَ وَلاَ أَفْطَرَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2380"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2381",
+   "kitab": "nasai",
+   "nomor": 2381,
+   "nomor_kutip": 2381,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "النَّهْيُ عَنْ صِيَامِ الدَّهْرِ، وَذِكْرُ الِاخْتِلَافِ عَلَى مُطَرِّفِ بْنِ عَبْدِ اللهِ فِي الْخَبَرِ فِيهِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا أَبُو دَاوُدَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قَالَ سَمِعْتُ مُطَرِّفَ بْنَ عَبْدِ اللَّهِ بْنِ الشِّخِّيرِ، يُحَدِّثُ عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ فِي صَوْمِ الدَّهْرِ \" لاَ صَامَ وَلاَ أَفْطَرَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2381"
+    },
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2381"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2382",
+   "kitab": "nasai",
+   "nomor": 2382,
+   "nomor_kutip": 2382,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى غَيْلَانَ بْنِ جَرِيرٍ فِيهِ",
+   "arab": "أَخْبَرَنِي هَارُونُ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى، قَالَ أَنْبَأَنَا أَبُو هِلاَلٍ، قَالَ حَدَّثَنَا غَيْلاَنُ، - وَهُوَ ابْنُ جَرِيرٍ - قَالَ حَدَّثَنَا عَبْدُ اللَّهِ، - وَهُوَ ابْنُ مَعْبَدٍ الزِّمَّانِيُّ - عَنْ أَبِي قَتَادَةَ، عَنْ عُمَرَ، قَالَ كُنَّا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَمَرَرْنَا بِرَجُلٍ فَقَالُوا يَا نَبِيَّ اللَّهِ هَذَا لاَ يُفْطِرُ مُنْذُ كَذَا وَكَذَا . فَقَالَ \" لاَ صَامَ وَلاَ أَفْطَرَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih berdasarkan hadis sesudahnya (2383)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2382"
+    },
+    {
+     "hukum": "Shahih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2382"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2383",
+   "kitab": "nasai",
+   "nomor": 2383,
+   "nomor_kutip": 2383,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الِاخْتِلَافِ عَلَى غَيْلَانَ بْنِ جَرِيرٍ فِيهِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا مُحَمَّدٌ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ غَيْلاَنَ، أَنَّهُ سَمِعَ عَبْدَ اللَّهِ بْنَ مَعْبَدٍ الزِّمَّانِيَّ، عَنْ أَبِي قَتَادَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم سُئِلَ عَنْ صَوْمِهِ فَغَضِبَ فَقَالَ عُمَرُ رَضِينَا بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ رَسُولاً . وَسُئِلَ عَمَّنْ صَامَ الدَّهْرَ فَقَالَ \" لاَ صَامَ وَلاَ أَفْطَرَ أَوْ مَا صَامَ وَمَا أَفْطَرَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2383"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan Muslim",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2383"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2384",
+   "kitab": "nasai",
+   "nomor": 2384,
+   "nomor_kutip": 2384,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "سَرْدُ الصِّيَامِ",
+   "arab": "أَخْبَرَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ، قَالَ حَدَّثَنَا حَمَّادٌ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ حَمْزَةَ بْنَ عَمْرٍو الأَسْلَمِيَّ، سَأَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ إِنِّي رَجُلٌ أَسْرُدُ الصَّوْمَ أَفَأَصُومُ فِي السَّفَرِ قَالَ \" صُمْ إِنْ شِئْتَ أَوْ أَفْطِرْ إِنْ شِئْتَ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2384"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2385",
+   "kitab": "nasai",
+   "nomor": 2385,
+   "nomor_kutip": 2385,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ ثُلُثَيِ الدَّهْرِ، وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ أَبِي عَمَّارٍ، عَنْ عَمْرِو بْنِ شُرَحْبِيلَ، عَنْ رَجُلٍ، مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم قَالَ قِيلَ لِلنَّبِيِّ صلى الله عليه وسلم رَجُلٌ يَصُومُ الدَّهْرَ . قَالَ \" وَدِدْتُ أَنَّهُ لَمْ يَطْعَمِ الدَّهْرَ \" . قَالُوا فَثُلُثَيْهِ قَالَ \" أَكْثَرَ \" . قَالُوا فَنِصْفَهُ قَالَ \" أَكْثَرَ \" . ثُمَّ قَالَ \" أَلاَ أُخْبِرُكُمْ بِمَا يُذْهِبُ وَحَرَ الصَّدْرِ صَوْمُ ثَلاَثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2385"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2386",
+   "kitab": "nasai",
+   "nomor": 2386,
+   "nomor_kutip": 2386,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ ثُلُثَيِ الدَّهْرِ، وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ الْعَلاَءِ، قَالَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، قَالَ حَدَّثَنَا الأَعْمَشُ، عَنْ أَبِي عَمَّارٍ، عَنْ عَمْرِو بْنِ شُرَحْبِيلَ، قَالَ أَتَى رَسُولَ اللَّهِ صلى الله عليه وسلم رَجُلٌ فَقَالَ يَا رَسُولَ اللَّهِ مَا تَقُولُ فِي رَجُلٍ صَامَ الدَّهْرَ كُلَّهُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" وَدِدْتُ أَنَّهُ لَمْ يَطْعَمِ الدَّهْرَ شَيْئًا \" . قَالَ فَثُلُثَيْهِ قَالَ \" أَكْثَرَ \" . قَالَ فَنِصْفَهُ قَالَ \" أَكْثَرَ \" . قَالَ \" أَفَلاَ أُخْبِرُكُمْ بِمَا يُذْهِبُ وَحَرَ الصَّدْرِ \" . قَالُوا بَلَى . قَالَ \" صِيَامُ ثَلاَثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih berdasarkan hadis sebelumnya (2385)",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2386"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2387",
+   "kitab": "nasai",
+   "nomor": 2387,
+   "nomor_kutip": 2387,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ ثُلُثَيِ الدَّهْرِ، وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِلْخَبَرِ فِي ذَلِكَ",
+   "arab": "أَخْبَرَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا حَمَّادٌ، عَنْ غَيْلاَنَ بْنِ جَرِيرٍ، عَنْ عَبْدِ اللَّهِ بْنِ مَعْبَدٍ الزِّمَّانِيِّ، عَنْ أَبِي قَتَادَةَ، قَالَ قَالَ عُمَرُ يَا رَسُولَ اللَّهِ كَيْفَ بِمَنْ يَصُومُ الدَّهْرَ كُلَّهُ قَالَ \" لاَ صَامَ وَلاَ أَفْطَرَ أَوْ لَمْ يَصُمْ وَلَمْ يُفْطِرْ \" . قَالَ يَا رَسُولَ اللَّهِ كَيْفَ بِمَنْ يَصُومُ يَوْمَيْنِ وَيُفْطِرُ يَوْمًا قَالَ \" أَوَيُطِيقُ ذَلِكَ أَحَدٌ \" . قَالَ فَكَيْفَ بِمَنْ يَصُومُ يَوْمًا وَيُفْطِرُ يَوْمًا قَالَ \" ذَلِكَ صَوْمُ دَاوُدَ عَلَيْهِ السَّلاَمُ \" . قَالَ فَكَيْفَ بِمَنْ يَصُومُ يَوْمًا وَيُفْطِرُ يَوْمَيْنِ قَالَ \" وَدِدْتُ أَنِّي أُطِيقُ ذَلِكَ \" . قَالَ ثُمَّ قَالَ \" ثَلاَثٌ مِنْ كُلِّ شَهْرٍ وَرَمَضَانُ إِلَى رَمَضَانَ هَذَا صِيَامُ الدَّهْرِ كُلِّهِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2387"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2387"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2388",
+   "kitab": "nasai",
+   "nomor": 2388,
+   "nomor_kutip": 2388,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ يَوْمٍ وَإِفْطَارُ يَوْمٍ، وَذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ فِي ذَلِكَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "قَالَ وَفِيمَا قَرَأَ عَلَيْنَا أَحْمَدُ بْنُ مَنِيعٍ قَالَ حَدَّثَنَا هُشَيْمٌ، قَالَ أَنْبَأَنَا حُصَيْنٌ، وَمُغِيرَةُ، عَنْ مُجَاهِدٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَفْضَلُ الصِّيَامِ صِيَامُ دَاوُدَ عَلَيْهِ السَّلاَمُ كَانَ يَصُومُ يَوْمًا وَيُفْطِرُ يَوْمًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2388"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2389",
+   "kitab": "nasai",
+   "nomor": 2389,
+   "nomor_kutip": 2389,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ يَوْمٍ وَإِفْطَارُ يَوْمٍ، وَذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ فِي ذَلِكَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ مَعْمَرٍ، قَالَ حَدَّثَنَا يَحْيَى بْنُ حَمَّادٍ، قَالَ حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ مُغِيرَةَ، عَنْ مُجَاهِدٍ، قَالَ قَالَ لِي عَبْدُ اللَّهِ بْنُ عَمْرٍو أَنْكَحَنِي أَبِي امْرَأَةً ذَاتَ حَسَبٍ فَكَانَ يَأْتِيهَا فَيَسْأَلُهَا عَنْ بَعْلِهَا، فَقَالَتْ نِعْمَ الرَّجُلُ مِنْ رَجُلٍ لَمْ يَطَأْ لَنَا فِرَاشًا وَلَمْ يُفَتِّشْ لَنَا كَنَفًا مُنْذُ أَتَيْنَاهُ . فَذَكَرَ ذَلِكَ لِلنَّبِيِّ صلى الله عليه وسلم فَقَالَ \" ائْتِنِي بِهِ \" . فَأَتَيْتُهُ مَعَهُ فَقَالَ \" كَيْفَ تَصُومُ \" . قُلْتُ كُلَّ يَوْمٍ . قَالَ \" صُمْ مِنْ كُلِّ جُمُعَةٍ ثَلاَثَةَ أَيَّامٍ \" . قُلْتُ إِنِّي أُطِيقُ أَفْضَلَ مِنْ ذَلِكَ . قَالَ \" صُمْ يَوْمَيْنِ وَأَفْطِرْ يَوْمًا \" . قَالَ إِنِّي أُطِيقُ أَفْضَلَ مِنْ ذَلِكَ . قَالَ \" صُمْ أَفْضَلَ الصِّيَامِ صِيَامَ دَاوُدَ عَلَيْهِ السَّلاَمُ صَوْمُ يَوْمٍ وَفِطْرُ يَوْمٍ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "https://dorar.net/h/ew3M0o60"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2389"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2390",
+   "kitab": "nasai",
+   "nomor": 2390,
+   "nomor_kutip": 2390,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ يَوْمٍ وَإِفْطَارُ يَوْمٍ، وَذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ فِي ذَلِكَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنَا أَبُو حَصِينٍ عَبْدُ اللَّهِ بْنُ أَحْمَدَ بْنِ عَبْدِ اللَّهِ بْنِ يُونُسَ، قَالَ حَدَّثَنَا عَبْثَرٌ، قَالَ حَدَّثَنَا حُصَيْنٌ، عَنْ مُجَاهِدٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ زَوَّجَنِي أَبِي امْرَأَةً فَجَاءَ يَزُورُهَا فَقَالَ كَيْفَ تَرَيْنَ بَعْلَكِ فَقَالَتْ نِعْمَ الرَّجُلُ مِنْ رَجُلٍ لاَ يَنَامُ اللَّيْلَ وَلاَ يُفْطِرُ النَّهَارَ . فَوَقَعَ بِي وَقَالَ زَوَّجْتُكَ امْرَأَةً مِنَ الْمُسْلِمِينَ فَعَضَلْتَهَا . قَالَ فَجَعَلْتُ لاَ أَلْتَفِتُ إِلَى قَوْلِهِ مِمَّا أَرَى عِنْدِي مِنَ الْقُوَّةِ وَالاِجْتِهَادِ فَبَلَغَ ذَلِكَ النَّبِيَّ صلى الله عليه وسلم فَقَالَ \" لَكِنِّي أَنَا أَقُومُ وَأَنَامُ وَأَصُومُ وَأُفْطِرُ فَقُمْ وَنَمْ وَصُمْ وَأَفْطِرْ \" . قَالَ \" صُمْ مِنْ كُلِّ شَهْرٍ ثَلاَثَةَ أَيَّامٍ \" . فَقُلْتُ أَنَا أَقْوَى مِنْ ذَلِكَ . قَالَ \" صُمْ صَوْمَ دَاوُدَ عَلَيْهِ السَّلاَمُ صُمْ يَوْمًا وَأَفْطِرْ يَوْمًا \" . قُلْتُ أَنَا أَقْوَى مِنْ ذَلِكَ . قَالَ \" اقْرَإِ الْقُرْآنَ فِي كُلِّ شَهْرٍ \" . ثُمَّ انْتَهَى إِلَى خَمْسَ عَشْرَةَ وَأَنَا أَقُولُ أَنَا أَقْوَى مِنْ ذَلِكَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2390"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2391",
+   "kitab": "nasai",
+   "nomor": 2391,
+   "nomor_kutip": 2391,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ يَوْمٍ وَإِفْطَارُ يَوْمٍ، وَذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ فِي ذَلِكَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنَا يَحْيَى بْنُ دُرُسْتَ، قَالَ حَدَّثَنَا أَبُو إِسْمَاعِيلَ، قَالَ حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، أَنَّ أَبَا سَلَمَةَ، حَدَّثَهُ أَنَّ عَبْدَ اللَّهِ قَالَ دَخَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم حُجْرَتِي فَقَالَ \" أَلَمْ أُخْبَرْ أَنَّكَ تَقُومُ اللَّيْلَ وَتَصُومُ النَّهَارَ \" . قَالَ بَلَى . قَالَ \" فَلاَ تَفْعَلَنَّ نَمْ وَقُمْ وَصُمْ وَأَفْطِرْ فَإِنَّ لِعَيْنِكَ عَلَيْكَ حَقًّا وَإِنَّ لِجَسَدِكَ عَلَيْكَ حَقًّا وَإِنَّ لِزَوْجَتِكَ عَلَيْكَ حَقًّا وَإِنَّ لِضَيْفِكَ عَلَيْكَ حَقًّا وَإِنَّ لِصَدِيقِكَ عَلَيْكَ حَقًّا وَإِنَّهُ عَسَى أَنْ يَطُولَ بِكَ عُمُرٌ وَإِنَّهُ حَسْبُكَ أَنْ تَصُومَ مِنْ كُلِّ شَهْرٍ ثَلاَثًا فَذَلِكَ صِيَامُ الدَّهْرِ كُلِّهِ وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا \" . قُلْتُ إِنِّي أَجِدُ قُوَّةً فَشَدَّدْتُ فَشُدِّدَ عَلَىَّ . قَالَ \" صُمْ مِنْ كُلِّ جُمُعَةٍ ثَلاَثَةَ أَيَّامٍ \" . قُلْتُ إِنِّي أُطِيقُ أَكْثَرَ مِنْ ذَلِكَ فَشَدَّدْتُ فَشُدِّدَ عَلَىَّ . قَالَ \" صُمْ صَوْمَ نَبِيِّ اللَّهِ دَاوُدَ عَلَيْهِ السَّلاَمُ \" . قُلْتُ وَمَا كَانَ صَوْمُ دَاوُدَ قَالَ \" نِصْفُ الدَّهْرِ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2391"
+    },
+    {
+     "hukum": "Shahih, diriwayatkan al-Bukhari",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2391"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2392",
+   "kitab": "nasai",
+   "nomor": 2392,
+   "nomor_kutip": 2392,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ يَوْمٍ وَإِفْطَارُ يَوْمٍ، وَذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ فِي ذَلِكَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، قَالَ حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، قَالَ أَخْبَرَنِي سَعِيدُ بْنُ الْمُسَيَّبِ، وَأَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ أَنَّ عَبْدَ اللَّهِ بْنَ عَمْرِو بْنِ الْعَاصِ، قَالَ ذُكِرَ لِرَسُولِ اللَّهِ صلى الله عليه وسلم أَنَّهُ يَقُولُ لأَقُومَنَّ اللَّيْلَ وَلأَصُومَنَّ النَّهَارَ مَا عِشْتُ . فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَنْتَ الَّذِي تَقُولُ ذَلِكَ \" . فَقُلْتُ لَهُ قَدْ قُلْتُهُ يَا رَسُولَ اللَّهِ . فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" فَإِنَّكَ لاَ تَسْتَطِيعُ ذَلِكَ فَصُمْ وَأَفْطِرْ وَنَمْ وَقُمْ وَصُمْ مِنَ الشَّهْرِ ثَلاَثَةَ أَيَّامٍ فَإِنَّ الْحَسَنَةَ بِعَشْرِ أَمْثَالِهَا وَذَلِكَ مِثْلُ صِيَامِ الدَّهْرِ \" . قُلْتُ فَإِنِّي أُطِيقُ أَفْضَلَ مِنْ ذَلِكَ . قَالَ \" صُمْ يَوْمًا وَأَفْطِرْ يَوْمَيْنِ \" . فَقُلْتُ إِنِّي أُطِيقُ أَفْضَلَ مِنْ ذَلِكَ يَا رَسُولَ اللَّهِ . قَالَ \" فَصُمْ يَوْمًا وَأَفْطِرْ يَوْمًا وَذَلِكَ صِيَامُ دَاوُدَ وَهُوَ أَعْدَلُ الصِّيَامِ \" . قُلْتُ فَإِنِّي أُطِيقُ أَفْضَلَ مِنْ ذَلِكَ . قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لاَ أَفْضَلَ مِنْ ذَلِكَ \" . قَالَ عَبْدُ اللَّهِ بْنُ عَمْرٍو لأَنْ أَكُونَ قَبِلْتُ الثَّلاَثَةَ الأَيَّامَ الَّتِي قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَحَبُّ إِلَىَّ مِنْ أَهْلِي وَمَالِي .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2392"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2392"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2393",
+   "kitab": "nasai",
+   "nomor": 2393,
+   "nomor_kutip": 2393,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ يَوْمٍ وَإِفْطَارُ يَوْمٍ، وَذِكْرُ اخْتِلَافِ أَلْفَاظِ النَّاقِلِينَ فِي ذَلِكَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنِي أَحْمَدُ بْنُ بَكَّارٍ، قَالَ حَدَّثَنَا مُحَمَّدٌ، - وَهُوَ ابْنُ سَلَمَةَ - عَنِ ابْنِ إِسْحَاقَ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، قَالَ دَخَلْتُ عَلَى عَبْدِ اللَّهِ بْنِ عَمْرٍو قُلْتُ أَىْ عَمِّ حَدِّثْنِي عَمَّا قَالَ لَكَ رَسُولُ اللَّهِ صلى الله عليه وسلم قَالَ يَا ابْنَ أَخِي إِنِّي كُنْتُ أَجْمَعْتُ عَلَى أَنْ أَجْتَهِدَ اجْتِهَادًا شَدِيدًا حَتَّى قُلْتُ لأَصُومَنَّ الدَّهْرَ وَلأَقْرَأَنَّ الْقُرْآنَ فِي كُلِّ يَوْمٍ وَلَيْلَةٍ فَسَمِعَ بِذَلِكَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَتَانِي حَتَّى دَخَلَ عَلَىَّ فِي دَارِي فَقَالَ \" بَلَغَنِي أَنَّكَ قُلْتَ لأَصُومَنَّ الدَّهْرَ وَلأَقْرَأَنَّ الْقُرْآنَ \" . فَقُلْتُ قَدْ قُلْتُ ذَلِكَ يَا رَسُولَ اللَّهِ . قَالَ \" فَلاَ تَفْعَلْ صُمْ مِنْ كُلِّ شَهْرٍ ثَلاَثَةَ أَيَّامٍ \" . قُلْتُ إِنِّي أَقْوَى عَلَى أَكْثَرَ مِنْ ذَلِكَ . قَالَ \" فَصُمْ مِنَ الْجُمُعَةِ يَوْمَيْنِ الاِثْنَيْنِ وَالْخَمِيسَ \" . قُلْتُ فَإِنِّي أَقْوَى عَلَى أَكْثَرَ مِنْ ذَلِكَ . قَالَ \" فَصُمْ صِيَامَ دَاوُدَ عَلَيْهِ السَّلاَمُ فَإِنَّهُ أَعْدَلُ الصِّيَامِ عِنْدَ اللَّهِ يَوْمًا صَائِمًا وَيَوْمًا مُفْطِرًا وَإِنَّهُ كَانَ إِذَا وَعَدَ لَمْ يُخْلِفْ وَإِذَا لاَقَى لَمْ يَفِرَّ \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Munkar karena tambahan lafaz tentang janji (al-mau'id: 'apabila berjanji tidak menyelisihi')",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2393"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2394",
+   "kitab": "nasai",
+   "nomor": 2394,
+   "nomor_kutip": 2394,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الزِّيَادَةِ فِي الصِّيَامِ وَالنُّقْصَانِ، وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا مُحَمَّدٌ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ زِيَادِ بْنِ فَيَّاضٍ، سَمِعْتُ أَبَا عِيَاضٍ، يُحَدِّثُ عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ لَهُ \" صُمْ يَوْمًا وَلَكَ أَجْرُ مَا بَقِيَ \" . قَالَ إِنِّي أُطِيقُ أَكْثَرَ مِنَ ذَلِكَ . قَالَ \" صُمْ يَوْمَيْنِ وَلَكَ أَجْرُ مَا بَقِيَ \" . قَالَ إِنِّي أُطِيقُ أَكْثَرَ مِنْ ذَلِكَ . قَالَ \" صُمْ ثَلاَثَةَ أَيَّامٍ وَلَكَ أَجْرُ مَا بَقِيَ \" . قَالَ إِنِّي أُطِيقُ أَكْثَرَ مِنْ ذَلِكَ . قَالَ \" صُمْ أَرْبَعَةَ أَيَّامٍ وَلَكَ أَجْرُ مَا بَقِيَ \" . قَالَ إِنِّي أُطِيقُ أَكْثَرَ مِنْ ذَلِكَ . قَالَ \" صُمْ أَفْضَلَ الصِّيَامِ عِنْدَ اللَّهِ صَوْمَ دَاوُدَ عَلَيْهِ السَّلاَمُ كَانَ يَصُومُ يَوْمًا وَيُفْطِرُ يَوْمًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2394"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2395",
+   "kitab": "nasai",
+   "nomor": 2395,
+   "nomor_kutip": 2395,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الزِّيَادَةِ فِي الصِّيَامِ وَالنُّقْصَانِ، وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الأَعْلَى، قَالَ حَدَّثَنَا الْمُعْتَمِرُ، عَنْ أَبِيهِ، قَالَ حَدَّثَنَا أَبُو الْعَلاَءِ، عَنْ مُطَرِّفٍ، عَنِ ابْنِ أَبِي رَبِيعَةَ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ ذَكَرْتُ لِلنَّبِيِّ صلى الله عليه وسلم الصَّوْمَ فَقَالَ \" صُمْ مِنْ كُلِّ عَشْرَةِ أَيَّامٍ يَوْمًا وَلَكَ أَجْرُ تِلْكَ التِّسْعَةِ \" . فَقُلْتُ إِنِّي أَقْوَى مِنْ ذَلِكَ . قَالَ \" صُمْ مِنْ كُلِّ تِسْعَةِ أَيَّامٍ يَوْمًا وَلَكَ أَجْرُ تِلْكَ الثَّمَانِيَةِ \" . قُلْتُ إِنِّي أَقْوَى مِنْ ذَلِكَ . قَالَ \" فَصُمْ مِنْ كُلِّ ثَمَانِيَةِ أَيَّامٍ يَوْمًا وَلَكَ أَجْرُ تِلْكَ السَّبْعَةِ \" . قُلْتُ إِنِّي أَقْوَى مِنْ ذَلِكَ قَالَ فَلَمْ يَزَلْ حَتَّى قَالَ \" صُمْ يَوْمًا وَأَفْطِرْ يَوْمًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2395"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2395"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2396",
+   "kitab": "nasai",
+   "nomor": 2396,
+   "nomor_kutip": 2396,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "ذِكْرُ الزِّيَادَةِ فِي الصِّيَامِ وَالنُّقْصَانِ، وَذِكْرُ اخْتِلَافِ النَّاقِلِينَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا يَزِيدُ، قَالَ حَدَّثَنَا حَمَّادٌ، ح وَأَخْبَرَنِي زَكَرِيَّا بْنُ يَحْيَى، قَالَ حَدَّثَنَا عَبْدُ الأَعْلَى، قَالَ حَدَّثَنَا حَمَّادٌ، عَنْ ثَابِتٍ، عَنْ شُعَيْبِ بْنِ عَبْدِ اللَّهِ بْنِ عَمْرٍو، عَنْ أَبِيهِ، قَالَ قَالَ لِي رَسُولُ اللَّهِ صلى الله عليه وسلم \" صُمْ يَوْمًا وَلَكَ أَجْرُ عَشْرَةٍ \" . فَقُلْتُ زِدْنِي . فَقَالَ \" صُمْ يَوْمَيْنِ وَلَكَ أَجْرُ تِسْعَةٍ \" . قُلْتُ زِدْنِي . قَالَ \" صُمْ ثَلاَثَةَ أَيَّامٍ وَلَكَ أَجْرُ ثَمَانِيَةٍ \" . قَالَ ثَابِتٌ فَذَكَرْتُ ذَلِكَ لِمُطَرِّفٍ فَقَالَ مَا أُرَاهُ إِلاَّ يَزْدَادُ فِي الْعَمَلِ وَيَنْقُصُ مِنَ الأَجْرِ وَاللَّفْظُ لِمُحَمَّدٍ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2396"
+    },
+    {
+     "hukum": "Sanadnya Hasan",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2396"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2397",
+   "kitab": "nasai",
+   "nomor": 2397,
+   "nomor_kutip": 2397,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ عَشَرَةِ أَيَّامٍ مِنَ الشَّهْرِ، وَاخْتِلَافُ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عُبَيْدٍ، عَنْ أَسْبَاطٍ، عَنْ مُطَرِّفٍ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنْ أَبِي الْعَبَّاسِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" إِنَّهُ بَلَغَنِي أَنَّكَ تَقُومُ اللَّيْلَ وَتَصُومُ النَّهَارَ \" . قُلْتُ يَا رَسُولَ اللَّهِ مَا أَرَدْتُ بِذَلِكَ إِلاَّ الْخَيْرَ . قَالَ \" لاَ صَامَ مَنْ صَامَ الأَبَدَ وَلَكِنْ أَدُلُّكَ عَلَى صَوْمِ الدَّهْرِ ثَلاَثَةُ أَيَّامٍ مِنَ الشَّهْرِ \" . قُلْتُ يَا رَسُولَ اللَّهِ إِنِّي أُطِيقُ أَكْثَرَ مِنْ ذَلِكَ . قَالَ \" صُمْ خَمْسَةَ أَيَّامٍ \" . قُلْتُ إِنِّي أُطِيقُ أَكْثَرَ مِنْ ذَلِكَ . قَالَ \" فَصُمْ عَشْرًا \" . فَقُلْتُ إِنِّي أُطِيقُ أَكْثَرَ مِنْ ذَلِكَ . قَالَ \" صُمْ صَوْمَ دَاوُدَ عَلَيْهِ السَّلاَمُ كَانَ يَصُومُ يَوْمًا وَيُفْطِرُ يَوْمًا \" .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Shahih",
+     "oleh": "Al-Albani",
+     "sumber": "Shahih wa Dha'if Sunan an-Nasa'i no. 2397"
+    },
+    {
+     "hukum": "Shahih, mutafaq 'alaih",
+     "oleh": "Zubair 'Ali Zai",
+     "sumber": "Sunan an-Nasa'i tahqiq Zubair 'Ali Zai, no. 2397"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  },
+  {
+   "id": "nasai:2398",
+   "kitab": "nasai",
+   "nomor": 2398,
+   "nomor_kutip": 2398,
+   "penomoran": "al-Mujtaba (ash-Shughra)",
+   "kitab_ke": 22,
+   "bab": "صَوْمُ عَشَرَةِ أَيَّامٍ مِنَ الشَّهْرِ، وَاخْتِلَافُ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ عَبْدِ اللهِ بْنِ عَمْرٍو فِيهِ",
+   "arab": "أَخْبَرَنَا عَلِيُّ بْنُ الْحُسَيْنِ، قَالَ حَدَّثَنَا أُمَيَّةُ، عَنْ شُعْبَةَ، عَنْ حَبِيبٍ، قَالَ حَدَّثَنِي أَبُو الْعَبَّاسِ، - وَكَانَ رَجُلاً مِنْ أَهْلِ الشَّامِ وَكَانَ شَاعِرًا وَكَانَ صَدُوقًا - عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو قَالَ قَالَ لِي رَسُولُ اللَّهِ صلى الله عليه وسلم وَسَاقَ الْحَدِيثَ .",
+   "terjemah": null,
+   "terjemah_status": "menyusul",
+   "asal_terjemah": null,
+   "catatan_kaki": [],
+   "ayat": [],
+   "derajat": [
+    {
+     "hukum": "Sanadnya Shahih",
+     "oleh": "Muhaqqiq Sunan an-Nasa'i (ar-Risalah)",
+     "sumber": "Sunan an-Nasa'i cet. ar-Risalah, jil. 4 hlm. 352, no. 2398"
+    }
+   ],
+   "versi": "1.1.0",
+   "url": null
+  }
+ ]
+}

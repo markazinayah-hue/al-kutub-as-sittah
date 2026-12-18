@@ -1,0 +1,8478 @@
+{
+ "versi": "1.0.0",
+ "padanan_baku": [
+  {
+   "istilah": "maula",
+   "padanan_baku": "bekas budak",
+   "catatan": "Padanan lain: \"pelindung\" bila maknanya penolong/wali"
+  },
+  {
+   "istilah": "fai'",
+   "padanan_baku": "rampasan tanpa perang",
+   "catatan": null
+  },
+  {
+   "istilah": "sha'",
+   "padanan_baku": "takaran",
+   "catatan": "satu sha' = empat mudd"
+  },
+  {
+   "istilah": "mudd",
+   "padanan_baku": "takaran kecil",
+   "catatan": null
+  },
+  {
+   "istilah": "hijab",
+   "padanan_baku": "tabir",
+   "catatan": null
+  },
+  {
+   "istilah": "idzkhir",
+   "padanan_baku": "rumput harum",
+   "catatan": null
+  },
+  {
+   "istilah": "rahilah",
+   "padanan_baku": "unta tunggangan",
+   "catatan": "Padanan lain: \"muatan seunta\" bila maknanya ukuran"
+  },
+  {
+   "istilah": "wala'",
+   "padanan_baku": "hak perwalian budak",
+   "catatan": "hak bagi yang memerdekakan"
+  },
+  {
+   "istilah": "muhrim",
+   "padanan_baku": "berihram",
+   "catatan": null
+  },
+  {
+   "istilah": "qathifah",
+   "padanan_baku": "kain beludru",
+   "catatan": null
+  },
+  {
+   "istilah": "ghanimah",
+   "padanan_baku": "harta rampasan perang",
+   "catatan": null
+  },
+  {
+   "istilah": "dibaj",
+   "padanan_baku": "kain sutra bersulam",
+   "catatan": "dibedakan dari istabraq"
+  },
+  {
+   "istilah": "istabraq",
+   "padanan_baku": "sutra tebal",
+   "catatan": null
+  },
+  {
+   "istilah": "hullah",
+   "padanan_baku": "setelan pakaian",
+   "catatan": "sepasang izar dan rida'"
+  },
+  {
+   "istilah": "dzimmah",
+   "padanan_baku": "jaminan perlindungan",
+   "catatan": null
+  },
+  {
+   "istilah": "dirham",
+   "padanan_baku": "uang perak",
+   "catatan": null
+  },
+  {
+   "istilah": "dinar",
+   "padanan_baku": "uang emas",
+   "catatan": null
+  },
+  {
+   "istilah": "rida'",
+   "padanan_baku": "selendang",
+   "catatan": null
+  },
+  {
+   "istilah": "izar",
+   "padanan_baku": "kain bawah",
+   "catatan": null
+  },
+  {
+   "istilah": "qirab",
+   "padanan_baku": "kantong air kulit",
+   "catatan": "Padanan lain: \"sarung pedang\""
+  },
+  {
+   "istilah": "qubbah",
+   "padanan_baku": "kemah berkubah",
+   "catatan": null
+  },
+  {
+   "istilah": "hadyu",
+   "padanan_baku": "hewan sembelihan haji",
+   "catatan": null
+  },
+  {
+   "istilah": "hady",
+   "padanan_baku": "hewan sembelihan haji",
+   "catatan": null
+  },
+  {
+   "istilah": "khamr",
+   "padanan_baku": "minuman keras",
+   "catatan": null
+  },
+  {
+   "istilah": "khamishah",
+   "padanan_baku": "selimut persegi bergaris",
+   "catatan": null
+  },
+  {
+   "istilah": "qaishar",
+   "padanan_baku": "raja Romawi",
+   "catatan": null
+  },
+  {
+   "istilah": "kisra",
+   "padanan_baku": "raja Persia",
+   "catatan": null
+  },
+  {
+   "istilah": "khumus",
+   "padanan_baku": "seperlima rampasan",
+   "catatan": null
+  },
+  {
+   "istilah": "idawah",
+   "padanan_baku": "wadah air kulit",
+   "catatan": null
+  },
+  {
+   "istilah": "namirah",
+   "padanan_baku": "kain wol bergaris",
+   "catatan": null
+  },
+  {
+   "istilah": "saby",
+   "padanan_baku": "tawanan perang",
+   "catatan": null
+  },
+  {
+   "istilah": "ghazwah",
+   "padanan_baku": "ekspedisi perang",
+   "catatan": null
+  },
+  {
+   "istilah": "hawari",
+   "padanan_baku": "pembela setia",
+   "catatan": null
+  },
+  {
+   "istilah": "wada'",
+   "padanan_baku": "haji perpisahan",
+   "catatan": "Padanan lain: Tsaniyyatul Wada' = celah perpisahan"
+  },
+  {
+   "istilah": "ifk",
+   "padanan_baku": "berita bohong",
+   "catatan": null
+  },
+  {
+   "istilah": "hadd",
+   "padanan_baku": "hukuman syariat",
+   "catatan": null
+  },
+  {
+   "istilah": "sabil",
+   "padanan_baku": "musafir kehabisan bekal",
+   "catatan": "untuk ibnu sabil"
+  },
+  {
+   "istilah": "sariyyah",
+   "padanan_baku": "pasukan kecil",
+   "catatan": null
+  },
+  {
+   "istilah": "hais",
+   "padanan_baku": "campuran kurma dan samin",
+   "catatan": null
+  },
+  {
+   "istilah": "nahr",
+   "padanan_baku": "penyembelihan",
+   "catatan": null
+  },
+  {
+   "istilah": "sawiq",
+   "padanan_baku": "tepung sangrai",
+   "catatan": null
+  },
+  {
+   "istilah": "jirab",
+   "padanan_baku": "kantong kulit",
+   "catatan": null
+  },
+  {
+   "istilah": "rahl",
+   "padanan_baku": "pelana unta",
+   "catatan": null
+  },
+  {
+   "istilah": "farath",
+   "padanan_baku": "pendahulu",
+   "catatan": null
+  },
+  {
+   "istilah": "mutaba'ah",
+   "padanan_baku": "riwayat penguat",
+   "catatan": null
+  },
+  {
+   "istilah": "fidyah",
+   "padanan_baku": "tebusan",
+   "catatan": null
+  },
+  {
+   "istilah": "aqith",
+   "padanan_baku": "susu kering",
+   "catatan": null
+  },
+  {
+   "istilah": "burd",
+   "padanan_baku": "kain bergaris",
+   "catatan": null
+  },
+  {
+   "istilah": "burdah",
+   "padanan_baku": "kain bergaris",
+   "catatan": null
+  },
+  {
+   "istilah": "'iddah",
+   "padanan_baku": "masa tunggu",
+   "catatan": null
+  },
+  {
+   "istilah": "a'rabi",
+   "padanan_baku": "Arab Badui",
+   "catatan": null
+  },
+  {
+   "istilah": "aqbiyah",
+   "padanan_baku": "jubah luar",
+   "catatan": null
+  },
+  {
+   "istilah": "'azl",
+   "padanan_baku": "senggama terputus",
+   "catatan": null
+  },
+  {
+   "istilah": "al-ahzab",
+   "padanan_baku": "pasukan sekutu",
+   "catatan": null
+  },
+  {
+   "istilah": "al-ma'ruf",
+   "padanan_baku": "cara yang patut",
+   "catatan": null
+  },
+  {
+   "istilah": "baghal",
+   "padanan_baku": "peranakan kuda-keledai",
+   "catatan": null
+  },
+  {
+   "istilah": "'arsy",
+   "padanan_baku": "singgasana",
+   "catatan": null
+  },
+  {
+   "istilah": "arsy",
+   "padanan_baku": "denda luka",
+   "catatan": "diyat untuk luka"
+  },
+  {
+   "istilah": "'anazah",
+   "padanan_baku": "tongkat pendek bermata besi",
+   "catatan": null
+  },
+  {
+   "istilah": "ad-dubba'",
+   "padanan_baku": "labu kering",
+   "catatan": null
+  },
+  {
+   "istilah": "al-muzaffat",
+   "padanan_baku": "wadah dilapisi ter",
+   "catatan": null
+  },
+  {
+   "istilah": "an-naqir",
+   "padanan_baku": "batang kurma dilubangi",
+   "catatan": null
+  },
+  {
+   "istilah": "al-hantam",
+   "padanan_baku": "tempayan tanah",
+   "catatan": null
+  },
+  {
+   "istilah": "a'war",
+   "padanan_baku": "buta sebelah",
+   "catatan": null
+  },
+  {
+   "istilah": "al-mu'awwidzat",
+   "padanan_baku": "surah-surah perlindungan",
+   "catatan": null
+  },
+  {
+   "istilah": "'athan",
+   "padanan_baku": "tempat unta beristirahat",
+   "catatan": null
+  }
+ ],
+ "gharib": [
+  {
+   "id": "gharib:aba-ah",
+   "istilah": "'Aba'ah",
+   "penjelasan": "'Aba'ah ialah jubah atau selimut tebal.",
+   "hadis": [
+    "bukhari:3074"
+   ]
+  },
+  {
+   "id": "gharib:abqari",
+   "istilah": "'Abqari",
+   "penjelasan": "'Abqari ialah orang yang sangat cakap dan luar biasa dalam pekerjaannya.",
+   "hadis": [
+    "bukhari:3633",
+    "bukhari:3664",
+    "bukhari:3676",
+    "bukhari:3682"
+   ]
+  },
+  {
+   "id": "gharib:adl-dan-sharf-menurut-jumhur",
+   "istilah": "'Adl dan sharf menurut jumhur",
+   "penjelasan": "'Adl dan sharf menurut jumhur ialah amalan sunah dan amalan wajib; ada pula pendapat bahwa keduanya ialah fidyah dan tobat.",
+   "hadis": [
+    "bukhari:3179"
+   ]
+  },
+  {
+   "id": "gharib:ain",
+   "istilah": "'Ain",
+   "penjelasan": "'Ain ialah mata-mata.",
+   "hadis": [
+    "bukhari:3051"
+   ]
+  },
+  {
+   "id": "gharib:ain-lammah",
+   "istilah": "'Ain lammah",
+   "penjelasan": "'Ain lammah ialah mata yang menimpakan keburukan kepada orang yang dilihatnya.",
+   "hadis": [
+    "bukhari:3371"
+   ]
+  },
+  {
+   "id": "gharib:ajwah",
+   "istilah": "'Ajwah",
+   "penjelasan": "'Ajwah ialah kurma ajwa.",
+   "hadis": [
+    "bukhari:2709"
+   ]
+  },
+  {
+   "id": "gharib:ala-rislikuma",
+   "istilah": "'Ala rislikuma",
+   "penjelasan": "'Ala rislikuma ialah ungkapan yang meminta dua orang berjalan dengan tenang dan tidak tergesa-gesa.",
+   "hadis": [
+    "bukhari:3101"
+   ]
+  },
+  {
+   "id": "gharib:alah",
+   "istilah": "'Alah",
+   "penjelasan": "'Alah ialah miskin papa.",
+   "hadis": [
+    "bukhari:2742"
+   ]
+  },
+  {
+   "id": "gharib:alaqah",
+   "istilah": "'Alaqah",
+   "penjelasan": "'Alaqah ialah segumpal darah pada tahap awal penciptaan di perut ibu.",
+   "hadis": [
+    "bukhari:3208",
+    "bukhari:3332"
+   ]
+  },
+  {
+   "id": "gharib:alawi",
+   "istilah": "'Alawi",
+   "penjelasan": "'Alawi di sini ialah orang yang mengutamakan 'Ali atas 'Utsman dalam keutamaan.",
+   "hadis": [
+    "bukhari:3081"
+   ]
+  },
+  {
+   "id": "gharib:allat",
+   "istilah": "'Allat",
+   "penjelasan": "'Allat ialah anak-anak yang ayahnya satu dan ibunya berbeda-beda.",
+   "hadis": [
+    "bukhari:3442"
+   ]
+  },
+  {
+   "id": "gharib:anazah",
+   "istilah": "'Anazah",
+   "penjelasan": "'Anazah ialah tongkat pendek bermata besi yang ditancapkan di hadapan orang salat.",
+   "hadis": [
+    "bukhari:3553",
+    "bukhari:3566"
+   ]
+  },
+  {
+   "id": "gharib:aqar",
+   "istilah": "'Aqar",
+   "penjelasan": "'Aqar ialah tanah atau harta tak bergerak beserta apa yang melekat padanya.",
+   "hadis": [
+    "bukhari:3472"
+   ]
+  },
+  {
+   "id": "gharib:aqib",
+   "istilah": "'Aqib",
+   "penjelasan": "'Aqib ialah tumit.",
+   "hadis": [
+    "bukhari:2744"
+   ]
+  },
+  {
+   "id": "gharib:aqur",
+   "istilah": "'Aqur",
+   "penjelasan": "'Aqur ialah yang galak dan suka menggigit.",
+   "hadis": [
+    "bukhari:3314",
+    "bukhari:3315"
+   ]
+  },
+  {
+   "id": "gharib:ara",
+   "istilah": "'Ara",
+   "penjelasan": "'Ara ialah lari lepas tanpa kendali, seperti keledai liar.",
+   "hadis": [
+    "bukhari:3068"
+   ]
+  },
+  {
+   "id": "gharib:arf",
+   "istilah": "'Arf",
+   "penjelasan": "'Arf ialah bau harum.",
+   "hadis": [
+    "bukhari:3561"
+   ]
+  },
+  {
+   "id": "gharib:ashab",
+   "istilah": "'Ashab",
+   "penjelasan": "'Ashab ialah urat saraf.",
+   "hadis": [
+    "bukhari:3612"
+   ]
+  },
+  {
+   "id": "gharib:ashabah",
+   "istilah": "'Ashabah",
+   "penjelasan": "'Ashabah ialah kelompok.",
+   "hadis": [
+    "bukhari:2731",
+    "bukhari:2732"
+   ]
+  },
+  {
+   "id": "gharib:asif",
+   "istilah": "'Asif",
+   "penjelasan": "'Asif ialah pekerja upahan.",
+   "hadis": [
+    "bukhari:2695",
+    "bukhari:2696",
+    "bukhari:2724",
+    "bukhari:2725",
+    "bukhari:3384"
+   ]
+  },
+  {
+   "id": "gharib:atabah",
+   "istilah": "'Atabah",
+   "penjelasan": "'Atabah ialah ambang pintu; dalam hadis ini maksudnya istri, sebagaimana dijelaskan Isma'il sendiri pada akhir kisah.",
+   "hadis": [
+    "bukhari:3364"
+   ]
+  },
+  {
+   "id": "gharib:athan",
+   "istilah": "'Athan",
+   "penjelasan": "'Athan ialah tempat unta beristirahat setelah minum.",
+   "hadis": [
+    "bukhari:3633",
+    "bukhari:3664",
+    "bukhari:3676",
+    "bukhari:3682"
+   ]
+  },
+  {
+   "id": "gharib:athiyyah",
+   "istilah": "'Athiyyah",
+   "penjelasan": "'Athiyyah adalah pemberian yang diberikan kepada seseorang tanpa imbalan.",
+   "hadis": [
+    "bukhari:2587"
+   ]
+  },
+  {
+   "id": "gharib:atiq",
+   "istilah": "'Atiq",
+   "penjelasan": "'Atiq ialah gadis muda yang telah balig dan layak menikah.",
+   "hadis": [
+    "bukhari:2711",
+    "bukhari:2712"
+   ]
+  },
+  {
+   "id": "gharib:atud",
+   "istilah": "'Atud",
+   "penjelasan": "'Atud ialah anak kambing yang sudah kuat; ada pendapat bahwa umurnya setahun atau sudah mampu kawin.",
+   "hadis": [
+    "bukhari:2500"
+   ]
+  },
+  {
+   "id": "gharib:aza-im-as-sujud",
+   "istilah": "'Aza'im as-sujud",
+   "penjelasan": "'Aza'im as-sujud ialah sujud tilawah yang sangat ditekankan untuk dilakukan.",
+   "hadis": [
+    "bukhari:3422"
+   ]
+  },
+  {
+   "id": "gharib:azali",
+   "istilah": "'Azali",
+   "penjelasan": "'Azali ialah mulut-mulut kantong air; maksudnya langit mencurahkan airnya dengan deras.",
+   "hadis": [
+    "bukhari:3582"
+   ]
+  },
+  {
+   "id": "gharib:azl",
+   "istilah": "'Azl",
+   "penjelasan": "'Azl ialah mengeluarkan kemaluan sebelum ejakulasi agar mani keluar di luar farji untuk mencegah kehamilan.",
+   "hadis": [
+    "bukhari:2542"
+   ]
+  },
+  {
+   "id": "gharib:idah",
+   "istilah": "'Idah",
+   "penjelasan": "'Idah ialah janji pemberian.",
+   "hadis": [
+    "bukhari:3137"
+   ]
+  },
+  {
+   "id": "gharib:idhah",
+   "istilah": "'Idhah",
+   "penjelasan": "'Idhah ialah pohon-pohon besar yang berduri.",
+   "hadis": [
+    "bukhari:2821",
+    "bukhari:2910",
+    "bukhari:2913",
+    "bukhari:3148"
+   ]
+  },
+  {
+   "id": "gharib:idzaq",
+   "istilah": "'Idzaq",
+   "penjelasan": "'Idzaq adalah tandan-tandan kurma.",
+   "hadis": [
+    "bukhari:2630"
+   ]
+  },
+  {
+   "id": "gharib:ifrit",
+   "istilah": "'Ifrit",
+   "penjelasan": "'Ifrit ialah makhluk yang membangkang dan sangat kuat, dari kalangan jin atau manusia.",
+   "hadis": [
+    "bukhari:3423"
+   ]
+  },
+  {
+   "id": "gharib:ilj",
+   "istilah": "'Ilj",
+   "penjelasan": "'Ilj ialah laki-laki non-Arab yang kasar dan kuat; jamaknya 'uluuj.",
+   "hadis": [
+    "bukhari:3700"
+   ]
+  },
+  {
+   "id": "gharib:inan",
+   "istilah": "'Inan",
+   "penjelasan": "'Inan ialah tali kekang kuda atau bagal.",
+   "hadis": [
+    "bukhari:3042"
+   ]
+  },
+  {
+   "id": "gharib:iqash",
+   "istilah": "'Iqash",
+   "penjelasan": "'Iqash ialah jalinan rambut.",
+   "hadis": [
+    "bukhari:3007"
+   ]
+  },
+  {
+   "id": "gharib:irq",
+   "istilah": "'Irq",
+   "penjelasan": "'Irq adalah keranjang yang berisi kurma.",
+   "hadis": [
+    "bukhari:2600"
+   ]
+  },
+  {
+   "id": "gharib:ishabah-dasma",
+   "istilah": "'Ishabah dasma'",
+   "penjelasan": "'Ishabah dasma' ialah ikat kepala yang berwarna gelap.",
+   "hadis": [
+    "bukhari:3628"
+   ]
+  },
+  {
+   "id": "gharib:itaq-az-zarabi",
+   "istilah": "'Itaq az-zarabi",
+   "penjelasan": "'Itaq az-zarabi ialah permadani-permadani pilihan.",
+   "hadis": [
+    "bukhari:3682"
+   ]
+  },
+  {
+   "id": "gharib:udzur",
+   "istilah": "'Udzur",
+   "penjelasan": "'Udzur ialah alasan yang menghalangi seseorang.",
+   "hadis": [
+    "bukhari:2839"
+   ]
+  },
+  {
+   "id": "gharib:ufrah",
+   "istilah": "'Ufrah",
+   "penjelasan": "'Ufrah di sini adalah keputihan kedua ketiak beliau yang terlihat ketika beliau mengangkat kedua tangan.",
+   "hadis": [
+    "bukhari:2597"
+   ]
+  },
+  {
+   "id": "gharib:ukkah",
+   "istilah": "'Ukkah",
+   "penjelasan": "'Ukkah ialah wadah kecil dari kulit untuk mentega atau minyak samin.",
+   "hadis": [
+    "bukhari:3578",
+    "bukhari:3708"
+   ]
+  },
+  {
+   "id": "gharib:umra",
+   "istilah": "'Umra",
+   "penjelasan": "'Umra adalah hibah yang dikaitkan dengan umur penerima, misalnya seseorang memberikan rumah kepada orang lain selama ia hidup; Nabi ﷺ menetapkan bahwa pemberian itu menjadi milik penerimanya.",
+   "hadis": [
+    "bukhari:2625"
+   ]
+  },
+  {
+   "id": "gharib:urafa",
+   "istilah": "'Urafa'",
+   "penjelasan": "'Urafa' ialah para pemimpin yang mengurus dan mewakili kelompoknya masing-masing.",
+   "hadis": [
+    "bukhari:2539",
+    "bukhari:2540",
+    "bukhari:2607",
+    "bukhari:3131",
+    "bukhari:3132"
+   ]
+  },
+  {
+   "id": "gharib:urudh",
+   "istilah": "'Urudh",
+   "penjelasan": "'Urudh ialah barang-barang.",
+   "hadis": [
+    "bukhari:2730"
+   ]
+  },
+  {
+   "id": "gharib:ury",
+   "istilah": "'Ury",
+   "penjelasan": "'Ury ialah tanpa pelana.",
+   "hadis": [
+    "bukhari:2866"
+   ]
+  },
+  {
+   "id": "gharib:usailah",
+   "istilah": "'Usailah",
+   "penjelasan": "'Usailah ialah kinayah untuk hubungan suami istri.",
+   "hadis": [
+    "bukhari:2639"
+   ]
+  },
+  {
+   "id": "gharib:usyara",
+   "istilah": "'Usyara'",
+   "penjelasan": "'Usyara' ialah unta betina yang bunting sepuluh bulan.",
+   "hadis": [
+    "bukhari:3464"
+   ]
+  },
+  {
+   "id": "gharib:utsmani",
+   "istilah": "'Utsmani",
+   "penjelasan": "'Utsmani di sini ialah orang yang mengutamakan 'Utsman atas 'Ali dalam keutamaan.",
+   "hadis": [
+    "bukhari:3081"
+   ]
+  },
+  {
+   "id": "gharib:wajabat",
+   "istilah": "'Wajabat",
+   "penjelasan": "Wajabat maksudnya telah pasti baginya surga bagi yang dipuji dengan kebaikan, dan telah pasti baginya neraka bagi yang disebut dengan keburukan.",
+   "hadis": [
+    "bukhari:2642",
+    "bukhari:2643"
+   ]
+  },
+  {
+   "id": "gharib:a-rabi",
+   "istilah": "A'rabi",
+   "penjelasan": "A'rabi ialah orang Badui dari pedalaman Arab.",
+   "hadis": [
+    "bukhari:3616"
+   ]
+  },
+  {
+   "id": "gharib:a-war",
+   "istilah": "A'war",
+   "penjelasan": "A'war ialah buta pada salah satu mata.",
+   "hadis": [
+    "bukhari:3056",
+    "bukhari:3057",
+    "bukhari:3337",
+    "bukhari:3338",
+    "bukhari:3439"
+   ]
+  },
+  {
+   "id": "gharib:a-zab",
+   "istilah": "A'zab",
+   "penjelasan": "A'zab ialah laki-laki yang belum menikah.",
+   "hadis": [
+    "bukhari:3738"
+   ]
+  },
+  {
+   "id": "gharib:abrash",
+   "istilah": "Abrash",
+   "penjelasan": "Abrash ialah orang yang berpenyakit kulit berupa bercak putih, yaitu kusta.",
+   "hadis": [
+    "bukhari:3464"
+   ]
+  },
+  {
+   "id": "gharib:abtar",
+   "istilah": "Abtar",
+   "penjelasan": "Abtar ialah ular yang ekornya terpotong atau pendek.",
+   "hadis": [
+    "bukhari:3311"
+   ]
+  },
+  {
+   "id": "gharib:abu-turab",
+   "istilah": "Abu Turab",
+   "penjelasan": "Abu Turab ialah bapak debu, julukan 'Ali.",
+   "hadis": [
+    "bukhari:3703"
+   ]
+  },
+  {
+   "id": "gharib:ad-dabur",
+   "istilah": "Ad-dabur",
+   "penjelasan": "Ad-dabur ialah angin yang bertiup dari arah barat.",
+   "hadis": [
+    "bukhari:3205",
+    "bukhari:3343"
+   ]
+  },
+  {
+   "id": "gharib:ad-daniyyah",
+   "istilah": "Ad-daniyyah",
+   "penjelasan": "Ad-daniyyah ialah sifat rendah atau kehinaan yang diterima dalam suatu urusan.",
+   "hadis": [
+    "bukhari:3182"
+   ]
+  },
+  {
+   "id": "gharib:ad-darr",
+   "istilah": "Ad-darr",
+   "penjelasan": "Ad-darr adalah hewan yang susunya diperah.",
+   "hadis": [
+    "bukhari:2511"
+   ]
+  },
+  {
+   "id": "gharib:ad-dubba",
+   "istilah": "Ad-dubba'",
+   "penjelasan": "Ad-dubba' ialah labu yang dijadikan wadah minuman.",
+   "hadis": [
+    "bukhari:3492",
+    "bukhari:3510"
+   ]
+  },
+  {
+   "id": "gharib:adam",
+   "istilah": "Adam",
+   "penjelasan": "Adam ialah berkulit sawo matang.",
+   "hadis": [
+    "bukhari:3355",
+    "bukhari:3395",
+    "bukhari:3396",
+    "bukhari:3547"
+   ]
+  },
+  {
+   "id": "gharib:adhla",
+   "istilah": "Adhla'",
+   "penjelasan": "Adhla' ialah yang lebih kuat dan lebih kokoh.",
+   "hadis": [
+    "bukhari:3141"
+   ]
+  },
+  {
+   "id": "gharib:adz-dzikr",
+   "istilah": "Adz-Dzikr",
+   "penjelasan": "Adz-Dzikr ialah catatan yang disebut dalam hadis ini; lafaznya dipertahankan sebagaimana adanya.",
+   "hadis": [
+    "bukhari:3191"
+   ]
+  },
+  {
+   "id": "gharib:aghalith",
+   "istilah": "Aghalith",
+   "penjelasan": "Aghalith ialah perkataan-perkataan yang keliru atau mengelabui.",
+   "hadis": [
+    "bukhari:3586"
+   ]
+  },
+  {
+   "id": "gharib:ahl-adz-dzimmah",
+   "istilah": "Ahl adz-dzimmah",
+   "penjelasan": "Ahl adz-dzimmah ialah orang-orang yang berada dalam jaminan perlindungan; dzimmah lihat penjelasannya pada hadis no. 3179.",
+   "hadis": [
+    "bukhari:3180"
+   ]
+  },
+  {
+   "id": "gharib:ahlud-dar",
+   "istilah": "Ahlud-dar",
+   "penjelasan": "Ahlud-dar ialah penghuni rumah atau kampung.",
+   "hadis": [
+    "bukhari:3012"
+   ]
+  },
+  {
+   "id": "gharib:ahlul-bait",
+   "istilah": "Ahlul bait",
+   "penjelasan": "Ahlul bait ialah keluarga rumah tangga Nabi ﷺ.",
+   "hadis": [
+    "bukhari:3370",
+    "bukhari:3713",
+    "bukhari:3715",
+    "bukhari:3716"
+   ]
+  },
+  {
+   "id": "gharib:ahlul-ifk",
+   "istilah": "Ahlul ifk",
+   "penjelasan": "Ahlul ifk ialah orang-orang yang menyebarkan tuduhan dusta terhadap Aisyah radhiyallahu 'anha.",
+   "hadis": [
+    "bukhari:2637"
+   ]
+  },
+  {
+   "id": "gharib:ahlul-kitab",
+   "istilah": "Ahlul kitab",
+   "penjelasan": "Ahlul kitab ialah pemilik kitab suci sebelum Al-Qur'an.",
+   "hadis": [
+    "bukhari:2685"
+   ]
+  },
+  {
+   "id": "gharib:ahruf",
+   "istilah": "Ahruf",
+   "penjelasan": "Ahruf ialah bentuk jamak harf, yaitu cara-cara bacaan Al-Qur'an.",
+   "hadis": [
+    "bukhari:3219"
+   ]
+  },
+  {
+   "id": "gharib:ajal",
+   "istilah": "Ajal",
+   "penjelasan": "Ajal ialah jangka waktu yang ditentukan.",
+   "hadis": [
+    "bukhari:2684"
+   ]
+  },
+  {
+   "id": "gharib:ajrab",
+   "istilah": "Ajrab",
+   "penjelasan": "Ajrab ialah berkudis.",
+   "hadis": [
+    "bukhari:3020"
+   ]
+  },
+  {
+   "id": "gharib:ajwaf",
+   "istilah": "Ajwaf",
+   "penjelasan": "Ajwaf ialah berongga atau kempis perutnya.",
+   "hadis": [
+    "bukhari:3020"
+   ]
+  },
+  {
+   "id": "gharib:akamah",
+   "istilah": "Akamah",
+   "penjelasan": "Akamah ialah bukit kecil.",
+   "hadis": [
+    "bukhari:3364"
+   ]
+  },
+  {
+   "id": "gharib:al-adzra",
+   "istilah": "Al-'adzra'",
+   "penjelasan": "Al-'adzra' ialah gadis yang dipingit di dalam rumahnya.",
+   "hadis": [
+    "bukhari:3696"
+   ]
+  },
+  {
+   "id": "gharib:al-afiyah",
+   "istilah": "Al-'afiyah",
+   "penjelasan": "Al-'afiyah ialah keselamatan dari segala keburukan.",
+   "hadis": [
+    "bukhari:2965",
+    "bukhari:2966",
+    "bukhari:3024",
+    "bukhari:3025"
+   ]
+  },
+  {
+   "id": "gharib:al-ahir",
+   "istilah": "Al-'ahir",
+   "penjelasan": "Al-'ahir ialah pezina.",
+   "hadis": [
+    "bukhari:2745"
+   ]
+  },
+  {
+   "id": "gharib:al-alabi",
+   "istilah": "Al-'alabi",
+   "penjelasan": "Al-'alabi ialah tali dari urat leher unta.",
+   "hadis": [
+    "bukhari:2909"
+   ]
+  },
+  {
+   "id": "gharib:al-anan",
+   "istilah": "Al-'anan",
+   "penjelasan": "Al-'anan ialah awan, sebagaimana dijelaskan dalam hadis ini sendiri.",
+   "hadis": [
+    "bukhari:3210",
+    "bukhari:3288"
+   ]
+  },
+  {
+   "id": "gharib:al-anaq",
+   "istilah": "Al-'anaq",
+   "penjelasan": "Al-'anaq ialah laju tunggangan yang sedang.",
+   "hadis": [
+    "bukhari:2999"
+   ]
+  },
+  {
+   "id": "gharib:al-anfaqah",
+   "istilah": "Al-'anfaqah",
+   "penjelasan": "Al-'anfaqah ialah rambut yang tumbuh di antara bibir bawah dan dagu.",
+   "hadis": [
+    "bukhari:3545"
+   ]
+  },
+  {
+   "id": "gharib:al-ani",
+   "istilah": "Al-'ani",
+   "penjelasan": "Al-'ani ialah orang yang tertahan, maksudnya tawanan.",
+   "hadis": [
+    "bukhari:3046"
+   ]
+  },
+  {
+   "id": "gharib:al-aqib",
+   "istilah": "Al-'aqib",
+   "penjelasan": "Al-'aqib ialah penggantian mahar yang dibayarkan kepada suami yang istrinya pergi.",
+   "hadis": [
+    "bukhari:2733",
+    "bukhari:3532"
+   ]
+  },
+  {
+   "id": "gharib:al-aql",
+   "istilah": "Al-'aql",
+   "penjelasan": "Al-'aql di sini ialah diat.",
+   "hadis": [
+    "bukhari:3047"
+   ]
+  },
+  {
+   "id": "gharib:al-arshah",
+   "istilah": "Al-'arshah",
+   "penjelasan": "Al-'arshah ialah lapangan terbuka di tengah atau di sekitar tempat tinggal suatu kaum.",
+   "hadis": [
+    "bukhari:3065"
+   ]
+  },
+  {
+   "id": "gharib:al-arsy",
+   "istilah": "Al-'Arsy",
+   "penjelasan": "Al-'Arsy ialah 'Arsy Allah; lafaznya dipertahankan sebagaimana adanya.",
+   "hadis": [
+    "bukhari:3190",
+    "bukhari:3199"
+   ]
+  },
+  {
+   "id": "gharib:al-atamah",
+   "istilah": "Al-'atamah",
+   "penjelasan": "Al-'atamah ialah salat Isya.",
+   "hadis": [
+    "bukhari:2689",
+    "bukhari:3000"
+   ]
+  },
+  {
+   "id": "gharib:al-ataqah",
+   "istilah": "Al-'ataqah",
+   "penjelasan": "Al-'ataqah adalah memerdekakan budak.",
+   "hadis": [
+    "bukhari:2519"
+   ]
+  },
+  {
+   "id": "gharib:al-awamir",
+   "istilah": "Al-'awamir",
+   "penjelasan": "Al-'awamir ialah ular-ular yang menetap lama di rumah manusia.",
+   "hadis": [
+    "bukhari:3297",
+    "bukhari:3298"
+   ]
+  },
+  {
+   "id": "gharib:al-azla",
+   "istilah": "Al-'azla'",
+   "penjelasan": "Al-'azla' ialah mulut bawah kantong air tempat air dikeluarkan.",
+   "hadis": [
+    "bukhari:3571"
+   ]
+  },
+  {
+   "id": "gharib:al-isyar",
+   "istilah": "Al-'isyar",
+   "penjelasan": "Al-'isyar ialah unta betina yang bunting menjelang melahirkan.",
+   "hadis": [
+    "bukhari:3585"
+   ]
+  },
+  {
+   "id": "gharib:al-udz-al-mathafil",
+   "istilah": "Al-'udz al-mathafil",
+   "penjelasan": "Al-'udz al-mathafil ialah unta-unta betina yang baru beranak dan menyusui anaknya.",
+   "hadis": [
+    "bukhari:2731",
+    "bukhari:2732"
+   ]
+  },
+  {
+   "id": "gharib:al-usrah",
+   "istilah": "Al-'usrah",
+   "penjelasan": "Al-'usrah ialah kesulitan; pasukan al-'usrah ialah pasukan yang disiapkan dalam keadaan sulit.",
+   "hadis": [
+    "bukhari:2778"
+   ]
+  },
+  {
+   "id": "gharib:al-a-ajim",
+   "istilah": "Al-a'ajim",
+   "penjelasan": "Al-a'ajim ialah orang-orang non-Arab.",
+   "hadis": [
+    "bukhari:3590"
+   ]
+  },
+  {
+   "id": "gharib:al-a-rab",
+   "istilah": "Al-a'rab",
+   "penjelasan": "Al-a'rab ialah orang Arab dusun.",
+   "hadis": [
+    "bukhari:2724",
+    "bukhari:2725"
+   ]
+  },
+  {
+   "id": "gharib:al-a-rabi",
+   "istilah": "Al-a'rabi",
+   "penjelasan": "Al-a'rabi ialah orang Arab dusun.",
+   "hadis": [
+    "bukhari:2727"
+   ]
+  },
+  {
+   "id": "gharib:al-abtar",
+   "istilah": "Al-abtar",
+   "penjelasan": "Al-abtar ialah ular yang ekornya pendek.",
+   "hadis": [
+    "bukhari:3297",
+    "bukhari:3309",
+    "bukhari:3310"
+   ]
+  },
+  {
+   "id": "gharib:al-adhahi",
+   "istilah": "Al-adhahi",
+   "penjelasan": "Al-adhahi ialah hewan-hewan kurban.",
+   "hadis": [
+    "bukhari:2980"
+   ]
+  },
+  {
+   "id": "gharib:al-ahzab",
+   "istilah": "Al-Ahzab",
+   "penjelasan": "Al-Ahzab ialah pasukan-pasukan sekutu.",
+   "hadis": [
+    "bukhari:2931",
+    "bukhari:2933",
+    "bukhari:2965",
+    "bukhari:2966",
+    "bukhari:2995",
+    "bukhari:3024",
+    "bukhari:3025",
+    "bukhari:3084"
+   ]
+  },
+  {
+   "id": "gharib:al-akhraq",
+   "istilah": "Al-akhraq",
+   "penjelasan": "Al-akhraq adalah orang yang tidak terampil mengerjakan suatu pekerjaan.",
+   "hadis": [
+    "bukhari:2518"
+   ]
+  },
+  {
+   "id": "gharib:al-akhsyabain",
+   "istilah": "Al-akhsyabain",
+   "penjelasan": "Al-akhsyabain ialah dua gunung besar yang mengapit Makkah.",
+   "hadis": [
+    "bukhari:3231"
+   ]
+  },
+  {
+   "id": "gharib:al-aluwwah",
+   "istilah": "Al-aluwwah",
+   "penjelasan": "Al-aluwwah ialah kayu gaharu yang dibakar untuk wewangian pada perapian pembakaran dupa.",
+   "hadis": [
+    "bukhari:3245",
+    "bukhari:3246"
+   ]
+  },
+  {
+   "id": "gharib:al-amani",
+   "istilah": "Al-amani",
+   "penjelasan": "Al-amani ialah angan-angan atau keinginan yang tidak berdasar.",
+   "hadis": [
+    "bukhari:3500"
+   ]
+  },
+  {
+   "id": "gharib:al-arisiyyin",
+   "istilah": "Al-arisiyyin",
+   "penjelasan": "Al-arisiyyin ialah para petani, yakni rakyatnya.",
+   "hadis": [
+    "bukhari:2936",
+    "bukhari:2940",
+    "bukhari:2941"
+   ]
+  },
+  {
+   "id": "gharib:al-ayat",
+   "istilah": "Al-ayat",
+   "penjelasan": "Al-ayat di sini ialah tanda-tanda kekuasaan Allah yang luar biasa.",
+   "hadis": [
+    "bukhari:3579"
+   ]
+  },
+  {
+   "id": "gharib:al-azlam",
+   "istilah": "Al-azlam",
+   "penjelasan": "Al-azlam ialah anak panah yang dipakai untuk mengundi nasib.",
+   "hadis": [
+    "bukhari:3352"
+   ]
+  },
+  {
+   "id": "gharib:al-ba-in",
+   "istilah": "Al-ba'in",
+   "penjelasan": "Al-ba'in ialah tinggi yang menonjol melebihi orang lain. 3547.",
+   "hadis": [
+    "bukhari:3548"
+   ]
+  },
+  {
+   "id": "gharib:al-badh-ah",
+   "istilah": "Al-badh'ah",
+   "penjelasan": "Al-badh'ah ialah potongan daging.",
+   "hadis": [
+    "bukhari:3610"
+   ]
+  },
+  {
+   "id": "gharib:al-badi",
+   "istilah": "Al-badi",
+   "penjelasan": "Al-badi ialah penduduk dusun.",
+   "hadis": [
+    "bukhari:2723"
+   ]
+  },
+  {
+   "id": "gharib:al-badiyah",
+   "istilah": "Al-badiyah",
+   "penjelasan": "Al-badiyah ialah padang terbuka tempat menggembalakan ternak, jauh dari permukiman.",
+   "hadis": [
+    "bukhari:3296"
+   ]
+  },
+  {
+   "id": "gharib:al-bahirah",
+   "istilah": "Al-bahirah",
+   "penjelasan": "Al-bahirah ialah unta yang susunya dilarang diambil karena dipersembahkan untuk berhala.",
+   "hadis": [
+    "bukhari:3521"
+   ]
+  },
+  {
+   "id": "gharib:al-bait",
+   "istilah": "Al-Bait",
+   "penjelasan": "Al-Bait ialah Ka'bah.",
+   "hadis": [
+    "bukhari:2701",
+    "bukhari:3207",
+    "bukhari:3351"
+   ]
+  },
+  {
+   "id": "gharib:al-bait-al-ma-mur",
+   "istilah": "Al-Bait al-Ma'mur",
+   "penjelasan": "Al-Bait al-Ma'mur ialah rumah ibadah di langit yang dimakmurkan dengan ibadah para malaikat.",
+   "hadis": [
+    "bukhari:3207"
+   ]
+  },
+  {
+   "id": "gharib:al-balath",
+   "istilah": "Al-balath",
+   "penjelasan": "Al-balath ialah lantai atau permukaan yang dilapisi batu.",
+   "hadis": [
+    "bukhari:2861"
+   ]
+  },
+  {
+   "id": "gharib:al-baradzin",
+   "istilah": "Al-baradzin",
+   "penjelasan": "Al-baradzin ialah kuda bukan Arab.",
+   "hadis": [
+    "bukhari:2863"
+   ]
+  },
+  {
+   "id": "gharib:al-bariz",
+   "istilah": "al-bariz",
+   "penjelasan": "Al-bariz diperselisihkan penjelasannya: di antaranya yang tampil untuk memerangi kaum muslimin, atau penduduk negeri Persia, Dailam, atau Kurdi.",
+   "hadis": [
+    "bukhari:3591"
+   ]
+  },
+  {
+   "id": "gharib:al-bayyinah",
+   "istilah": "Al-bayyinah",
+   "penjelasan": "Al-bayyinah ialah bukti yang menegakkan tuduhan.",
+   "hadis": [
+    "bukhari:2671"
+   ]
+  },
+  {
+   "id": "gharib:al-bazar-dalam-bahasa-mereka",
+   "istilah": "Al-bazar dalam bahasa mereka",
+   "penjelasan": "Al-bazar dalam bahasa mereka adalah pasar; ada pula yang menafsirkannya sebagai nama daerah dekat Kirman.",
+   "hadis": [
+    "bukhari:3591"
+   ]
+  },
+  {
+   "id": "gharib:al-bihar",
+   "istilah": "al-bihar",
+   "penjelasan": "Maksudnya, tetaplah beramal di tempat tinggalmu yang jauh dari perkampungan dan kota.",
+   "hadis": [
+    "bukhari:2633"
+   ]
+  },
+  {
+   "id": "gharib:al-budn",
+   "istilah": "Al-budn",
+   "penjelasan": "Al-budn ialah unta yang disiapkan untuk kurban.",
+   "hadis": [
+    "bukhari:2731",
+    "bukhari:2732"
+   ]
+  },
+  {
+   "id": "gharib:al-buraq",
+   "istilah": "Al-Buraq",
+   "penjelasan": "Al-Buraq ialah hewan tunggangan yang dibawa untuk perjalanan Mi'raj Nabi ﷺ.",
+   "hadis": [
+    "bukhari:3207"
+   ]
+  },
+  {
+   "id": "gharib:al-buthun",
+   "istilah": "Al-buthun",
+   "penjelasan": "Al-buthun ialah cabang-cabang di bawah al-qaba'il dalam pembagian kelompok keturunan.",
+   "hadis": [
+    "bukhari:3489"
+   ]
+  },
+  {
+   "id": "gharib:al-faddadin",
+   "istilah": "Al-faddadin",
+   "penjelasan": "Al-faddadin ialah orang-orang yang mengeraskan suara dalam pekerjaan dan pada ternaknya.",
+   "hadis": [
+    "bukhari:3301",
+    "bukhari:3302",
+    "bukhari:3498"
+   ]
+  },
+  {
+   "id": "gharib:al-fai",
+   "istilah": "Al-fai'",
+   "penjelasan": "Al-fai' ialah harta dari musuh yang diperoleh tanpa pertempuran.",
+   "hadis": [
+    "bukhari:2750"
+   ]
+  },
+  {
+   "id": "gharib:al-faqah",
+   "istilah": "Al-faqah",
+   "penjelasan": "Al-faqah ialah kemiskinan dan kebutuhan yang sangat.",
+   "hadis": [
+    "bukhari:3595"
+   ]
+  },
+  {
+   "id": "gharib:al-farts",
+   "istilah": "Al-farts",
+   "penjelasan": "Al-farts ialah kotoran yang ada di dalam perut hewan.",
+   "hadis": [
+    "bukhari:3610"
+   ]
+  },
+  {
+   "id": "gharib:al-fath",
+   "istilah": "Al-fath",
+   "penjelasan": "Al-fath di sini ialah penaklukan Makkah.",
+   "hadis": [
+    "bukhari:2783",
+    "bukhari:2825"
+   ]
+  },
+  {
+   "id": "gharib:al-fay",
+   "istilah": "Al-fay'",
+   "penjelasan": "Al-fay' ialah bayangan setelah matahari tergelincir.",
+   "hadis": [
+    "bukhari:3258"
+   ]
+  },
+  {
+   "id": "gharib:al-furuj",
+   "istilah": "Al-furuj",
+   "penjelasan": "Al-furuj ialah kemaluan-kemaluan perempuan.",
+   "hadis": [
+    "bukhari:2721"
+   ]
+  },
+  {
+   "id": "gharib:al-fuwaisiq",
+   "istilah": "Al-fuwaisiq",
+   "penjelasan": "Al-fuwaisiq ialah bentuk pengecilan untuk mencela hewan yang banyak mudaratnya.",
+   "hadis": [
+    "bukhari:3306"
+   ]
+  },
+  {
+   "id": "gharib:al-ghafilat",
+   "istilah": "Al-ghafilat",
+   "penjelasan": "Al-ghafilat ialah perempuan-perempuan yang lengah dari perbuatan keji.",
+   "hadis": [
+    "bukhari:2766"
+   ]
+  },
+  {
+   "id": "gharib:al-ghariq",
+   "istilah": "Al-ghariq",
+   "penjelasan": "Al-ghariq ialah orang yang meninggal karena tenggelam.",
+   "hadis": [
+    "bukhari:2829"
+   ]
+  },
+  {
+   "id": "gharib:al-ghuraf",
+   "istilah": "Al-ghuraf",
+   "penjelasan": "Al-ghuraf ialah kamar-kamar atau tempat-tempat tinggal yang tinggi di surga.",
+   "hadis": [
+    "bukhari:3256"
+   ]
+  },
+  {
+   "id": "gharib:al-hadhar",
+   "istilah": "Al-hadhar",
+   "penjelasan": "Al-hadhar ialah keadaan menetap di tempat tinggal, lawan perjalanan.",
+   "hadis": [
+    "bukhari:2768"
+   ]
+  },
+  {
+   "id": "gharib:al-hadhir",
+   "istilah": "Al-hadhir",
+   "penjelasan": "Al-hadhir ialah penduduk kota.",
+   "hadis": [
+    "bukhari:2723"
+   ]
+  },
+  {
+   "id": "gharib:al-haiy",
+   "istilah": "Al-haiy",
+   "penjelasan": "Al-haiy ialah suatu golongan atau kabilah.",
+   "hadis": [
+    "bukhari:3604"
+   ]
+  },
+  {
+   "id": "gharib:al-hajabah",
+   "istilah": "Al-hajabah",
+   "penjelasan": "Al-hajabah ialah para juru kunci Ka'bah.",
+   "hadis": [
+    "bukhari:2988"
+   ]
+  },
+  {
+   "id": "gharib:al-hajirah",
+   "istilah": "Al-hajirah",
+   "penjelasan": "Al-hajirah ialah waktu tengah hari ketika panas sangat terik.",
+   "hadis": [
+    "bukhari:3553"
+   ]
+  },
+  {
+   "id": "gharib:al-hajj-al-ashghar",
+   "istilah": "Al-hajj al-ashghar",
+   "penjelasan": "Al-hajj al-ashghar ialah haji yang lebih kecil, sebutan orang-orang untuk umrah.",
+   "hadis": [
+    "bukhari:3177"
+   ]
+  },
+  {
+   "id": "gharib:al-hantam",
+   "istilah": "Al-hantam",
+   "penjelasan": "Al-hantam ialah tempayan tembikar berlapis, lazim berwarna hijau.",
+   "hadis": [
+    "bukhari:3492"
+   ]
+  },
+  {
+   "id": "gharib:al-harrah",
+   "istilah": "Al-Harrah",
+   "penjelasan": "Al-Harrah adalah nama peristiwa di Madinah; pada hari itu penduduk Syam menimpa harta yang masih ada pada Jabir.",
+   "hadis": [
+    "bukhari:2604",
+    "bukhari:2708"
+   ]
+  },
+  {
+   "id": "gharib:al-haruriyyah",
+   "istilah": "Al-Haruriyyah",
+   "penjelasan": "Al-Haruriyyah ialah kelompok Khawarij yang dinisbahkan kepada Harura'.",
+   "hadis": [
+    "bukhari:3024",
+    "bukhari:3025"
+   ]
+  },
+  {
+   "id": "gharib:al-hasyir",
+   "istilah": "Al-Hasyir",
+   "penjelasan": "Al-Hasyir ialah yang menghimpun; manusia dihimpun pada kedua kaki beliau, yakni mengikuti jejak beliau.",
+   "hadis": [
+    "bukhari:3532"
+   ]
+  },
+  {
+   "id": "gharib:al-haudh",
+   "istilah": "Al-haudh",
+   "penjelasan": "Al-haudh ialah telaga Nabi ﷺ pada hari kiamat.",
+   "hadis": [
+    "bukhari:3147",
+    "bukhari:3163"
+   ]
+  },
+  {
+   "id": "gharib:al-hayy",
+   "istilah": "Al-hayy",
+   "penjelasan": "Al-hayy ialah kaum atau penduduk kampung seseorang.",
+   "hadis": [
+    "bukhari:3642",
+    "bukhari:3643"
+   ]
+  },
+  {
+   "id": "gharib:al-hijr",
+   "istilah": "Al-Hijr",
+   "penjelasan": "Al-Hijr ialah area di sisi Ka'bah yang dikenal sebagai Hijr Isma'il.",
+   "hadis": [
+    "bukhari:3368",
+    "bukhari:3378",
+    "bukhari:3379",
+    "bukhari:3380"
+   ]
+  },
+  {
+   "id": "gharib:al-hujlah",
+   "istilah": "Al-hujlah",
+   "penjelasan": "Al-hujlah ialah tanda putih pada kuda di antara kedua matanya.",
+   "hadis": [
+    "bukhari:3541"
+   ]
+  },
+  {
+   "id": "gharib:al-hulqum",
+   "istilah": "Al-hulqum",
+   "penjelasan": "Al-hulqum ialah tenggorokan.",
+   "hadis": [
+    "bukhari:2748"
+   ]
+  },
+  {
+   "id": "gharib:al-hur-al-in",
+   "istilah": "Al-hur al-'in",
+   "penjelasan": "Al-hur al-'in ialah bidadari-bidadari yang bermata indah.",
+   "hadis": [
+    "bukhari:3254"
+   ]
+  },
+  {
+   "id": "gharib:al-jadd",
+   "istilah": "Al-jadd",
+   "penjelasan": "Al-jadd ialah kakek, di sini dalam masalah waris. 3654.",
+   "hadis": [
+    "bukhari:3658"
+   ]
+  },
+  {
+   "id": "gharib:al-jadr",
+   "istilah": "Al-jadr",
+   "penjelasan": "Al-jadr ialah pematang atau batas tempat air ditahan.",
+   "hadis": [
+    "bukhari:2708"
+   ]
+  },
+  {
+   "id": "gharib:al-jarid",
+   "istilah": "Al-jarid",
+   "penjelasan": "Al-jarid ialah pelepah kurma.",
+   "hadis": [
+    "bukhari:2691"
+   ]
+  },
+  {
+   "id": "gharib:al-jinnan",
+   "istilah": "Al-jinnan",
+   "penjelasan": "Al-jinnan ialah ular-ular yang tinggal di rumah.",
+   "hadis": [
+    "bukhari:3310"
+   ]
+  },
+  {
+   "id": "gharib:al-jirahat",
+   "istilah": "Al-jirahat",
+   "penjelasan": "Al-jirahat ialah ketentuan hukum mengenai luka-luka.",
+   "hadis": [
+    "bukhari:3172"
+   ]
+  },
+  {
+   "id": "gharib:al-kaba-ir",
+   "istilah": "Al-kaba'ir",
+   "penjelasan": "Al-kaba'ir ialah dosa-dosa besar.",
+   "hadis": [
+    "bukhari:2653",
+    "bukhari:2654"
+   ]
+  },
+  {
+   "id": "gharib:al-khabats",
+   "istilah": "Al-khabats",
+   "penjelasan": "Al-khabats ialah keburukan, kefasikan, dan kemaksiatan yang menyebar.",
+   "hadis": [
+    "bukhari:3598"
+   ]
+  },
+  {
+   "id": "gharib:al-khamis",
+   "istilah": "Al-khamis",
+   "penjelasan": "Al-khamis ialah pasukan.",
+   "hadis": [
+    "bukhari:2945",
+    "bukhari:2991",
+    "bukhari:3647"
+   ]
+  },
+  {
+   "id": "gharib:al-khandaq",
+   "istilah": "Al-Khandaq",
+   "penjelasan": "Al-Khandaq ialah parit yang digali di sekitar Madinah.",
+   "hadis": [
+    "bukhari:2834",
+    "bukhari:2835"
+   ]
+  },
+  {
+   "id": "gharib:al-khuyala",
+   "istilah": "Al-khuyala'",
+   "penjelasan": "Al-khuyala' ialah kesombongan dan rasa membanggakan diri.",
+   "hadis": [
+    "bukhari:3485"
+   ]
+  },
+  {
+   "id": "gharib:al-kuhhan",
+   "istilah": "Al-kuhhan",
+   "penjelasan": "Al-kuhhan ialah para dukun yang mengaku mengetahui perkara gaib.",
+   "hadis": [
+    "bukhari:3210"
+   ]
+  },
+  {
+   "id": "gharib:al-ma-ruf",
+   "istilah": "Al-ma'ruf",
+   "penjelasan": "Al-ma'ruf ialah cara yang patut.",
+   "hadis": [
+    "bukhari:2737",
+    "bukhari:2759",
+    "bukhari:2764",
+    "bukhari:2765",
+    "bukhari:2772"
+   ]
+  },
+  {
+   "id": "gharib:al-ma-unah",
+   "istilah": "Al-ma'unah",
+   "penjelasan": "Al-ma'unah di sini ialah pekerjaan mengurus pohon kurma, seperti menyiram dan merawatnya.",
+   "hadis": [
+    "bukhari:2719"
+   ]
+  },
+  {
+   "id": "gharib:al-mabthun",
+   "istilah": "Al-mabthun",
+   "penjelasan": "Al-mabthun ialah orang yang meninggal karena penyakit perut.",
+   "hadis": [
+    "bukhari:2829"
+   ]
+  },
+  {
+   "id": "gharib:al-mahi",
+   "istilah": "Al-Mahi",
+   "penjelasan": "Al-Mahi ialah yang menghapus.",
+   "hadis": [
+    "bukhari:3532"
+   ]
+  },
+  {
+   "id": "gharib:al-majaa-ah",
+   "istilah": "Al-majaa'ah",
+   "penjelasan": "Al-majaa'ah ialah rasa lapar; maksudnya, radha'ah yang menimbulkan hubungan mahram ialah penyusuan pada masa bayi, ketika susu menghilangkan laparnya.",
+   "hadis": [
+    "bukhari:2647"
+   ]
+  },
+  {
+   "id": "gharib:al-majan-al-muthraqah",
+   "istilah": "Al-majan al-muthraqah",
+   "penjelasan": "Al-majan al-muthraqah ialah perisai-perisai yang dilapisi dan ditempa.",
+   "hadis": [
+    "bukhari:3587",
+    "bukhari:3588",
+    "bukhari:3589",
+    "bukhari:3590",
+    "bukhari:3592"
+   ]
+  },
+  {
+   "id": "gharib:al-majann-al-muthraqah",
+   "istilah": "Al-majann al-muthraqah",
+   "penjelasan": "Al-majann al-muthraqah ialah perisai-perisai yang dilapisi kulit.",
+   "hadis": [
+    "bukhari:2927",
+    "bukhari:2928",
+    "bukhari:2929"
+   ]
+  },
+  {
+   "id": "gharib:al-makhzumiyah",
+   "istilah": "Al-Makhzumiyah",
+   "penjelasan": "Al-Makhzumiyah ialah perempuan dari Bani Makhzum.",
+   "hadis": [
+    "bukhari:3732",
+    "bukhari:3733"
+   ]
+  },
+  {
+   "id": "gharib:al-mala",
+   "istilah": "Al-mala'",
+   "penjelasan": "Al-mala' ialah para pembesar atau tokoh utama suatu kaum.",
+   "hadis": [
+    "bukhari:3185"
+   ]
+  },
+  {
+   "id": "gharib:al-masy-amah",
+   "istilah": "Al-masy'amah",
+   "penjelasan": "Al-masy'amah ialah golongan kiri. 3498.",
+   "hadis": [
+    "bukhari:3499"
+   ]
+  },
+  {
+   "id": "gharib:al-math-un",
+   "istilah": "Al-math'un",
+   "penjelasan": "Al-math'un ialah orang yang meninggal karena tha'un, yaitu wabah penyakit menular.",
+   "hadis": [
+    "bukhari:2829"
+   ]
+  },
+  {
+   "id": "gharib:al-mawali",
+   "istilah": "Al-mawali",
+   "penjelasan": "Al-mawali ialah orang-orang yang berada dalam ikatan wala', di antaranya bekas budak yang dimerdekakan.",
+   "hadis": [
+    "bukhari:3133"
+   ]
+  },
+  {
+   "id": "gharib:al-mighfar",
+   "istilah": "Al-mighfar",
+   "penjelasan": "Al-mighfar ialah pelindung kepala dari rajutan logam.",
+   "hadis": [
+    "bukhari:2731",
+    "bukhari:2732"
+   ]
+  },
+  {
+   "id": "gharib:al-mikhraf",
+   "istilah": "Al-mikhraf",
+   "penjelasan": "Al-mikhraf ialah kebun kurma yang dipetik buahnya.",
+   "hadis": [
+    "bukhari:2762"
+   ]
+  },
+  {
+   "id": "gharib:al-mirbad",
+   "istilah": "Al-mirbad",
+   "penjelasan": "Al-mirbad ialah tempat menjemur kurma.",
+   "hadis": [
+    "bukhari:2709"
+   ]
+  },
+  {
+   "id": "gharib:al-mu-thi",
+   "istilah": "Al-Mu'thi",
+   "penjelasan": "Al-Mu'thi ialah Yang Maha Pemberi.",
+   "hadis": [
+    "bukhari:3116"
+   ]
+  },
+  {
+   "id": "gharib:al-mubiqat",
+   "istilah": "Al-mubiqat",
+   "penjelasan": "Al-mubiqat ialah perkara-perkara yang membinasakan.",
+   "hadis": [
+    "bukhari:2766"
+   ]
+  },
+  {
+   "id": "gharib:al-mudda-a-alaih",
+   "istilah": "Al-mudda'a 'alaih",
+   "penjelasan": "Al-mudda'a 'alaih adalah pihak yang terhadapnya diajukan tuduhan atau tuntutan.",
+   "hadis": [
+    "bukhari:2514"
+   ]
+  },
+  {
+   "id": "gharib:al-mudda-a-alaihi",
+   "istilah": "Al-mudda'a 'alaihi",
+   "penjelasan": "Al-mudda'a 'alaihi adalah pihak yang dituntut atau digugat.",
+   "hadis": [
+    "bukhari:2668"
+   ]
+  },
+  {
+   "id": "gharib:al-mudhin",
+   "istilah": "Al-mudhin",
+   "penjelasan": "Al-mudhin ialah orang yang berkompromi dan tidak menegakkan hukum.",
+   "hadis": [
+    "bukhari:2686"
+   ]
+  },
+  {
+   "id": "gharib:al-mudyah",
+   "istilah": "Al-mudyah",
+   "penjelasan": "Al-mudyah ialah pisau besar yang biasa disebut demikian oleh Abu Hurairah dan kaumnya.",
+   "hadis": [
+    "bukhari:3426",
+    "bukhari:3427"
+   ]
+  },
+  {
+   "id": "gharib:al-muhajir",
+   "istilah": "Al-muhajir",
+   "penjelasan": "Al-muhajir di sini ialah penduduk yang menetap di kota.",
+   "hadis": [
+    "bukhari:2727"
+   ]
+  },
+  {
+   "id": "gharib:al-muhshanat",
+   "istilah": "Al-muhshanat",
+   "penjelasan": "Al-muhshanat ialah perempuan-perempuan yang terjaga kesuciannya.",
+   "hadis": [
+    "bukhari:2766"
+   ]
+  },
+  {
+   "id": "gharib:al-muqayyar",
+   "istilah": "Al-muqayyar",
+   "penjelasan": "Al-muqayyar ialah wadah yang dilapisi qir, bahan seperti ter.",
+   "hadis": [
+    "bukhari:3492",
+    "bukhari:3510"
+   ]
+  },
+  {
+   "id": "gharib:al-muta-alli",
+   "istilah": "Al-muta'alli",
+   "penjelasan": "Al-muta'alli ialah orang yang bersumpah.",
+   "hadis": [
+    "bukhari:2705"
+   ]
+  },
+  {
+   "id": "gharib:al-muzaffat",
+   "istilah": "Al-muzaffat",
+   "penjelasan": "Al-muzaffat ialah wadah yang dilapisi zift, bahan seperti ter.",
+   "hadis": [
+    "bukhari:3492"
+   ]
+  },
+  {
+   "id": "gharib:al-qadum",
+   "istilah": "Al-qadum",
+   "penjelasan": "Al-qadum ialah kapak.",
+   "hadis": [
+    "bukhari:3356"
+   ]
+  },
+  {
+   "id": "gharib:al-qahqara",
+   "istilah": "Al-qahqara",
+   "penjelasan": "Al-qahqara ialah berjalan mundur tanpa membalikkan badan.",
+   "hadis": [
+    "bukhari:2690"
+   ]
+  },
+  {
+   "id": "gharib:al-qirab",
+   "istilah": "Al-qirab",
+   "penjelasan": "Al-qirab ialah sarung pedang dan sejenisnya.",
+   "hadis": [
+    "bukhari:2698",
+    "bukhari:2699"
+   ]
+  },
+  {
+   "id": "gharib:al-qurra",
+   "istilah": "Al-qurra'",
+   "penjelasan": "Al-qurra' ialah para pembaca dan penghafal Al-Qur'an.",
+   "hadis": [
+    "bukhari:3064"
+   ]
+  },
+  {
+   "id": "gharib:al-uluwwah-dan-al-anjuj",
+   "istilah": "Al-uluwwah dan al-anjuj",
+   "penjelasan": "Al-uluwwah dan al-anjuj ialah kayu gaharu harum yang dibakar untuk wewangian.",
+   "hadis": [
+    "bukhari:3327"
+   ]
+  },
+  {
+   "id": "gharib:al-wabar",
+   "istilah": "Al-wabar",
+   "penjelasan": "Al-wabar ialah bulu unta; penduduk al-wabar ialah penghuni kemah dari bulu.",
+   "hadis": [
+    "bukhari:3301",
+    "bukhari:3498"
+   ]
+  },
+  {
+   "id": "gharib:al-wali",
+   "istilah": "Al-wali",
+   "penjelasan": "Al-wali di sini ialah pengurus anak yatim dan hartanya.",
+   "hadis": [
+    "bukhari:2767"
+   ]
+  },
+  {
+   "id": "gharib:al-waqif",
+   "istilah": "Al-waqif",
+   "penjelasan": "Al-waqif ialah orang yang mewakafkan hartanya.",
+   "hadis": [
+    "bukhari:2778"
+   ]
+  },
+  {
+   "id": "gharib:al-wariq",
+   "istilah": "Al-wariq",
+   "penjelasan": "Al-wariq ialah uang perak.",
+   "hadis": [
+    "bukhari:2722"
+   ]
+  },
+  {
+   "id": "gharib:al-wasath",
+   "istilah": "al-wasath",
+   "penjelasan": "Al-wasath di sini ditafsirkan dalam hadis sebagai al-'adl, yaitu adil.",
+   "hadis": [
+    "bukhari:3339"
+   ]
+  },
+  {
+   "id": "gharib:al-wazagh",
+   "istilah": "Al-wazagh",
+   "penjelasan": "Al-wazagh ialah cecak.",
+   "hadis": [
+    "bukhari:3306",
+    "bukhari:3359"
+   ]
+  },
+  {
+   "id": "gharib:al-wishal-pada-rambut",
+   "istilah": "Al-wishal pada rambut",
+   "penjelasan": "Al-wishal pada rambut ialah menyambung rambut dengan rambut lain.",
+   "hadis": [
+    "bukhari:3488"
+   ]
+  },
+  {
+   "id": "gharib:al-yaqin",
+   "istilah": "Al-yaqin",
+   "penjelasan": "Al-yaqin di sini ialah kematian, perkara yang pasti datang.",
+   "hadis": [
+    "bukhari:2687"
+   ]
+  },
+  {
+   "id": "gharib:alhan",
+   "istilah": "Alhan",
+   "penjelasan": "Alhan ialah lebih pandai dan fasih menyampaikan hujah sehingga tampak benar.",
+   "hadis": [
+    "bukhari:2680"
+   ]
+  },
+  {
+   "id": "gharib:allah",
+   "istilah": "Allah",
+   "penjelasan": "Belilah diri kalian dari Allah maksudnya selamatkanlah diri kalian dari azab Allah dengan iman dan ketaatan.",
+   "hadis": [
+    "bukhari:3527"
+   ]
+  },
+  {
+   "id": "gharib:amad",
+   "istilah": "Amad",
+   "penjelasan": "Amad ialah batas akhir.",
+   "hadis": [
+    "bukhari:2869",
+    "bukhari:2870"
+   ]
+  },
+  {
+   "id": "gharib:amah",
+   "istilah": "Amah",
+   "penjelasan": "Amah ialah budak perempuan.",
+   "hadis": [
+    "bukhari:2745",
+    "bukhari:3011"
+   ]
+  },
+  {
+   "id": "gharib:amhaq",
+   "istilah": "Amhaq",
+   "penjelasan": "Amhaq ialah putih pucat yang tidak bercampur warna lain.",
+   "hadis": [
+    "bukhari:3547"
+   ]
+  },
+  {
+   "id": "gharib:amir",
+   "istilah": "Amir",
+   "penjelasan": "Amir ialah pemimpin yang diberi wewenang memerintah.",
+   "hadis": [
+    "bukhari:2956",
+    "bukhari:2957",
+    "bukhari:3667",
+    "bukhari:3668"
+   ]
+  },
+  {
+   "id": "gharib:amma-ba-du",
+   "istilah": "Amma ba'du",
+   "penjelasan": "Amma ba'du adalah ungkapan pembuka yang berarti adapun setelah itu.",
+   "hadis": [
+    "bukhari:2583",
+    "bukhari:2584",
+    "bukhari:2607",
+    "bukhari:2940",
+    "bukhari:3696",
+    "bukhari:3729"
+   ]
+  },
+  {
+   "id": "gharib:amshar",
+   "istilah": "Amshar",
+   "penjelasan": "Amshar ialah kota-kota besar.",
+   "hadis": [
+    "bukhari:3700"
+   ]
+  },
+  {
+   "id": "gharib:an-na-iyah",
+   "istilah": "An-na'iyah",
+   "penjelasan": "An-na'iyah ialah penyeru yang mengumumkan kematian.",
+   "hadis": [
+    "bukhari:3022"
+   ]
+  },
+  {
+   "id": "gharib:an-najisy",
+   "istilah": "An-najisy",
+   "penjelasan": "An-najisy ialah orang yang menaikkan tawaran harga tanpa bermaksud membeli, untuk menipu pembeli lain agar membeli dengan harga lebih tinggi.",
+   "hadis": [
+    "bukhari:2675"
+   ]
+  },
+  {
+   "id": "gharib:an-najsy",
+   "istilah": "An-najsy",
+   "penjelasan": "An-najsy ialah menaikkan tawaran tanpa niat membeli untuk mengelabui pembeli.",
+   "hadis": [
+    "bukhari:2723",
+    "bukhari:2727"
+   ]
+  },
+  {
+   "id": "gharib:an-namus",
+   "istilah": "An-namus",
+   "penjelasan": "An-namus ialah penyimpan rahasia yang menyampaikan wahyu; yang dimaksud di sini adalah Jibril.",
+   "hadis": [
+    "bukhari:3392"
+   ]
+  },
+  {
+   "id": "gharib:an-naqir",
+   "istilah": "An-naqir",
+   "penjelasan": "An-naqir adalah batang pohon kurma yang dilubangi untuk dijadikan wadah nabidz.",
+   "hadis": [
+    "bukhari:3510"
+   ]
+  },
+  {
+   "id": "gharib:an-nashab",
+   "istilah": "An-nashab",
+   "penjelasan": "An-nashab ialah kepayahan atau keletihan.",
+   "hadis": [
+    "bukhari:3278"
+   ]
+  },
+  {
+   "id": "gharib:an-nashsh",
+   "istilah": "An-nashsh",
+   "penjelasan": "An-nashsh ialah laju yang lebih cepat daripada al-'anaq.",
+   "hadis": [
+    "bukhari:2999"
+   ]
+  },
+  {
+   "id": "gharib:an-nida",
+   "istilah": "An-nida'",
+   "penjelasan": "An-nida' ialah azan, panggilan untuk salat.",
+   "hadis": [
+    "bukhari:2689"
+   ]
+  },
+  {
+   "id": "gharib:an-nushh",
+   "istilah": "An-nushh",
+   "penjelasan": "An-nushh ialah ketulusan dan menghendaki kebaikan bagi orang yang dinasihati.",
+   "hadis": [
+    "bukhari:2714",
+    "bukhari:2715"
+   ]
+  },
+  {
+   "id": "gharib:anak-lidah",
+   "istilah": "Anak lidah",
+   "penjelasan": "Anak lidah adalah daging yang berada di bagian belakang mulut, di atas tenggorokan.",
+   "hadis": [
+    "bukhari:2617"
+   ]
+  },
+  {
+   "id": "gharib:anmath",
+   "istilah": "Anmath",
+   "penjelasan": "Anmath ialah alas atau hamparan yang mempunyai bulu tipis.",
+   "hadis": [
+    "bukhari:3631"
+   ]
+  },
+  {
+   "id": "gharib:anuk",
+   "istilah": "Anuk",
+   "penjelasan": "Anuk ialah timbal.",
+   "hadis": [
+    "bukhari:2909"
+   ]
+  },
+  {
+   "id": "gharib:aqbiyah",
+   "istilah": "Aqbiyah",
+   "penjelasan": "Aqbiyah adalah bentuk jamak dari qaba', yaitu jubah luar yang dikenakan di atas pakaian.",
+   "hadis": [
+    "bukhari:2599"
+   ]
+  },
+  {
+   "id": "gharib:aqbyah",
+   "istilah": "Aqbyah",
+   "penjelasan": "Aqbyah ialah jamak qaba, pakaian luar.",
+   "hadis": [
+    "bukhari:3127"
+   ]
+  },
+  {
+   "id": "gharib:aqith",
+   "istilah": "Aqith",
+   "penjelasan": "Aqith ialah susu yang dikeringkan.",
+   "hadis": [
+    "bukhari:2575"
+   ]
+  },
+  {
+   "id": "gharib:aqra",
+   "istilah": "Aqra'",
+   "penjelasan": "Aqra' ialah orang yang botak, rambut kepalanya rontok.",
+   "hadis": [
+    "bukhari:3464"
+   ]
+  },
+  {
+   "id": "gharib:aqtab",
+   "istilah": "Aqtab",
+   "penjelasan": "Aqtab ialah pelana-pelana unta.",
+   "hadis": [
+    "bukhari:2730"
+   ]
+  },
+  {
+   "id": "gharib:ar-rafiq-al-a-la",
+   "istilah": "Ar-rafiq al-a'la",
+   "penjelasan": "Ar-rafiq al-a'la ialah teman yang tertinggi, yakni para nabi dan orang-orang saleh yang berada di tempat yang tertinggi di sisi Allah.",
+   "hadis": [
+    "bukhari:3669",
+    "bukhari:3670"
+   ]
+  },
+  {
+   "id": "gharib:ar-raha",
+   "istilah": "Ar-raha",
+   "penjelasan": "Ar-raha ialah alat penggiling tangan.",
+   "hadis": [
+    "bukhari:3113"
+   ]
+  },
+  {
+   "id": "gharib:ar-rajm",
+   "istilah": "Ar-rajm",
+   "penjelasan": "Ar-rajm ialah hukum rajam.",
+   "hadis": [
+    "bukhari:2724",
+    "bukhari:2725"
+   ]
+  },
+  {
+   "id": "gharib:ar-ramiyyah",
+   "istilah": "Ar-ramiyyah",
+   "penjelasan": "Ar-ramiyyah ialah hewan yang menjadi sasaran buruan.",
+   "hadis": [
+    "bukhari:3610",
+    "bukhari:3611"
+   ]
+  },
+  {
+   "id": "gharib:ar-rayah",
+   "istilah": "Ar-rayah",
+   "penjelasan": "Ar-rayah ialah bendera.",
+   "hadis": [
+    "bukhari:2975",
+    "bukhari:2976"
+   ]
+  },
+  {
+   "id": "gharib:ar-rayyan",
+   "istilah": "Ar-Rayyan",
+   "penjelasan": "Ar-Rayyan ialah nama pintu surga untuk orang-orang yang berpuasa; akar katanya berkaitan dengan tidak haus.",
+   "hadis": [
+    "bukhari:3257",
+    "bukhari:3666"
+   ]
+  },
+  {
+   "id": "gharib:ar-riqab",
+   "istilah": "ar-riqab",
+   "penjelasan": "Ar-riqab secara harfiah berarti leher-leher; maksudnya budak-budak yang dimerdekakan.",
+   "hadis": [
+    "bukhari:2518",
+    "bukhari:2737",
+    "bukhari:2764",
+    "bukhari:2772"
+   ]
+  },
+  {
+   "id": "gharib:ar-riyy",
+   "istilah": "Ar-riyy",
+   "penjelasan": "Ar-riyy ialah rasa puas setelah minum.",
+   "hadis": [
+    "bukhari:3681"
+   ]
+  },
+  {
+   "id": "gharib:ar-ru-b",
+   "istilah": "Ar-ru'b",
+   "penjelasan": "Ar-ru'b ialah rasa gentar.",
+   "hadis": [
+    "bukhari:2977"
+   ]
+  },
+  {
+   "id": "gharib:ar-rudda",
+   "istilah": "Ar-rudda'",
+   "penjelasan": "Ar-rudda' ialah orang-orang rendahan; maksudnya hari kebinasaan bagi mereka.",
+   "hadis": [
+    "bukhari:3041"
+   ]
+  },
+  {
+   "id": "gharib:ar-ruhadha",
+   "istilah": "Ar-ruhadha'",
+   "penjelasan": "Ar-ruhadha' ialah keringat yang banyak.",
+   "hadis": [
+    "bukhari:2842"
+   ]
+  },
+  {
+   "id": "gharib:ar-rum",
+   "istilah": "Ar-Rum",
+   "penjelasan": "Ar-Rum ialah bangsa Romawi yang wilayahnya berada di utara Jazirah Arab.",
+   "hadis": [
+    "bukhari:3067",
+    "bukhari:3068"
+   ]
+  },
+  {
+   "id": "gharib:ar-rumaisha",
+   "istilah": "Ar-Rumaisha'",
+   "penjelasan": "Ar-Rumaisha' ialah julukan istri Abu Thalhah, diambil dari ramash, yaitu tahi mata.",
+   "hadis": [
+    "bukhari:3679"
+   ]
+  },
+  {
+   "id": "gharib:ardhal-al-umur",
+   "istilah": "Ardhal al-'umur",
+   "penjelasan": "Ardhal al-'umur ialah usia yang sangat tua hingga lemah akal dan pikun.",
+   "hadis": [
+    "bukhari:2822"
+   ]
+  },
+  {
+   "id": "gharib:armak",
+   "istilah": "Armak",
+   "penjelasan": "Armak ialah warna merah yang bercampur hitam.",
+   "hadis": [
+    "bukhari:2861"
+   ]
+  },
+  {
+   "id": "gharib:arsy",
+   "istilah": "Arsy",
+   "penjelasan": "Arsy ialah ganti rugi atas luka atau anggota badan.",
+   "hadis": [
+    "bukhari:2703",
+    "bukhari:2805",
+    "bukhari:2806",
+    "bukhari:3194"
+   ]
+  },
+  {
+   "id": "gharib:as-sa-ah",
+   "istilah": "As-sa'ah",
+   "penjelasan": "As-sa'ah ialah hari kiamat.",
+   "hadis": [
+    "bukhari:3176",
+    "bukhari:3688"
+   ]
+  },
+  {
+   "id": "gharib:as-sa-ibah",
+   "istilah": "As-sa'ibah",
+   "penjelasan": "As-sa'ibah ialah unta yang dilepaskan untuk tuhan-tuhan mereka dan tidak dibebani apa pun; as-sawa'ib ialah jamaknya.",
+   "hadis": [
+    "bukhari:3521"
+   ]
+  },
+  {
+   "id": "gharib:as-sabu",
+   "istilah": "as-sabu'",
+   "penjelasan": "Yaum as-sabu' ditafsirkan sebagai hari ketika ternak dibiarkan tanpa penjaga; ada pula tafsiran bahwa yang dimaksud adalah hari ketika binatang buas menyerang ternak itu.",
+   "hadis": [
+    "bukhari:3471"
+   ]
+  },
+  {
+   "id": "gharib:as-sakinah",
+   "istilah": "As-sakinah",
+   "penjelasan": "As-sakinah ialah ketenangan yang Allah turunkan ke dalam hati.",
+   "hadis": [
+    "bukhari:2837",
+    "bukhari:3614"
+   ]
+  },
+  {
+   "id": "gharib:as-sam",
+   "istilah": "As-sam",
+   "penjelasan": "As-sam ialah kematian.",
+   "hadis": [
+    "bukhari:2935"
+   ]
+  },
+  {
+   "id": "gharib:as-sikkin",
+   "istilah": "As-sikkin",
+   "penjelasan": "As-sikkin ialah pisau.",
+   "hadis": [
+    "bukhari:3426",
+    "bukhari:3427"
+   ]
+  },
+  {
+   "id": "gharib:as-siman",
+   "istilah": "As-siman",
+   "penjelasan": "As-siman ialah kegemukan yang tampak pada badan.",
+   "hadis": [
+    "bukhari:2651"
+   ]
+  },
+  {
+   "id": "gharib:as-sunh",
+   "istilah": "As-Sunh",
+   "penjelasan": "As-Sunh ialah permukiman Bani al-Harits bin al-Khazraj.",
+   "hadis": [
+    "bukhari:3667",
+    "bukhari:3668"
+   ]
+  },
+  {
+   "id": "gharib:asarir",
+   "istilah": "Asarir",
+   "penjelasan": "Asarir ialah garis-garis pada wajah.",
+   "hadis": [
+    "bukhari:3555"
+   ]
+  },
+  {
+   "id": "gharib:ash-sha-id",
+   "istilah": "Ash-sha'id",
+   "penjelasan": "Ash-sha'id ialah tanah yang dipakai untuk bertayamum.",
+   "hadis": [
+    "bukhari:3571"
+   ]
+  },
+  {
+   "id": "gharib:ash-shaba",
+   "istilah": "Ash-shaba",
+   "penjelasan": "Ash-shaba ialah angin yang bertiup dari arah timur.",
+   "hadis": [
+    "bukhari:3205",
+    "bukhari:3343"
+   ]
+  },
+  {
+   "id": "gharib:ash-shabi",
+   "istilah": "Ash-shabi'",
+   "penjelasan": "Ash-shabi' ialah orang yang berpindah dari agamanya kepada agama lain.",
+   "hadis": [
+    "bukhari:3522"
+   ]
+  },
+  {
+   "id": "gharib:ash-shadiq-al-mashduq",
+   "istilah": "Ash-shadiq al-mashduq",
+   "penjelasan": "Ash-shadiq al-mashduq ialah yang benar lagi dibenarkan, maksudnya Nabi ﷺ.",
+   "hadis": [
+    "bukhari:3180",
+    "bukhari:3208",
+    "bukhari:3605"
+   ]
+  },
+  {
+   "id": "gharib:ash-shakhb",
+   "istilah": "Ash-shakhb",
+   "penjelasan": "Ash-shakhb ialah suara gaduh.",
+   "hadis": [
+    "bukhari:2978"
+   ]
+  },
+  {
+   "id": "gharib:ash-shalah-al-wustha",
+   "istilah": "Ash-shalah al-wustha",
+   "penjelasan": "Ash-shalah al-wustha ialah salat pertengahan.",
+   "hadis": [
+    "bukhari:2931"
+   ]
+  },
+  {
+   "id": "gharib:ash-sharikh",
+   "istilah": "Ash-sharikh",
+   "penjelasan": "Ash-sharikh ialah orang yang datang berteriak meminta pertolongan atau memberitakan datangnya musuh.",
+   "hadis": [
+    "bukhari:3632"
+   ]
+  },
+  {
+   "id": "gharib:ash-shirm",
+   "istilah": "Ash-shirm",
+   "penjelasan": "Ash-shirm ialah kelompok masyarakat atau sekumpulan rumah.",
+   "hadis": [
+    "bukhari:3571"
+   ]
+  },
+  {
+   "id": "gharib:ashhab-ash-shuffah",
+   "istilah": "Ashhab ash-shuffah",
+   "penjelasan": "Ashhab ash-shuffah ialah para sahabat fakir yang tinggal di serambi Masjid Nabawi.",
+   "hadis": [
+    "bukhari:3581"
+   ]
+  },
+  {
+   "id": "gharib:asnan-al-ibil",
+   "istilah": "Asnan al-ibil",
+   "penjelasan": "Asnan al-ibil ialah ketentuan umur unta, antara lain dalam diyat.",
+   "hadis": [
+    "bukhari:3172"
+   ]
+  },
+  {
+   "id": "gharib:astar",
+   "istilah": "Astar",
+   "penjelasan": "Astar ialah kain penutup Ka'bah.",
+   "hadis": [
+    "bukhari:3044"
+   ]
+  },
+  {
+   "id": "gharib:aswidah",
+   "istilah": "Aswidah",
+   "penjelasan": "Aswidah ialah sosok-sosok yang terlihat dari jauh.",
+   "hadis": [
+    "bukhari:3342"
+   ]
+  },
+  {
+   "id": "gharib:asy-syafaq",
+   "istilah": "Asy-syafaq",
+   "penjelasan": "Asy-syafaq ialah cahaya merah di langit setelah matahari terbenam.",
+   "hadis": [
+    "bukhari:3000"
+   ]
+  },
+  {
+   "id": "gharib:at-tahjir",
+   "istilah": "At-tahjir",
+   "penjelasan": "At-tahjir ialah bersegera datang untuk salat.",
+   "hadis": [
+    "bukhari:2689"
+   ]
+  },
+  {
+   "id": "gharib:at-talaqqi",
+   "istilah": "At-talaqqi",
+   "penjelasan": "At-talaqqi ialah mencegat pedagang sebelum sampai di pasar.",
+   "hadis": [
+    "bukhari:2727"
+   ]
+  },
+  {
+   "id": "gharib:at-tashfih",
+   "istilah": "At-tashfih",
+   "penjelasan": "At-tashfih ialah bertepuk tangan sebagai isyarat dalam salat.",
+   "hadis": [
+    "bukhari:2690"
+   ]
+  },
+  {
+   "id": "gharib:at-tashriyah",
+   "istilah": "At-tashriyah",
+   "penjelasan": "At-tashriyah ialah menahan susu di ambing hewan agar tampak banyak susunya.",
+   "hadis": [
+    "bukhari:2727"
+   ]
+  },
+  {
+   "id": "gharib:at-tayammum",
+   "istilah": "At-tayammum",
+   "penjelasan": "At-tayammum ialah bersuci dengan debu yang suci ketika tidak ada air atau tidak mampu menggunakannya.",
+   "hadis": [
+    "bukhari:3672"
+   ]
+  },
+  {
+   "id": "gharib:ath-thanafis",
+   "istilah": "Ath-thanafis",
+   "penjelasan": "Ath-thanafis ialah permadani-permadani.",
+   "hadis": [
+    "bukhari:3682"
+   ]
+  },
+  {
+   "id": "gharib:ath-thawaghit",
+   "istilah": "Ath-thawaghit",
+   "penjelasan": "Ath-thawaghit ialah berhala-berhala yang disembah selain Allah.",
+   "hadis": [
+    "bukhari:3521"
+   ]
+  },
+  {
+   "id": "gharib:atsarah",
+   "istilah": "Atsarah",
+   "penjelasan": "Atsarah ialah pengutamaan orang lain atas seseorang dalam urusan dunia.",
+   "hadis": [
+    "bukhari:3147",
+    "bukhari:3603"
+   ]
+  },
+  {
+   "id": "gharib:atsrah",
+   "istilah": "Atsrah",
+   "penjelasan": "Atsrah ialah pengutamaan diri atau kelompok sendiri atas orang lain dalam urusan dunia.",
+   "hadis": [
+    "bukhari:3163"
+   ]
+  },
+  {
+   "id": "gharib:awabid",
+   "istilah": "awabid",
+   "penjelasan": "Awabid: sifat liar dan lari menjauh seperti binatang liar.",
+   "hadis": [
+    "bukhari:2507",
+    "bukhari:3075"
+   ]
+  },
+  {
+   "id": "gharib:awaq",
+   "istilah": "Awaq",
+   "penjelasan": "Awaq ialah jamak dari waqiyyah.",
+   "hadis": [
+    "bukhari:2718",
+    "bukhari:2729",
+    "bukhari:2861"
+   ]
+  },
+  {
+   "id": "gharib:awdaj",
+   "istilah": "Awdaj",
+   "penjelasan": "Awdaj ialah urat-urat besar di sisi leher yang membengkak ketika marah.",
+   "hadis": [
+    "bukhari:3282"
+   ]
+  },
+  {
+   "id": "gharib:ayat",
+   "istilah": "Ayat",
+   "penjelasan": "Ayat ialah tanda kebesaran Allah yang menunjukkan kebenaran Nabi-Nya.",
+   "hadis": [
+    "bukhari:3637"
+   ]
+  },
+  {
+   "id": "gharib:az-zahf",
+   "istilah": "Az-zahf",
+   "penjelasan": "Az-zahf ialah pertempuran.",
+   "hadis": [
+    "bukhari:2766"
+   ]
+  },
+  {
+   "id": "gharib:az-zamharir",
+   "istilah": "Az-zamharir",
+   "penjelasan": "Az-zamharir ialah dingin yang sangat menusuk.",
+   "hadis": [
+    "bukhari:3260"
+   ]
+  },
+  {
+   "id": "gharib:az-zur",
+   "istilah": "Az-zur",
+   "penjelasan": "Az-zur ialah kepalsuan atau kedustaan.",
+   "hadis": [
+    "bukhari:3488"
+   ]
+  },
+  {
+   "id": "gharib:az-zuthth",
+   "istilah": "Az-Zuthth",
+   "penjelasan": "Az-Zuthth ialah suatu kelompok manusia yang dikenal bertubuh tinggi dan tidak gemuk.",
+   "hadis": [
+    "bukhari:3438"
+   ]
+  },
+  {
+   "id": "gharib:azh-zha-inah",
+   "istilah": "Azh-zha'inah",
+   "penjelasan": "Azh-zha'inah ialah perempuan yang berada dalam sekedup di atas unta.",
+   "hadis": [
+    "bukhari:3595"
+   ]
+  },
+  {
+   "id": "gharib:azhar",
+   "istilah": "Azhar",
+   "penjelasan": "Azhar ialah warna yang cerah dan terang.",
+   "hadis": [
+    "bukhari:3547"
+   ]
+  },
+  {
+   "id": "gharib:azwad",
+   "istilah": "Azwad",
+   "penjelasan": "Azwad ialah bekal-bekal perjalanan.",
+   "hadis": [
+    "bukhari:2982"
+   ]
+  },
+  {
+   "id": "gharib:ba-ts",
+   "istilah": "Ba'ts",
+   "penjelasan": "Ba'ts ialah pasukan yang diutus untuk suatu tugas.",
+   "hadis": [
+    "bukhari:2954",
+    "bukhari:3016"
+   ]
+  },
+  {
+   "id": "gharib:ba-ts-an-nar",
+   "istilah": "Ba'ts an-nar",
+   "penjelasan": "Ba'ts an-nar ialah rombongan yang dikeluarkan untuk neraka.",
+   "hadis": [
+    "bukhari:3348"
+   ]
+  },
+  {
+   "id": "gharib:badanah",
+   "istilah": "Badanah",
+   "penjelasan": "Badanah ialah unta yang disiapkan untuk kurban.",
+   "hadis": [
+    "bukhari:2754"
+   ]
+  },
+  {
+   "id": "gharib:badh-ah",
+   "istilah": "Badh'ah",
+   "penjelasan": "Badh'ah ialah bagian dari diri seseorang.",
+   "hadis": [
+    "bukhari:3714",
+    "bukhari:3729"
+   ]
+  },
+  {
+   "id": "gharib:baghal",
+   "istilah": "Baghal",
+   "penjelasan": "Baghal ialah hewan peranakan kuda dan keledai.",
+   "hadis": [
+    "bukhari:3161",
+    "bukhari:3207"
+   ]
+  },
+  {
+   "id": "gharib:baghi",
+   "istilah": "Baghi",
+   "penjelasan": "Baghi ialah perempuan pezina.",
+   "hadis": [
+    "bukhari:3467"
+   ]
+  },
+  {
+   "id": "gharib:baghlah",
+   "istilah": "Baghlah",
+   "penjelasan": "Baghlah ialah bagal betina, peranakan kuda dan keledai.",
+   "hadis": [
+    "bukhari:2739",
+    "bukhari:3042"
+   ]
+  },
+  {
+   "id": "gharib:bahr",
+   "istilah": "bahr",
+   "penjelasan": "Bahr secara harfiah berarti laut; maksudnya kuda itu luas langkah larinya.",
+   "hadis": [
+    "bukhari:2820",
+    "bukhari:2857",
+    "bukhari:2968",
+    "bukhari:2969"
+   ]
+  },
+  {
+   "id": "gharib:bahr-dalam-konteks-kuda",
+   "istilah": "Bahr dalam konteks kuda",
+   "penjelasan": "Bahr dalam konteks kuda ialah sangat cepat dan luas langkah larinya.",
+   "hadis": [
+    "bukhari:2862",
+    "bukhari:2867"
+   ]
+  },
+  {
+   "id": "gharib:bahr-secara-harfiah",
+   "istilah": "Bahr secara harfiah",
+   "penjelasan": "Bahr secara harfiah ialah laut; maksudnya kuda itu luas dan cepat larinya.",
+   "hadis": [
+    "bukhari:3040"
+   ]
+  },
+  {
+   "id": "gharib:bai-ah",
+   "istilah": "Bai'ah",
+   "penjelasan": "Bai'ah ialah janji setia yang diberikan kepada pemimpin.",
+   "hadis": [
+    "bukhari:3455"
+   ]
+  },
+  {
+   "id": "gharib:bai-at-ar-ridhwan",
+   "istilah": "Bai'at ar-Ridhwan",
+   "penjelasan": "Bai'at ar-Ridhwan ialah baiat para sahabat kepada Nabi ﷺ di Hudaibiyah.",
+   "hadis": [
+    "bukhari:3698"
+   ]
+  },
+  {
+   "id": "gharib:baiat",
+   "istilah": "Baiat",
+   "penjelasan": "Baiat ialah janji setia yang diberikan kepada pemimpin.",
+   "hadis": [
+    "bukhari:2958",
+    "bukhari:2959",
+    "bukhari:2960"
+   ]
+  },
+  {
+   "id": "gharib:baida",
+   "istilah": "Baida",
+   "penjelasan": "Baida ialah hanya saja atau kecuali bahwa.",
+   "hadis": [
+    "bukhari:3486"
+   ]
+  },
+  {
+   "id": "gharib:baidar",
+   "istilah": "Baidar",
+   "penjelasan": "Baidar ialah tumpukan kurma di tempat penakaran; jamaknya bayadir.",
+   "hadis": [
+    "bukhari:2781"
+   ]
+  },
+  {
+   "id": "gharib:baidhah",
+   "istilah": "Baidhah",
+   "penjelasan": "Baidhah ialah helm besi pelindung kepala.",
+   "hadis": [
+    "bukhari:2911"
+   ]
+  },
+  {
+   "id": "gharib:bait-al-midras",
+   "istilah": "Bait al-Midras",
+   "penjelasan": "Bait al-Midras ialah tempat orang-orang Yahudi mempelajari kitab mereka.",
+   "hadis": [
+    "bukhari:3167"
+   ]
+  },
+  {
+   "id": "gharib:bakh",
+   "istilah": "Bakh",
+   "penjelasan": "Bakh ialah ungkapan kagum dan pujian.",
+   "hadis": [
+    "bukhari:2758",
+    "bukhari:2769"
+   ]
+  },
+  {
+   "id": "gharib:bakr",
+   "istilah": "Bakr",
+   "penjelasan": "Bakr adalah unta muda jantan.",
+   "hadis": [
+    "bukhari:2610",
+    "bukhari:2611",
+    "bukhari:2973"
+   ]
+  },
+  {
+   "id": "gharib:balwa",
+   "istilah": "Balwa",
+   "penjelasan": "Balwa ialah ujian berat yang menimpa seseorang.",
+   "hadis": [
+    "bukhari:3693",
+    "bukhari:3695"
+   ]
+  },
+  {
+   "id": "gharib:bani-al-ashfar",
+   "istilah": "Bani al-Ashfar",
+   "penjelasan": "Bani al-Ashfar ialah keturunan yang kuning.",
+   "hadis": [
+    "bukhari:2940",
+    "bukhari:2978",
+    "bukhari:3176"
+   ]
+  },
+  {
+   "id": "gharib:bani-arfidah",
+   "istilah": "Bani Arfidah",
+   "penjelasan": "Bani Arfidah ialah julukan bagi orang-orang Habasyah, dan amanlah maksudnya mereka berada dalam rasa aman.",
+   "hadis": [
+    "bukhari:3529"
+   ]
+  },
+  {
+   "id": "gharib:bani-ma-as-sama",
+   "istilah": "Bani ma' as-sama'",
+   "penjelasan": "Bani ma' as-sama' ialah anak-anak air langit.",
+   "hadis": [
+    "bukhari:3358"
+   ]
+  },
+  {
+   "id": "gharib:barash",
+   "istilah": "Barash",
+   "penjelasan": "Barash ialah penyakit kulit berupa bercak putih, yaitu kusta.",
+   "hadis": [
+    "bukhari:3404"
+   ]
+  },
+  {
+   "id": "gharib:bashashah",
+   "istilah": "Bashashah",
+   "penjelasan": "Bashashah ialah kegembiraan dan keceriaan iman.",
+   "hadis": [
+    "bukhari:2941"
+   ]
+  },
+  {
+   "id": "gharib:bathish",
+   "istilah": "Bathish",
+   "penjelasan": "Bathish ialah berpegang dengan sangat erat.",
+   "hadis": [
+    "bukhari:3408"
+   ]
+  },
+  {
+   "id": "gharib:bathn",
+   "istilah": "Bathn",
+   "penjelasan": "Bathn ialah cabang keturunan di bawah kabilah.",
+   "hadis": [
+    "bukhari:3497"
+   ]
+  },
+  {
+   "id": "gharib:bathn-makkah",
+   "istilah": "Bathn Makkah",
+   "penjelasan": "Bathn Makkah ialah bagian tengah kota Makkah.",
+   "hadis": [
+    "bukhari:3698"
+   ]
+  },
+  {
+   "id": "gharib:bawahnya",
+   "istilah": "bawahnya",
+   "penjelasan": "Berada di bawahnya maksudnya menjadi istrinya.",
+   "hadis": [
+    "bukhari:3130"
+   ]
+  },
+  {
+   "id": "gharib:baydar",
+   "istilah": "Baydar",
+   "penjelasan": "Baydar ialah tempat kurma ditumpuk dan dikeringkan.",
+   "hadis": [
+    "bukhari:3580"
+   ]
+  },
+  {
+   "id": "gharib:bayyinah",
+   "istilah": "Bayyinah",
+   "penjelasan": "Bayyinah adalah bukti yang diajukan penggugat untuk membuktikan tuntutannya.",
+   "hadis": [
+    "bukhari:2666",
+    "bukhari:2667"
+   ]
+  },
+  {
+   "id": "gharib:berbuat-fajir",
+   "istilah": "Berbuat fajir",
+   "penjelasan": "Berbuat fajir ialah melampaui batas dalam perselisihan.",
+   "hadis": [
+    "bukhari:3178"
+   ]
+  },
+  {
+   "id": "gharib:berharap",
+   "istilah": "berharap",
+   "penjelasan": "Maksudnya, ia berharap memperoleh kebaikan dan hubungan baik dari Asma'.",
+   "hadis": [
+    "bukhari:2620"
+   ]
+  },
+  {
+   "id": "gharib:bertahallul",
+   "istilah": "bertahallul",
+   "penjelasan": "Tahallul: keluar dari keadaan ihram sehingga hal-hal yang terlarang selama ihram menjadi halal.",
+   "hadis": [
+    "bukhari:2505",
+    "bukhari:2506"
+   ]
+  },
+  {
+   "id": "gharib:bertakhawwudh",
+   "istilah": "Bertakhawwudh",
+   "penjelasan": "Bertakhawwudh di sini ialah bertindak semaunya terhadap harta itu.",
+   "hadis": [
+    "bukhari:3118"
+   ]
+  },
+  {
+   "id": "gharib:bertasyahhud",
+   "istilah": "Bertasyahhud",
+   "penjelasan": "Bertasyahhud ialah mengucapkan dua kalimat syahadat.",
+   "hadis": [
+    "bukhari:3711",
+    "bukhari:3712"
+   ]
+  },
+  {
+   "id": "gharib:bertawassul",
+   "istilah": "Bertawassul",
+   "penjelasan": "Bertawassul ialah memohon kepada Allah dengan perantaraan yang disebutkan dalam doa.",
+   "hadis": [
+    "bukhari:3710"
+   ]
+  },
+  {
+   "id": "gharib:budh-u",
+   "istilah": "Budh'u",
+   "penjelasan": "Budh'u ialah kemaluan; maksudnya telah menikahi perempuan itu.",
+   "hadis": [
+    "bukhari:3124"
+   ]
+  },
+  {
+   "id": "gharib:buhaimah",
+   "istilah": "Buhaimah",
+   "penjelasan": "Buhaimah ialah hewan ternak yang kecil.",
+   "hadis": [
+    "bukhari:3070"
+   ]
+  },
+  {
+   "id": "gharib:buraha",
+   "istilah": "Buraha'",
+   "penjelasan": "Buraha' adalah kepayahan yang menimpa Nabi ﷺ ketika wahyu turun.",
+   "hadis": [
+    "bukhari:2661"
+   ]
+  },
+  {
+   "id": "gharib:burd",
+   "istilah": "Burd",
+   "penjelasan": "Burd ialah kain bergaris yang dipakai sebagai selendang.",
+   "hadis": [
+    "bukhari:3149"
+   ]
+  },
+  {
+   "id": "gharib:burdah",
+   "istilah": "Burdah",
+   "penjelasan": "Burdah ialah kain atau selendang bergaris yang dipakai sebagai pakaian luar.",
+   "hadis": [
+    "bukhari:3161",
+    "bukhari:3612"
+   ]
+  },
+  {
+   "id": "gharib:burnus",
+   "istilah": "Burnus",
+   "penjelasan": "Burnus ialah pakaian bertudung yang menyatu dengan tudungnya.",
+   "hadis": [
+    "bukhari:3700"
+   ]
+  },
+  {
+   "id": "gharib:buthun",
+   "istilah": "Buthun",
+   "penjelasan": "Buthun ialah kabilah-kabilah bagian di dalam suatu kabilah besar.",
+   "hadis": [
+    "bukhari:3525"
+   ]
+  },
+  {
+   "id": "gharib:dabr",
+   "istilah": "Dabr",
+   "penjelasan": "Dabr ialah lebah atau tawon.",
+   "hadis": [
+    "bukhari:3045"
+   ]
+  },
+  {
+   "id": "gharib:dajin",
+   "istilah": "Dajin",
+   "penjelasan": "Dajin ialah hewan yang terbiasa di rumah dan tidak keluar ke tempat penggembalaan, seperti kambing.",
+   "hadis": [
+    "bukhari:2637"
+   ]
+  },
+  {
+   "id": "gharib:dajjal",
+   "istilah": "Dajjal",
+   "penjelasan": "Dajjal ialah pendusta besar yang mengaku-ngaku; di sini bentuk jamaknya dipakai untuk orang-orang yang mengaku sebagai utusan Allah.",
+   "hadis": [
+    "bukhari:3609"
+   ]
+  },
+  {
+   "id": "gharib:dakhan",
+   "istilah": "Dakhan",
+   "penjelasan": "Dakhan ialah kekeruhan, yaitu kebaikan yang tidak bersih dari keburukan.",
+   "hadis": [
+    "bukhari:3606"
+   ]
+  },
+  {
+   "id": "gharib:dalw-bakrah",
+   "istilah": "Dalw bakrah",
+   "penjelasan": "Dalw bakrah ialah timba yang ditarik dengan kerekan.",
+   "hadis": [
+    "bukhari:3682"
+   ]
+  },
+  {
+   "id": "gharib:daraq",
+   "istilah": "Daraq",
+   "penjelasan": "Daraq ialah perisai yang terbuat dari kulit.",
+   "hadis": [
+    "bukhari:2906",
+    "bukhari:2907"
+   ]
+  },
+  {
+   "id": "gharib:dha-if",
+   "istilah": "Dha'if",
+   "penjelasan": "Dha'if di sini ialah orang yang lemah kedudukannya.",
+   "hadis": [
+    "bukhari:3733"
+   ]
+  },
+  {
+   "id": "gharib:dhababah",
+   "istilah": "Dhababah",
+   "penjelasan": "Dhababah ialah kabut tipis.",
+   "hadis": [
+    "bukhari:3614"
+   ]
+  },
+  {
+   "id": "gharib:dhabb",
+   "istilah": "Dhabb",
+   "penjelasan": "Dhabb ialah biawak gurun (uromastyx).",
+   "hadis": [
+    "bukhari:2575",
+    "bukhari:3456"
+   ]
+  },
+  {
+   "id": "gharib:dhafir",
+   "istilah": "Dhafir",
+   "penjelasan": "Dhafir adalah tali yang dianyam atau dipilin.",
+   "hadis": [
+    "bukhari:2555",
+    "bukhari:2556"
+   ]
+  },
+  {
+   "id": "gharib:dhai-ah",
+   "istilah": "Dhai'ah",
+   "penjelasan": "Dhai'ah ialah tanggungan keluarga, yakni anak-anak dan orang-orang lemah yang ditinggalkan.",
+   "hadis": [
+    "bukhari:2704"
+   ]
+  },
+  {
+   "id": "gharib:dhala",
+   "istilah": "Dhala'",
+   "penjelasan": "Dhala' ialah kelemahan dan penyimpangan dari kebenaran.",
+   "hadis": [
+    "bukhari:3145"
+   ]
+  },
+  {
+   "id": "gharib:dharair",
+   "istilah": "Dharair",
+   "penjelasan": "Dharair adalah madu-madu seorang istri, yaitu istri-istri lain suaminya.",
+   "hadis": [
+    "bukhari:2661"
+   ]
+  },
+  {
+   "id": "gharib:dhararah",
+   "istilah": "Dhararah",
+   "penjelasan": "Dhararah ialah kebutaan atau cacat yang menghalangi seseorang.",
+   "hadis": [
+    "bukhari:2831"
+   ]
+  },
+  {
+   "id": "gharib:dharb",
+   "istilah": "Dharb",
+   "penjelasan": "Dharb ialah ramping atau ringan daging badannya.",
+   "hadis": [
+    "bukhari:3394"
+   ]
+  },
+  {
+   "id": "gharib:dhidhi",
+   "istilah": "Dhidhi'",
+   "penjelasan": "Dhidhi' ialah asal dan keturunan.",
+   "hadis": [
+    "bukhari:3344"
+   ]
+  },
+  {
+   "id": "gharib:dhuha",
+   "istilah": "Dhuha",
+   "penjelasan": "Dhuha ialah waktu pagi setelah matahari terbit hingga menjelang tengah hari.",
+   "hadis": [
+    "bukhari:3171"
+   ]
+  },
+  {
+   "id": "gharib:dhurath",
+   "istilah": "Dhurath",
+   "penjelasan": "Dhurath ialah kentut yang bersuara.",
+   "hadis": [
+    "bukhari:3285"
+   ]
+  },
+  {
+   "id": "gharib:di-isti-sa",
+   "istilah": "di-isti'sa'",
+   "penjelasan": "Isti'sa': budak diminta bekerja untuk menebus sisa kemerdekaannya, tanpa dibebani di luar kemampuannya.",
+   "hadis": [
+    "bukhari:2504"
+   ]
+  },
+  {
+   "id": "gharib:di-khumus-kan",
+   "istilah": "di-khumus-kan",
+   "penjelasan": "Di-khumus-kan maksudnya diambil bagian seperlima darinya.",
+   "hadis": [
+    "bukhari:3155"
+   ]
+  },
+  {
+   "id": "gharib:dibaj",
+   "istilah": "Dibaj",
+   "penjelasan": "Dibaj ialah sutera yang halus.",
+   "hadis": [
+    "bukhari:3054",
+    "bukhari:3127",
+    "bukhari:3561"
+   ]
+  },
+  {
+   "id": "gharib:dimas",
+   "istilah": "Dimas",
+   "penjelasan": "Dimas ialah tempat mandi; maksudnya wajahnya bersih dan berseri seakan baru keluar darinya.",
+   "hadis": [
+    "bukhari:3394",
+    "bukhari:3437"
+   ]
+  },
+  {
+   "id": "gharib:dinar",
+   "istilah": "Dinar",
+   "penjelasan": "Dinar adalah mata uang emas.",
+   "hadis": [
+    "bukhari:2517",
+    "bukhari:2734",
+    "bukhari:3129",
+    "bukhari:3180"
+   ]
+  },
+  {
+   "id": "gharib:dinasakh",
+   "istilah": "Dinasakh",
+   "penjelasan": "Dinasakh ialah dihapuskan bacaannya.",
+   "hadis": [
+    "bukhari:2801",
+    "bukhari:2814"
+   ]
+  },
+  {
+   "id": "gharib:dir-qithr",
+   "istilah": "Dir' qithr",
+   "penjelasan": "Dir' qithr adalah pakaian perempuan dari kain kasar yang murah.",
+   "hadis": [
+    "bukhari:2628"
+   ]
+  },
+  {
+   "id": "gharib:dirham",
+   "istilah": "Dirham",
+   "penjelasan": "Dirham adalah mata uang perak.",
+   "hadis": [
+    "bukhari:2517",
+    "bukhari:2537",
+    "bukhari:2623",
+    "bukhari:2628",
+    "bukhari:3089",
+    "bukhari:3129",
+    "bukhari:3180"
+   ]
+  },
+  {
+   "id": "gharib:diyat",
+   "istilah": "Diyat",
+   "penjelasan": "Diyat ialah tebusan darah yang dibayarkan kepada keluarga korban.",
+   "hadis": [
+    "bukhari:3173"
+   ]
+  },
+  {
+   "id": "gharib:du-ar",
+   "istilah": "Du''ar",
+   "penjelasan": "Du''ar ialah para perampok dan pengacau jalanan.",
+   "hadis": [
+    "bukhari:3595"
+   ]
+  },
+  {
+   "id": "gharib:dua-hijrah",
+   "istilah": "Dua hijrah",
+   "penjelasan": "Dua hijrah ialah hijrah ke Habasyah dan hijrah ke Madinah.",
+   "hadis": [
+    "bukhari:3696"
+   ]
+  },
+  {
+   "id": "gharib:dubba",
+   "istilah": "Dubba'",
+   "penjelasan": "Dubba' ialah wadah dari labu kering.",
+   "hadis": [
+    "bukhari:3095"
+   ]
+  },
+  {
+   "id": "gharib:dubur",
+   "istilah": "dubur",
+   "penjelasan": "Budak yang dimerdekakan dengan syarat kemerdekaannya berlaku setelah tuannya wafat disebut mudabbar.",
+   "hadis": [
+    "bukhari:2534"
+   ]
+  },
+  {
+   "id": "gharib:duf",
+   "istilah": "Duf",
+   "penjelasan": "Duf ialah rebana.",
+   "hadis": [
+    "bukhari:3529"
+   ]
+  },
+  {
+   "id": "gharib:duhah",
+   "istilah": "Duhah",
+   "penjelasan": "Duhah ialah pohon yang besar dan rindang.",
+   "hadis": [
+    "bukhari:3364"
+   ]
+  },
+  {
+   "id": "gharib:dukh",
+   "istilah": "Dukh",
+   "penjelasan": "Dukh ialah asap.",
+   "hadis": [
+    "bukhari:3055"
+   ]
+  },
+  {
+   "id": "gharib:durri",
+   "istilah": "Durri",
+   "penjelasan": "Durri ialah bercahaya terang berkilau.",
+   "hadis": [
+    "bukhari:3254"
+   ]
+  },
+  {
+   "id": "gharib:duwalan",
+   "istilah": "Duwalan",
+   "penjelasan": "Duwalan ialah bergiliran.",
+   "hadis": [
+    "bukhari:2940"
+   ]
+  },
+  {
+   "id": "gharib:dza-ath-thufyatain",
+   "istilah": "Dza ath-thufyatain",
+   "penjelasan": "Dza ath-thufyatain ialah ular yang memiliki dua garis putih di punggungnya.",
+   "hadis": [
+    "bukhari:3297",
+    "bukhari:3298",
+    "bukhari:3308"
+   ]
+  },
+  {
+   "id": "gharib:dzanub",
+   "istilah": "Dzanub",
+   "penjelasan": "Dzanub ialah timba besar yang penuh air.",
+   "hadis": [
+    "bukhari:3633",
+    "bukhari:3664",
+    "bukhari:3676",
+    "bukhari:3682"
+   ]
+  },
+  {
+   "id": "gharib:dzarari",
+   "istilah": "Dzarari",
+   "penjelasan": "Dzarari ialah keturunan, terutama anak-anak.",
+   "hadis": [
+    "bukhari:3012"
+   ]
+  },
+  {
+   "id": "gharib:dzawd",
+   "istilah": "Dzawd",
+   "penjelasan": "Dzawd ialah sekelompok unta, sekitar tiga sampai sepuluh ekor.",
+   "hadis": [
+    "bukhari:3018",
+    "bukhari:3133"
+   ]
+  },
+  {
+   "id": "gharib:dzikh",
+   "istilah": "Dzikh",
+   "penjelasan": "Dzikh ialah hyena jantan yang berbulu lebat.",
+   "hadis": [
+    "bukhari:3350"
+   ]
+  },
+  {
+   "id": "gharib:dzimmah",
+   "istilah": "Dzimmah",
+   "penjelasan": "Dzimmah ialah jaminan keamanan dan perjanjian perlindungan.",
+   "hadis": [
+    "bukhari:3045",
+    "bukhari:3052",
+    "bukhari:3162",
+    "bukhari:3172",
+    "bukhari:3179",
+    "bukhari:3414",
+    "bukhari:3700"
+   ]
+  },
+  {
+   "id": "gharib:dzira",
+   "istilah": "Dzira'",
+   "penjelasan": "Dzira' ialah bagian lengan depan hewan sembelihan.",
+   "hadis": [
+    "bukhari:2568",
+    "bukhari:3340"
+   ]
+  },
+  {
+   "id": "gharib:dzuhaybah",
+   "istilah": "Dzuhaybah",
+   "penjelasan": "Dzuhaybah ialah emas dalam jumlah sedikit.",
+   "hadis": [
+    "bukhari:3344"
+   ]
+  },
+  {
+   "id": "gharib:dzul-janahain",
+   "istilah": "Dzul-janahain",
+   "penjelasan": "Dzul-janahain ialah pemilik dua sayap.",
+   "hadis": [
+    "bukhari:3709"
+   ]
+  },
+  {
+   "id": "gharib:dzurriyah",
+   "istilah": "Dzurriyah",
+   "penjelasan": "Dzurriyah ialah keturunan.",
+   "hadis": [
+    "bukhari:3043"
+   ]
+  },
+  {
+   "id": "gharib:engkau",
+   "istilah": "engkau",
+   "penjelasan": "Ungkapan ini berarti kami tidak akan memuliakan dan menyenangkanmu dengan kunyah itu.",
+   "hadis": [
+    "bukhari:3115"
+   ]
+  },
+  {
+   "id": "gharib:fada",
+   "istilah": "Fada'",
+   "penjelasan": "Fada' ialah terkilir sendinya.",
+   "hadis": [
+    "bukhari:2730"
+   ]
+  },
+  {
+   "id": "gharib:fadfad",
+   "istilah": "Fadfad",
+   "penjelasan": "Fadfad ialah tanah keras berbatu.",
+   "hadis": [
+    "bukhari:2995",
+    "bukhari:3045"
+   ]
+  },
+  {
+   "id": "gharib:fadhdhah",
+   "istilah": "Fadhdhah",
+   "penjelasan": "Fadhdhah ialah tunggal, satu-satunya ayat tentang hal itu.",
+   "hadis": [
+    "bukhari:3646"
+   ]
+  },
+  {
+   "id": "gharib:fadzdzah",
+   "istilah": "Fadzdzah",
+   "penjelasan": "Fadzdzah ialah yang menyendiri sejak semula.",
+   "hadis": [
+    "bukhari:2898"
+   ]
+  },
+  {
+   "id": "gharib:fadzzah",
+   "istilah": "Fadzzah",
+   "penjelasan": "Fadzzah ialah tunggal dalam maknanya.",
+   "hadis": [
+    "bukhari:2860"
+   ]
+  },
+  {
+   "id": "gharib:fahisy",
+   "istilah": "Fahisy",
+   "penjelasan": "Fahisy ialah orang yang berkata atau berbuat keji.",
+   "hadis": [
+    "bukhari:3559"
+   ]
+  },
+  {
+   "id": "gharib:fahl",
+   "istilah": "Fahl",
+   "penjelasan": "Fahl ialah unta jantan.",
+   "hadis": [
+    "bukhari:2973"
+   ]
+  },
+  {
+   "id": "gharib:fai",
+   "istilah": "Fai'",
+   "penjelasan": "Fai' ialah harta yang diperoleh dari musuh tanpa pertempuran.",
+   "hadis": [
+    "bukhari:2539",
+    "bukhari:2540",
+    "bukhari:2583",
+    "bukhari:2584",
+    "bukhari:2607",
+    "bukhari:2904",
+    "bukhari:3092",
+    "bukhari:3093",
+    "bukhari:3094",
+    "bukhari:3131",
+    "bukhari:3132",
+    "bukhari:3143",
+    "bukhari:3147",
+    "bukhari:3711",
+    "bukhari:3712"
+   ]
+  },
+  {
+   "id": "gharib:fajir",
+   "istilah": "Fajir",
+   "penjelasan": "Fajir di sini adalah orang yang berdusta dan berbuat dosa dalam sumpahnya untuk mengambil harta orang lain.",
+   "hadis": [
+    "bukhari:2515",
+    "bukhari:3062"
+   ]
+  },
+  {
+   "id": "gharib:fajj",
+   "istilah": "Fajj",
+   "penjelasan": "Fajj ialah jalan yang lebar atau celah di antara dua gunung.",
+   "hadis": [
+    "bukhari:3294",
+    "bukhari:3683"
+   ]
+  },
+  {
+   "id": "gharib:fakak",
+   "istilah": "Fakak",
+   "penjelasan": "Fakak ialah pembebasan.",
+   "hadis": [
+    "bukhari:3047"
+   ]
+  },
+  {
+   "id": "gharib:faqaru-zhahrihi",
+   "istilah": "Faqaru zhahrihi",
+   "penjelasan": "Faqaru zhahrihi ialah ruas tulang punggung unta, maksudnya hak menungganginya.",
+   "hadis": [
+    "bukhari:2718"
+   ]
+  },
+  {
+   "id": "gharib:faraq",
+   "istilah": "Faraq",
+   "penjelasan": "Faraq ialah takaran sebesar tiga sha' atau dua belas mud menurut ukuran Hijaz.",
+   "hadis": [
+    "bukhari:3465"
+   ]
+  },
+  {
+   "id": "gharib:farath",
+   "istilah": "Farath",
+   "penjelasan": "Farath ialah orang yang mendahului kaumnya menuju telaga untuk menyiapkan air bagi mereka.",
+   "hadis": [
+    "bukhari:3596"
+   ]
+  },
+  {
+   "id": "gharib:farq",
+   "istilah": "Farq",
+   "penjelasan": "Farq ialah belahan rambut.",
+   "hadis": [
+    "bukhari:3558"
+   ]
+  },
+  {
+   "id": "gharib:farsakh",
+   "istilah": "Farsakh",
+   "penjelasan": "Farsakh ialah satuan jarak perjalanan.",
+   "hadis": [
+    "bukhari:3151"
+   ]
+  },
+  {
+   "id": "gharib:farwah",
+   "istilah": "Farwah",
+   "penjelasan": "Farwah ialah hamparan tumbuhan kering di permukaan tanah.",
+   "hadis": [
+    "bukhari:3402",
+    "bukhari:3615"
+   ]
+  },
+  {
+   "id": "gharib:fawasiq",
+   "istilah": "Fawasiq",
+   "penjelasan": "Fawasiq ialah hewan-hewan yang keluar dari kebiasaan hewan lain karena membahayakan dan menyakiti.",
+   "hadis": [
+    "bukhari:3314"
+   ]
+  },
+  {
+   "id": "gharib:fayh",
+   "istilah": "Fayh",
+   "penjelasan": "Fayh ialah embusan atau hembusan panas yang sangat.",
+   "hadis": [
+    "bukhari:3258",
+    "bukhari:3259"
+   ]
+  },
+  {
+   "id": "gharib:faza",
+   "istilah": "Faza'",
+   "penjelasan": "Faza' ialah ketakutan atau keadaan genting yang membuat orang terkejut.",
+   "hadis": [
+    "bukhari:2862",
+    "bukhari:2968"
+   ]
+  },
+  {
+   "id": "gharib:fi-am",
+   "istilah": "Fi'am",
+   "penjelasan": "Fi'am ialah kelompok orang.",
+   "hadis": [
+    "bukhari:2897",
+    "bukhari:3649"
+   ]
+  },
+  {
+   "id": "gharib:fida",
+   "istilah": "Fida'",
+   "penjelasan": "Fida' ialah tebusan untuk membebaskan tawanan.",
+   "hadis": [
+    "bukhari:3048"
+   ]
+  },
+  {
+   "id": "gharib:firasy",
+   "istilah": "Firasy",
+   "penjelasan": "Firasy ialah ranjang.",
+   "hadis": [
+    "bukhari:2745"
+   ]
+  },
+  {
+   "id": "gharib:firqah",
+   "istilah": "Firqah",
+   "penjelasan": "Firqah ialah kelompok.",
+   "hadis": [
+    "bukhari:3606"
+   ]
+  },
+  {
+   "id": "gharib:firsin",
+   "istilah": "Firsin",
+   "penjelasan": "Firsin ialah bagian kaki kambing; disebut sebagai contoh pemberian yang sangat sedikit.",
+   "hadis": [
+    "bukhari:2566"
+   ]
+  },
+  {
+   "id": "gharib:fitnah",
+   "istilah": "Fitnah",
+   "penjelasan": "Fitnah di sini ialah ujian dan cobaan.",
+   "hadis": [
+    "bukhari:2822",
+    "bukhari:2823",
+    "bukhari:3176"
+   ]
+  },
+  {
+   "id": "gharib:fuwaisiqah",
+   "istilah": "Fuwaisiqah",
+   "penjelasan": "Fuwaisiqah ialah bentuk pengecilan dari fasiqah, yang dimaksud di sini tikus; lihat juga penjelasan al-fuwaisiq pada hadis no. 3306.",
+   "hadis": [
+    "bukhari:3316"
+   ]
+  },
+  {
+   "id": "gharib:ghabarah",
+   "istilah": "Ghabarah",
+   "penjelasan": "Ghabarah ialah debu yang menutupi wajah.",
+   "hadis": [
+    "bukhari:3350"
+   ]
+  },
+  {
+   "id": "gharib:ghadwah",
+   "istilah": "Ghadwah",
+   "penjelasan": "Ghadwah ialah berangkat pada pagi hari.",
+   "hadis": [
+    "bukhari:2792",
+    "bukhari:2793",
+    "bukhari:2796",
+    "bukhari:2892"
+   ]
+  },
+  {
+   "id": "gharib:ghamara",
+   "istilah": "Ghamara",
+   "penjelasan": "Ghamara ialah masuk ke dalam perselisihan atau pertengkaran.",
+   "hadis": [
+    "bukhari:3661"
+   ]
+  },
+  {
+   "id": "gharib:ghanimah",
+   "istilah": "Ghanimah",
+   "penjelasan": "Ghanimah ialah harta rampasan perang.",
+   "hadis": [
+    "bukhari:2787",
+    "bukhari:2864",
+    "bukhari:3039",
+    "bukhari:3066"
+   ]
+  },
+  {
+   "id": "gharib:gharb",
+   "istilah": "Gharb",
+   "penjelasan": "Gharb ialah timba besar.",
+   "hadis": [
+    "bukhari:3633",
+    "bukhari:3664",
+    "bukhari:3676",
+    "bukhari:3682"
+   ]
+  },
+  {
+   "id": "gharib:gharz",
+   "istilah": "Gharz",
+   "penjelasan": "Gharz ialah sanggurdi pelana; berpegang teguh padanya berarti mengikuti beliau erat-erat.",
+   "hadis": [
+    "bukhari:2731",
+    "bukhari:2732",
+    "bukhari:2865"
+   ]
+  },
+  {
+   "id": "gharib:ghawats",
+   "istilah": "Ghawats",
+   "penjelasan": "Ghawats ialah pertolongan.",
+   "hadis": [
+    "bukhari:3364"
+   ]
+  },
+  {
+   "id": "gharib:ghayah",
+   "istilah": "Ghayah",
+   "penjelasan": "Ghayah ialah batas akhir.",
+   "hadis": [
+    "bukhari:2869",
+    "bukhari:3176"
+   ]
+  },
+  {
+   "id": "gharib:ghazi",
+   "istilah": "Ghazi",
+   "penjelasan": "Ghazi ialah orang yang keluar berperang di jalan Allah.",
+   "hadis": [
+    "bukhari:2843"
+   ]
+  },
+  {
+   "id": "gharib:ghazwah",
+   "istilah": "Ghazwah",
+   "penjelasan": "Ghazwah ialah ekspedisi perang yang diikuti Nabi ﷺ.",
+   "hadis": [
+    "bukhari:2838",
+    "bukhari:2839"
+   ]
+  },
+  {
+   "id": "gharib:ghazwatul-fath",
+   "istilah": "Ghazwatul fath",
+   "penjelasan": "Ghazwatul fath ialah peristiwa pembebasan Makkah.",
+   "hadis": [
+    "bukhari:2648"
+   ]
+  },
+  {
+   "id": "gharib:ghilmah",
+   "istilah": "Ghilmah",
+   "penjelasan": "Ghilmah ialah para pemuda.",
+   "hadis": [
+    "bukhari:3605"
+   ]
+  },
+  {
+   "id": "gharib:ghulam",
+   "istilah": "Ghulam",
+   "penjelasan": "Ghulam di sini ialah budak laki-laki milik Abu Hurairah yang datang bersamanya ketika ia hendak masuk Islam.",
+   "hadis": [
+    "bukhari:2530",
+    "bukhari:2586",
+    "bukhari:2893",
+    "bukhari:3615",
+    "bukhari:3738"
+   ]
+  },
+  {
+   "id": "gharib:ghulul",
+   "istilah": "Ghulul",
+   "penjelasan": "Ghulul ialah mengambil harta ghanimah sebelum dibagi.",
+   "hadis": [
+    "bukhari:3073",
+    "bukhari:3124"
+   ]
+  },
+  {
+   "id": "gharib:ghunaimah",
+   "istilah": "Ghunaimah",
+   "penjelasan": "Ghunaimah ialah kelompok kambing yang sedikit.",
+   "hadis": [
+    "bukhari:3059"
+   ]
+  },
+  {
+   "id": "gharib:ghunthar",
+   "istilah": "Ghunthar",
+   "penjelasan": "Ghunthar ialah celaan yang berarti orang bodoh.",
+   "hadis": [
+    "bukhari:3581"
+   ]
+  },
+  {
+   "id": "gharib:ghurama",
+   "istilah": "Ghurama'",
+   "penjelasan": "Ghurama' adalah para pemilik piutang yang menagih utang ayah Jabir.",
+   "hadis": [
+    "bukhari:2601"
+   ]
+  },
+  {
+   "id": "gharib:ghurla",
+   "istilah": "Ghurla",
+   "penjelasan": "Ghurla ialah tidak dikhitan, sebagaimana keadaan ketika dilahirkan.",
+   "hadis": [
+    "bukhari:3349"
+   ]
+  },
+  {
+   "id": "gharib:ghurlan",
+   "istilah": "Ghurlan",
+   "penjelasan": "Ghurlan ialah keadaan belum dikhitan.",
+   "hadis": [
+    "bukhari:3447"
+   ]
+  },
+  {
+   "id": "gharib:ha-ith",
+   "istilah": "Ha'ith",
+   "penjelasan": "Ha'ith ialah kebun yang dikelilingi dinding.",
+   "hadis": [
+    "bukhari:3693",
+    "bukhari:3695"
+   ]
+  },
+  {
+   "id": "gharib:habath",
+   "istilah": "Habath",
+   "penjelasan": "Habath ialah kembung perut karena makan terlalu banyak.",
+   "hadis": [
+    "bukhari:2842"
+   ]
+  },
+  {
+   "id": "gharib:habir",
+   "istilah": "Habir",
+   "penjelasan": "Habir ialah pakaian bergaris atau berhias.",
+   "hadis": [
+    "bukhari:3708"
+   ]
+  },
+  {
+   "id": "gharib:habr",
+   "istilah": "Habr",
+   "penjelasan": "Habr ialah ulama besar.",
+   "hadis": [
+    "bukhari:2684"
+   ]
+  },
+  {
+   "id": "gharib:hadats",
+   "istilah": "Hadats",
+   "penjelasan": "Hadats ialah perkara baru yang menyelisihi syariat.",
+   "hadis": [
+    "bukhari:3172",
+    "bukhari:3179"
+   ]
+  },
+  {
+   "id": "gharib:hadd",
+   "istilah": "Hadd",
+   "penjelasan": "Hadd di sini ialah hukuman bagi penuduh zina yang tidak mendatangkan bukti.",
+   "hadis": [
+    "bukhari:2671",
+    "bukhari:3475"
+   ]
+  },
+  {
+   "id": "gharib:hadhinah",
+   "istilah": "Hadhinah",
+   "penjelasan": "Hadhinah ialah perempuan yang mengasuh dan merawat anak.",
+   "hadis": [
+    "bukhari:3737"
+   ]
+  },
+  {
+   "id": "gharib:hady",
+   "istilah": "hady",
+   "penjelasan": "Hady: hewan yang dibawa untuk disembelih sebagai persembahan dalam ibadah haji.",
+   "hadis": [
+    "bukhari:2505",
+    "bukhari:2506",
+    "bukhari:2701"
+   ]
+  },
+  {
+   "id": "gharib:hadyu",
+   "istilah": "Hadyu",
+   "penjelasan": "Hadyu ialah hewan sembelihan yang dihadiahkan ke Tanah Haram.",
+   "hadis": [
+    "bukhari:2952"
+   ]
+  },
+  {
+   "id": "gharib:hais",
+   "istilah": "Hais",
+   "penjelasan": "Hais ialah makanan dari kurma yang dicampur bahan lain.",
+   "hadis": [
+    "bukhari:2893"
+   ]
+  },
+  {
+   "id": "gharib:hajabah",
+   "istilah": "Hajabah",
+   "penjelasan": "Hajabah ialah para penjaga pintu.",
+   "hadis": [
+    "bukhari:3358"
+   ]
+  },
+  {
+   "id": "gharib:haji-akbar",
+   "istilah": "Haji akbar",
+   "penjelasan": "Haji akbar ialah haji yang terbesar.",
+   "hadis": [
+    "bukhari:3177"
+   ]
+  },
+  {
+   "id": "gharib:haji-mabrur",
+   "istilah": "Haji mabrur",
+   "penjelasan": "Haji mabrur ialah haji yang tidak dicampuri dosa dan diterima Allah.",
+   "hadis": [
+    "bukhari:2784"
+   ]
+  },
+  {
+   "id": "gharib:haji-wada",
+   "istilah": "Haji wada'",
+   "penjelasan": "Haji wada' ialah haji perpisahan Nabi ﷺ.",
+   "hadis": [
+    "bukhari:3177"
+   ]
+  },
+  {
+   "id": "gharib:hajib-asy-syams",
+   "istilah": "Hajib asy-syams",
+   "penjelasan": "Hajib asy-syams ialah tepi bulatan matahari yang pertama tampak ketika terbit dan yang terakhir tampak ketika terbenam.",
+   "hadis": [
+    "bukhari:3272",
+    "bukhari:3273"
+   ]
+  },
+  {
+   "id": "gharib:hamiyyah",
+   "istilah": "Hamiyyah",
+   "penjelasan": "Hamiyyah ialah kesombongan fanatik.",
+   "hadis": [
+    "bukhari:2731",
+    "bukhari:2732"
+   ]
+  },
+  {
+   "id": "gharib:hammah",
+   "istilah": "Hammah",
+   "penjelasan": "Hammah ialah binatang berbisa atau melata yang membahayakan.",
+   "hadis": [
+    "bukhari:3371"
+   ]
+  },
+  {
+   "id": "gharib:hamulah",
+   "istilah": "Hamulah",
+   "penjelasan": "Hamulah ialah hewan tunggangan yang membawa beban.",
+   "hadis": [
+    "bukhari:2972"
+   ]
+  },
+  {
+   "id": "gharib:hanajir",
+   "istilah": "Hanajir",
+   "penjelasan": "Hanajir ialah tenggorokan.",
+   "hadis": [
+    "bukhari:3611"
+   ]
+  },
+  {
+   "id": "gharib:hantam",
+   "istilah": "Hantam",
+   "penjelasan": "Hantam ialah wadah dari tanah liat.",
+   "hadis": [
+    "bukhari:3095"
+   ]
+  },
+  {
+   "id": "gharib:hanuth",
+   "istilah": "Hanuth",
+   "penjelasan": "Hanuth ialah campuran wewangian khusus jenazah; bertahannuth ialah mengoleskannya pada badan.",
+   "hadis": [
+    "bukhari:2845"
+   ]
+  },
+  {
+   "id": "gharib:haql",
+   "istilah": "Haql",
+   "penjelasan": "Haql ialah ladang.",
+   "hadis": [
+    "bukhari:2722"
+   ]
+  },
+  {
+   "id": "gharib:haraj",
+   "istilah": "Haraj",
+   "penjelasan": "Haraj ialah dosa atau kesulitan.",
+   "hadis": [
+    "bukhari:3461"
+   ]
+  },
+  {
+   "id": "gharib:haram",
+   "istilah": "Haram",
+   "penjelasan": "Haram ialah tanah suci yang mempunyai ketentuan khusus.",
+   "hadis": [
+    "bukhari:3172",
+    "bukhari:3179"
+   ]
+  },
+  {
+   "id": "gharib:harasi",
+   "istilah": "Harasi",
+   "penjelasan": "Harasi ialah pengawal atau penjaga.",
+   "hadis": [
+    "bukhari:3468"
+   ]
+  },
+  {
+   "id": "gharib:harf",
+   "istilah": "Harf",
+   "penjelasan": "Harf ialah satu cara bacaan Al-Qur'an.",
+   "hadis": [
+    "bukhari:3219"
+   ]
+  },
+  {
+   "id": "gharib:hari-an-nahr",
+   "istilah": "Hari an-Nahr",
+   "penjelasan": "Hari an-Nahr ialah hari penyembelihan hewan kurban pada musim haji.",
+   "hadis": [
+    "bukhari:3177"
+   ]
+  },
+  {
+   "id": "gharib:hari-nahr",
+   "istilah": "Hari nahr",
+   "penjelasan": "Hari nahr ialah hari penyembelihan hewan kurban.",
+   "hadis": [
+    "bukhari:2952"
+   ]
+  },
+  {
+   "id": "gharib:hari-rah",
+   "istilah": "Hari rah",
+   "penjelasan": "Hari rah ialah hari yang anginnya bertiup kencang.",
+   "hadis": [
+    "bukhari:3479"
+   ]
+  },
+  {
+   "id": "gharib:hashba",
+   "istilah": "Hashba'",
+   "penjelasan": "Hashba' ialah kerikil.",
+   "hadis": [
+    "bukhari:3708"
+   ]
+  },
+  {
+   "id": "gharib:haudaj",
+   "istilah": "Haudaj",
+   "penjelasan": "Haudaj adalah sekedup yang dipasang di atas unta untuk ditumpangi perempuan.",
+   "hadis": [
+    "bukhari:2661"
+   ]
+  },
+  {
+   "id": "gharib:haudh",
+   "istilah": "Haudh",
+   "penjelasan": "Haudh ialah telaga Nabi ﷺ pada hari kiamat.",
+   "hadis": [
+    "bukhari:3596"
+   ]
+  },
+  {
+   "id": "gharib:hawari",
+   "istilah": "Hawari",
+   "penjelasan": "Hawari ialah pembela setia seorang nabi.",
+   "hadis": [
+    "bukhari:2846",
+    "bukhari:2847",
+    "bukhari:2997",
+    "bukhari:3719"
+   ]
+  },
+  {
+   "id": "gharib:hayy",
+   "istilah": "Hayy",
+   "penjelasan": "Hayy ialah kabilah.",
+   "hadis": [
+    "bukhari:3045"
+   ]
+  },
+  {
+   "id": "gharib:hayya-hala",
+   "istilah": "Hayya hala",
+   "penjelasan": "Hayya hala ialah seruan untuk segera datang.",
+   "hadis": [
+    "bukhari:3070"
+   ]
+  },
+  {
+   "id": "gharib:hibah",
+   "istilah": "Hibah",
+   "penjelasan": "Hibah adalah pemberian harta kepada orang lain tanpa imbalan, semasa pemberinya masih hidup.",
+   "hadis": [
+    "bukhari:2589",
+    "bukhari:2618",
+    "bukhari:2621",
+    "bukhari:3003"
+   ]
+  },
+  {
+   "id": "gharib:hibal",
+   "istilah": "Hibal",
+   "penjelasan": "Hibal ialah tali-tali atau sebab-sebab yang menyampaikan seseorang dalam perjalanannya.",
+   "hadis": [
+    "bukhari:3464"
+   ]
+  },
+  {
+   "id": "gharib:hibb",
+   "istilah": "Hibb",
+   "penjelasan": "Hibb ialah orang yang sangat dicintai atau kesayangan.",
+   "hadis": [
+    "bukhari:3732"
+   ]
+  },
+  {
+   "id": "gharib:hija",
+   "istilah": "Hija'",
+   "penjelasan": "Hija' ialah celaan atau ejekan yang disampaikan dengan syair.",
+   "hadis": [
+    "bukhari:3531"
+   ]
+  },
+  {
+   "id": "gharib:hijab",
+   "istilah": "Hijab",
+   "penjelasan": "Hijab di sini ialah selaput penutup yang menghalangi tusukan setan.",
+   "hadis": [
+    "bukhari:3286",
+    "bukhari:3294",
+    "bukhari:3683"
+   ]
+  },
+  {
+   "id": "gharib:hikkah",
+   "istilah": "Hikkah",
+   "penjelasan": "Hikkah ialah gatal.",
+   "hadis": [
+    "bukhari:2919"
+   ]
+  },
+  {
+   "id": "gharib:hima",
+   "istilah": "Hima",
+   "penjelasan": "Hima ialah lahan yang dilarang untuk digembalai umum.",
+   "hadis": [
+    "bukhari:3012",
+    "bukhari:3059"
+   ]
+  },
+  {
+   "id": "gharib:hirasah",
+   "istilah": "Hirasah",
+   "penjelasan": "Hirasah ialah penjagaan.",
+   "hadis": [
+    "bukhari:2887"
+   ]
+  },
+  {
+   "id": "gharib:hirz",
+   "istilah": "Hirz",
+   "penjelasan": "Hirz ialah benteng atau penjaga yang melindungi dari keburukan.",
+   "hadis": [
+    "bukhari:3293"
+   ]
+  },
+  {
+   "id": "gharib:hiththah",
+   "istilah": "Hiththah",
+   "penjelasan": "Hiththah ialah permohonan agar dosa-dosa dihapuskan; perintah ini terdapat dalam QS Al-Baqarah: 58.",
+   "hadis": [
+    "bukhari:3403"
+   ]
+  },
+  {
+   "id": "gharib:hudats-al-asnan",
+   "istilah": "Hudats al-asnan",
+   "penjelasan": "Hudats al-asnan ialah orang-orang yang masih muda usianya.",
+   "hadis": [
+    "bukhari:3611"
+   ]
+  },
+  {
+   "id": "gharib:hudayya",
+   "istilah": "Hudayya",
+   "penjelasan": "Hudayya ialah burung sejenis elang.",
+   "hadis": [
+    "bukhari:3314"
+   ]
+  },
+  {
+   "id": "gharib:hudbah",
+   "istilah": "Hudbah",
+   "penjelasan": "Hudbah ialah ujung pakaian yang tidak ditenun; ucapan itu isyarat kelemahan suaminya.",
+   "hadis": [
+    "bukhari:2639"
+   ]
+  },
+  {
+   "id": "gharib:hudnah",
+   "istilah": "Hudnah",
+   "penjelasan": "Hudnah ialah gencatan senjata atau perdamaian sementara.",
+   "hadis": [
+    "bukhari:3176"
+   ]
+  },
+  {
+   "id": "gharib:hudud-allah",
+   "istilah": "Hudud Allah",
+   "penjelasan": "Hudud Allah ialah batas-batas hukum yang ditetapkan Allah.",
+   "hadis": [
+    "bukhari:2686"
+   ]
+  },
+  {
+   "id": "gharib:hufah",
+   "istilah": "Hufah",
+   "penjelasan": "Hufah ialah bertelanjang kaki, tanpa alas kaki.",
+   "hadis": [
+    "bukhari:3349"
+   ]
+  },
+  {
+   "id": "gharib:hujrah",
+   "istilah": "Hujrah",
+   "penjelasan": "Hujrah ialah kamar atau bilik tempat tinggal.",
+   "hadis": [
+    "bukhari:3103"
+   ]
+  },
+  {
+   "id": "gharib:hujzah",
+   "istilah": "Hujzah",
+   "penjelasan": "Hujzah ialah ikatan kain di pinggang.",
+   "hadis": [
+    "bukhari:3081"
+   ]
+  },
+  {
+   "id": "gharib:hullah",
+   "istilah": "Hullah",
+   "penjelasan": "Hullah ialah satu setel pakaian, terdiri atas dua helai kain dari jenis yang sama.",
+   "hadis": [
+    "bukhari:2545",
+    "bukhari:2619",
+    "bukhari:3054",
+    "bukhari:3551"
+   ]
+  },
+  {
+   "id": "gharib:hullah-sira",
+   "istilah": "Hullah sira'",
+   "penjelasan": "Hullah sira' adalah satu setel pakaian dari kain burd yang bercampur sutra seperti garis-garis.",
+   "hadis": [
+    "bukhari:2612"
+   ]
+  },
+  {
+   "id": "gharib:hulm",
+   "istilah": "Hulm",
+   "penjelasan": "Hulm ialah mimpi buruk yang tidak disukai.",
+   "hadis": [
+    "bukhari:3292"
+   ]
+  },
+  {
+   "id": "gharib:humr-an-na-am",
+   "istilah": "Humr an-na'am",
+   "penjelasan": "Humr an-na'am ialah unta-unta merah, harta yang sangat berharga bagi orang Arab.",
+   "hadis": [
+    "bukhari:2942",
+    "bukhari:3009",
+    "bukhari:3145",
+    "bukhari:3701"
+   ]
+  },
+  {
+   "id": "gharib:hunayyah",
+   "istilah": "Hunayyah",
+   "penjelasan": "Hunayyah ialah waktu yang sebentar.",
+   "hadis": [
+    "bukhari:3695"
+   ]
+  },
+  {
+   "id": "gharib:hurmah",
+   "istilah": "Hurmah",
+   "penjelasan": "Hurmah ialah kehormatan atau batas yang tidak boleh dilanggar.",
+   "hadis": [
+    "bukhari:3560"
+   ]
+  },
+  {
+   "id": "gharib:hurum",
+   "istilah": "Hurum",
+   "penjelasan": "Hurum adalah bentuk jamak dari muhrim, yaitu orang-orang yang sedang berihram.",
+   "hadis": [
+    "bukhari:2596",
+    "bukhari:3197"
+   ]
+  },
+  {
+   "id": "gharib:hussar",
+   "istilah": "Hussar",
+   "penjelasan": "Hussar ialah dalam keadaan tidak memakai baju besi.",
+   "hadis": [
+    "bukhari:2930"
+   ]
+  },
+  {
+   "id": "gharib:hut",
+   "istilah": "Hut",
+   "penjelasan": "Hut ialah ikan besar.",
+   "hadis": [
+    "bukhari:2983"
+   ]
+  },
+  {
+   "id": "gharib:huzailah",
+   "istilah": "Huzailah",
+   "penjelasan": "Huzailah ialah gurauan kecil.",
+   "hadis": [
+    "bukhari:2730"
+   ]
+  },
+  {
+   "id": "gharib:i-tikaf",
+   "istilah": "I'tikaf",
+   "penjelasan": "I'tikaf ialah berdiam di masjid untuk beribadah.",
+   "hadis": [
+    "bukhari:3144",
+    "bukhari:3281"
+   ]
+  },
+  {
+   "id": "gharib:ibnu-as-sabil",
+   "istilah": "Ibnu as-sabil",
+   "penjelasan": "Ibnu as-sabil ialah musafir yang kehabisan bekal.",
+   "hadis": [
+    "bukhari:2764"
+   ]
+  },
+  {
+   "id": "gharib:ibnu-sabil",
+   "istilah": "Ibnu sabil",
+   "penjelasan": "Ibnu sabil ialah musafir yang kehabisan bekal dalam perjalanan.",
+   "hadis": [
+    "bukhari:2672",
+    "bukhari:2737",
+    "bukhari:2772",
+    "bukhari:3464"
+   ]
+  },
+  {
+   "id": "gharib:idawah",
+   "istilah": "Idawah",
+   "penjelasan": "Idawah ialah wadah kecil dari kulit untuk air.",
+   "hadis": [
+    "bukhari:3571",
+    "bukhari:3615",
+    "bukhari:3652"
+   ]
+  },
+  {
+   "id": "gharib:idhmar",
+   "istilah": "Idhmar",
+   "penjelasan": "Idhmar ialah penyiapan khusus kuda pacuan agar menjadi ramping dan kuat untuk berlomba.",
+   "hadis": [
+    "bukhari:2868",
+    "bukhari:2869",
+    "bukhari:2870"
+   ]
+  },
+  {
+   "id": "gharib:idzkhir",
+   "istilah": "Idzkhir",
+   "penjelasan": "Idzkhir ialah rumput harum yang antara lain digunakan sebagai bahan atap dan bahan bakar.",
+   "hadis": [
+    "bukhari:3091",
+    "bukhari:3189"
+   ]
+  },
+  {
+   "id": "gharib:ifk",
+   "istilah": "Ifk",
+   "penjelasan": "Ifk adalah berita bohong yang dituduhkan kepada Aisyah radhiyallahu 'anha.",
+   "hadis": [
+    "bukhari:2661"
+   ]
+  },
+  {
+   "id": "gharib:iftulitat-nafsuha",
+   "istilah": "Iftulitat nafsuha",
+   "penjelasan": "Iftulitat nafsuha ialah meninggal mendadak.",
+   "hadis": [
+    "bukhari:2760"
+   ]
+  },
+  {
+   "id": "gharib:ihlal",
+   "istilah": "Ihlal",
+   "penjelasan": "Ihlal ialah memulai talbiyah.",
+   "hadis": [
+    "bukhari:2865"
+   ]
+  },
+  {
+   "id": "gharib:ihtiba",
+   "istilah": "Ihtiba'",
+   "penjelasan": "Ihtiba' ialah duduk dengan kedua lutut ditegakkan lalu dipeluk dengan kedua tangan atau dilingkungi kain.",
+   "hadis": [
+    "bukhari:2812"
+   ]
+  },
+  {
+   "id": "gharib:iihan",
+   "istilah": "Iihan",
+   "penjelasan": "Iihan ialah kata untuk meminta lawan bicara meneruskan pembicaraannya.",
+   "hadis": [
+    "bukhari:3683"
+   ]
+  },
+  {
+   "id": "gharib:ijtawaw",
+   "istilah": "Ijtawaw",
+   "penjelasan": "Ijtawaw ialah merasa tidak cocok dengan suatu tempat hingga sakit.",
+   "hadis": [
+    "bukhari:3018"
+   ]
+  },
+  {
+   "id": "gharib:ikaf",
+   "istilah": "Ikaf",
+   "penjelasan": "Ikaf ialah pelana keledai.",
+   "hadis": [
+    "bukhari:2987"
+   ]
+  },
+  {
+   "id": "gharib:ikhtilas",
+   "istilah": "Ikhtilas",
+   "penjelasan": "Ikhtilas ialah merenggut atau mengambil sesuatu dengan cepat.",
+   "hadis": [
+    "bukhari:3291"
+   ]
+  },
+  {
+   "id": "gharib:iklil",
+   "istilah": "Iklil",
+   "penjelasan": "Iklil ialah lingkaran seperti mahkota.",
+   "hadis": [
+    "bukhari:3582"
+   ]
+  },
+  {
+   "id": "gharib:imrah",
+   "istilah": "Imrah",
+   "penjelasan": "Imrah ialah kepemimpinan atau penunjukan sebagai amir dalam perang.",
+   "hadis": [
+    "bukhari:3063"
+   ]
+  },
+  {
+   "id": "gharib:iqtha",
+   "istilah": "Iqtha'",
+   "penjelasan": "Iqtha' ialah pemberian tanah oleh penguasa kepada seseorang.",
+   "hadis": [
+    "bukhari:3151"
+   ]
+  },
+  {
+   "id": "gharib:istabraq",
+   "istilah": "Istabraq",
+   "penjelasan": "Istabraq ialah sutera yang tebal.",
+   "hadis": [
+    "bukhari:3054"
+   ]
+  },
+  {
+   "id": "gharib:istihdad",
+   "istilah": "Istihdad",
+   "penjelasan": "Istihdad ialah mencukur bulu kemaluan.",
+   "hadis": [
+    "bukhari:3045"
+   ]
+  },
+  {
+   "id": "gharib:istilam",
+   "istilah": "Istilam",
+   "penjelasan": "Istilam ialah menyentuh atau mengusap rukun Ka'bah.",
+   "hadis": [
+    "bukhari:3368"
+   ]
+  },
+  {
+   "id": "gharib:istintsar",
+   "istilah": "Istintsar",
+   "penjelasan": "Istintsar ialah mengeluarkan air dari hidung setelah menghirupnya ketika berwudu.",
+   "hadis": [
+    "bukhari:3295"
+   ]
+  },
+  {
+   "id": "gharib:istirja",
+   "istilah": "Istirja'",
+   "penjelasan": "Istirja' adalah mengucapkan inna lillahi wa inna ilaihi raji'un ketika tertimpa musibah.",
+   "hadis": [
+    "bukhari:2661"
+   ]
+  },
+  {
+   "id": "gharib:istis-a",
+   "istilah": "Istis'a",
+   "penjelasan": "Istis'a ialah budak diminta bekerja untuk melunasi sisa nilai kemerdekaannya, tanpa dibebani pekerjaan yang memberatkannya. 2491.",
+   "hadis": [
+    "bukhari:2492",
+    "bukhari:2527"
+   ]
+  },
+  {
+   "id": "gharib:istisqa",
+   "istilah": "Istisqa'",
+   "penjelasan": "Istisqa' ialah doa meminta hujan.",
+   "hadis": [
+    "bukhari:3565"
+   ]
+  },
+  {
+   "id": "gharib:isyraf",
+   "istilah": "Isyraf",
+   "penjelasan": "Isyraf ialah pengincaran jiwa terhadap pemberian.",
+   "hadis": [
+    "bukhari:2750"
+   ]
+  },
+  {
+   "id": "gharib:isyraf-jiwa",
+   "istilah": "Isyraf jiwa",
+   "penjelasan": "Isyraf jiwa ialah jiwa yang mengharap-harap dan tamak terhadap harta.",
+   "hadis": [
+    "bukhari:3143"
+   ]
+  },
+  {
+   "id": "gharib:ithra",
+   "istilah": "Ithra'",
+   "penjelasan": "Ithra' ialah melampaui batas dalam memuji seseorang.",
+   "hadis": [
+    "bukhari:3445"
+   ]
+  },
+  {
+   "id": "gharib:itu",
+   "istilah": "itu",
+   "penjelasan": "Maksudnya, pujian yang berlebihan itu dapat membinasakan orang yang dipuji.",
+   "hadis": [
+    "bukhari:2663"
+   ]
+  },
+  {
+   "id": "gharib:izar",
+   "istilah": "Izar",
+   "penjelasan": "Izar ialah kain yang dipakai sebagai sarung penutup bagian bawah badan.",
+   "hadis": [
+    "bukhari:3108",
+    "bukhari:3665"
+   ]
+  },
+  {
+   "id": "gharib:ja-d",
+   "istilah": "Ja'd",
+   "penjelasan": "Ja'd ialah berambut keriting.",
+   "hadis": [
+    "bukhari:3355",
+    "bukhari:3395",
+    "bukhari:3396"
+   ]
+  },
+  {
+   "id": "gharib:ja-d-qathath",
+   "istilah": "Ja'd qathath",
+   "penjelasan": "Ja'd qathath ialah rambut yang sangat keriting.",
+   "hadis": [
+    "bukhari:3547"
+   ]
+  },
+  {
+   "id": "gharib:jabbar",
+   "istilah": "Jabbar",
+   "penjelasan": "Jabbar ialah penguasa yang zalim dan sewenang-wenang.",
+   "hadis": [
+    "bukhari:3358"
+   ]
+  },
+  {
+   "id": "gharib:jad",
+   "istilah": "Jad'",
+   "penjelasan": "Jad' ialah doa keburukan yang diucapkan dalam kemarahan.",
+   "hadis": [
+    "bukhari:3581"
+   ]
+  },
+  {
+   "id": "gharib:jald",
+   "istilah": "Jald",
+   "penjelasan": "Jald ialah cambukan.",
+   "hadis": [
+    "bukhari:2724",
+    "bukhari:2725"
+   ]
+  },
+  {
+   "id": "gharib:jam",
+   "istilah": "Jam",
+   "penjelasan": "Jam ialah bejana besar.",
+   "hadis": [
+    "bukhari:2780"
+   ]
+  },
+  {
+   "id": "gharib:jama-ah",
+   "istilah": "Jama'ah",
+   "penjelasan": "Jama'ah di sini ialah persatuan dan kesepakatan manusia.",
+   "hadis": [
+    "bukhari:3707"
+   ]
+  },
+  {
+   "id": "gharib:jami-ah",
+   "istilah": "Jami'ah",
+   "penjelasan": "Jami'ah ialah menyeluruh, mencakup segala amal.",
+   "hadis": [
+    "bukhari:3646"
+   ]
+  },
+  {
+   "id": "gharib:janabidz",
+   "istilah": "Janabidz",
+   "penjelasan": "Janabidz ialah kubah-kubah atau bangunan yang meninggi; misik ialah kasturi.",
+   "hadis": [
+    "bukhari:3342"
+   ]
+  },
+  {
+   "id": "gharib:jarda-wain",
+   "istilah": "Jarda'wain",
+   "penjelasan": "Jarda'wain ialah sepasang sandal yang tidak mempunyai bulu.",
+   "hadis": [
+    "bukhari:3107"
+   ]
+  },
+  {
+   "id": "gharib:jarid",
+   "istilah": "Jarid",
+   "penjelasan": "Jarid ialah pelepah pohon kurma yang telah dibuang daun-daunnya.",
+   "hadis": [
+    "bukhari:3620",
+    "bukhari:3621",
+    "bukhari:3674"
+   ]
+  },
+  {
+   "id": "gharib:jariyah",
+   "istilah": "Jariyah",
+   "penjelasan": "Jariyah ialah gadis muda.",
+   "hadis": [
+    "bukhari:2746",
+    "bukhari:3679"
+   ]
+  },
+  {
+   "id": "gharib:jatah",
+   "istilah": "jatah",
+   "penjelasan": "Menetapkan jatah maksudnya menetapkan bagian yang diberikan kepada orang yang telah mencapai umur tersebut.",
+   "hadis": [
+    "bukhari:2664"
+   ]
+  },
+  {
+   "id": "gharib:jaur",
+   "istilah": "Jaur",
+   "penjelasan": "Jaur ialah ketidakadilan, yakni menyimpang dari keadilan.",
+   "hadis": [
+    "bukhari:2650"
+   ]
+  },
+  {
+   "id": "gharib:jawami-al-kalim",
+   "istilah": "Jawami' al-kalim",
+   "penjelasan": "Jawami' al-kalim ialah ucapan ringkas yang bermakna luas.",
+   "hadis": [
+    "bukhari:2977"
+   ]
+  },
+  {
+   "id": "gharib:jawlah",
+   "istilah": "Jawlah",
+   "penjelasan": "Jawlah ialah gerakan berputar atau mundur dalam pertempuran.",
+   "hadis": [
+    "bukhari:3142"
+   ]
+  },
+  {
+   "id": "gharib:jaz-azhfar",
+   "istilah": "Jaz' azhfar",
+   "penjelasan": "Jaz' azhfar adalah manik-manik dari azhfar.",
+   "hadis": [
+    "bukhari:2661"
+   ]
+  },
+  {
+   "id": "gharib:jaza",
+   "istilah": "Jaza'",
+   "penjelasan": "Jaza' ialah tidak sabar dan gelisah menghadapi musibah.",
+   "hadis": [
+    "bukhari:3463",
+    "bukhari:3692"
+   ]
+  },
+  {
+   "id": "gharib:jazur",
+   "istilah": "jazur",
+   "penjelasan": "Jazur: unta yang disembelih.",
+   "hadis": [
+    "bukhari:2507",
+    "bukhari:2934",
+    "bukhari:3089",
+    "bukhari:3185"
+   ]
+  },
+  {
+   "id": "gharib:jildah",
+   "istilah": "Jildah",
+   "penjelasan": "Jildah ialah golongan atau kaum seseorang.",
+   "hadis": [
+    "bukhari:3606"
+   ]
+  },
+  {
+   "id": "gharib:jinan",
+   "istilah": "Jinan",
+   "penjelasan": "Jinan ialah surga-surga, jamak dari jannah.",
+   "hadis": [
+    "bukhari:2809"
+   ]
+  },
+  {
+   "id": "gharib:jinnan",
+   "istilah": "Jinnan",
+   "penjelasan": "Jinnan ialah ular-ular yang tinggal di rumah-rumah.",
+   "hadis": [
+    "bukhari:3311",
+    "bukhari:3312",
+    "bukhari:3313"
+   ]
+  },
+  {
+   "id": "gharib:jirab",
+   "istilah": "Jirab",
+   "penjelasan": "Jirab ialah wadah atau kantong dari kulit.",
+   "hadis": [
+    "bukhari:3153",
+    "bukhari:3364"
+   ]
+  },
+  {
+   "id": "gharib:jizyah",
+   "istilah": "Jizyah",
+   "penjelasan": "Jizyah ialah upeti yang diambil dari dzimmi.",
+   "hadis": [
+    "bukhari:3156",
+    "bukhari:3157",
+    "bukhari:3158",
+    "bukhari:3159",
+    "bukhari:3160",
+    "bukhari:3448"
+   ]
+  },
+  {
+   "id": "gharib:jubbah",
+   "istilah": "Jubbah",
+   "penjelasan": "Jubbah ialah jubah; dalam hadis ini dua jubbah dari besi.",
+   "hadis": [
+    "bukhari:2917",
+    "bukhari:2918"
+   ]
+  },
+  {
+   "id": "gharib:jubn",
+   "istilah": "Jubn",
+   "penjelasan": "Jubn ialah sifat pengecut, lawan keberanian.",
+   "hadis": [
+    "bukhari:2822",
+    "bukhari:2823"
+   ]
+  },
+  {
+   "id": "gharib:julubb-as-silah",
+   "istilah": "Julubb as-silah",
+   "penjelasan": "Julubb as-silah ialah sarung senjata dalam redaksi Mu'ammal.",
+   "hadis": [
+    "bukhari:2700"
+   ]
+  },
+  {
+   "id": "gharib:julubban-as-silah",
+   "istilah": "Julubban as-silah",
+   "penjelasan": "Julubban as-silah ialah sarung senjata.",
+   "hadis": [
+    "bukhari:2698",
+    "bukhari:2700",
+    "bukhari:3184"
+   ]
+  },
+  {
+   "id": "gharib:juman",
+   "istilah": "Juman",
+   "penjelasan": "Juman adalah mutiara-mutiara kecil.",
+   "hadis": [
+    "bukhari:2661"
+   ]
+  },
+  {
+   "id": "gharib:junh-al-lail",
+   "istilah": "Junh al-lail",
+   "penjelasan": "Junh al-lail ialah kegelapan pada awal malam.",
+   "hadis": [
+    "bukhari:3280"
+   ]
+  },
+  {
+   "id": "gharib:junnah",
+   "istilah": "Junnah",
+   "penjelasan": "Junnah ialah perisai pelindung.",
+   "hadis": [
+    "bukhari:2956",
+    "bukhari:2957"
+   ]
+  },
+  {
+   "id": "gharib:kabats",
+   "istilah": "Kabats",
+   "penjelasan": "Kabats ialah buah pohon arak yang telah masak.",
+   "hadis": [
+    "bukhari:3406"
+   ]
+  },
+  {
+   "id": "gharib:kafaf",
+   "istilah": "Kafaf",
+   "penjelasan": "Kafaf ialah impas, tidak lebih dan tidak kurang.",
+   "hadis": [
+    "bukhari:3700"
+   ]
+  },
+  {
+   "id": "gharib:kahin",
+   "istilah": "Kahin",
+   "penjelasan": "Kahin ialah tukang ramal yang mengaku mengetahui perkara gaib.",
+   "hadis": [
+    "bukhari:3288"
+   ]
+  },
+  {
+   "id": "gharib:kakh",
+   "istilah": "Kakh",
+   "penjelasan": "Kakh ialah kata dalam bahasa Persia untuk mencegah anak mengambil atau memakan sesuatu.",
+   "hadis": [
+    "bukhari:3072"
+   ]
+  },
+  {
+   "id": "gharib:kala",
+   "istilah": "Kala'",
+   "penjelasan": "Kala' ialah rumput padang penggembalaan.",
+   "hadis": [
+    "bukhari:3059"
+   ]
+  },
+  {
+   "id": "gharib:katif",
+   "istilah": "Katif",
+   "penjelasan": "Katif ialah tulang belikat hewan yang dipakai sebagai media tulis.",
+   "hadis": [
+    "bukhari:2831"
+   ]
+  },
+  {
+   "id": "gharib:katsib",
+   "istilah": "Katsib",
+   "penjelasan": "Katsib ialah gundukan pasir.",
+   "hadis": [
+    "bukhari:3407"
+   ]
+  },
+  {
+   "id": "gharib:kawan-kawanku",
+   "istilah": "kawan-kawanku",
+   "penjelasan": "Kawan-kawan Ummu Salamah maksudnya istri-istri Nabi ﷺ yang lain.",
+   "hadis": [
+    "bukhari:2580"
+   ]
+  },
+  {
+   "id": "gharib:kawwah",
+   "istilah": "Kawwah",
+   "penjelasan": "Kawwah ialah lubang pada dinding.",
+   "hadis": [
+    "bukhari:3022"
+   ]
+  },
+  {
+   "id": "gharib:kayyis",
+   "istilah": "Kayyis",
+   "penjelasan": "Kayyis ialah cerdas dan pandai.",
+   "hadis": [
+    "bukhari:2768"
+   ]
+  },
+  {
+   "id": "gharib:khad-ah",
+   "istilah": "Khad'ah",
+   "penjelasan": "Khad'ah ialah tipu daya.",
+   "hadis": [
+    "bukhari:3027",
+    "bukhari:3028",
+    "bukhari:3611"
+   ]
+  },
+  {
+   "id": "gharib:khaif",
+   "istilah": "Khaif",
+   "penjelasan": "Khaif ialah lembah.",
+   "hadis": [
+    "bukhari:3058"
+   ]
+  },
+  {
+   "id": "gharib:khaisyum",
+   "istilah": "Khaisyum",
+   "penjelasan": "Khaisyum ialah pangkal hidung bagian atas.",
+   "hadis": [
+    "bukhari:3295"
+   ]
+  },
+  {
+   "id": "gharib:khala",
+   "istilah": "Khala",
+   "penjelasan": "Khala ialah rumput segar yang tumbuh di tanah haram.",
+   "hadis": [
+    "bukhari:3189"
+   ]
+  },
+  {
+   "id": "gharib:khalaq",
+   "istilah": "Khalaq",
+   "penjelasan": "Khalaq ialah bagian dari kebaikan.",
+   "hadis": [
+    "bukhari:3054"
+   ]
+  },
+  {
+   "id": "gharib:khalil",
+   "istilah": "Khalil",
+   "penjelasan": "Khalil ialah kekasih yang sangat dekat.",
+   "hadis": [
+    "bukhari:3654"
+   ]
+  },
+  {
+   "id": "gharib:khalilullah",
+   "istilah": "Khalilullah",
+   "penjelasan": "Khalilullah ialah kekasih Allah, gelar Ibrahim.",
+   "hadis": [
+    "bukhari:3374"
+   ]
+  },
+  {
+   "id": "gharib:khamir",
+   "istilah": "Khamir",
+   "penjelasan": "Khamir ialah roti beragi.",
+   "hadis": [
+    "bukhari:3708"
+   ]
+  },
+  {
+   "id": "gharib:khamishah",
+   "istilah": "Khamishah",
+   "penjelasan": "Khamishah ialah selimut persegi.",
+   "hadis": [
+    "bukhari:2886",
+    "bukhari:2887",
+    "bukhari:3453"
+   ]
+  },
+  {
+   "id": "gharib:khaml",
+   "istilah": "Khaml",
+   "penjelasan": "Khaml ialah bulu halus pada permukaan kain.",
+   "hadis": [
+    "bukhari:3682"
+   ]
+  },
+  {
+   "id": "gharib:kharaj",
+   "istilah": "Kharaj",
+   "penjelasan": "Kharaj ialah pajak tanah.",
+   "hadis": [
+    "bukhari:3129"
+   ]
+  },
+  {
+   "id": "gharib:kharif",
+   "istilah": "Kharif",
+   "penjelasan": "Kharif ialah musim gugur; tujuh puluh kharif maksudnya tujuh puluh tahun.",
+   "hadis": [
+    "bukhari:2840"
+   ]
+  },
+  {
+   "id": "gharib:khasyafah",
+   "istilah": "Khasyafah",
+   "penjelasan": "Khasyafah ialah suara langkah atau gerakan yang terdengar.",
+   "hadis": [
+    "bukhari:3679"
+   ]
+  },
+  {
+   "id": "gharib:khatam",
+   "istilah": "Khatam",
+   "penjelasan": "Khatam ialah cincin cap.",
+   "hadis": [
+    "bukhari:2938",
+    "bukhari:3465",
+    "bukhari:3541"
+   ]
+  },
+  {
+   "id": "gharib:khatam-an-nubuwwah",
+   "istilah": "Khatam an-nubuwwah",
+   "penjelasan": "Khatam an-nubuwwah ialah tanda kenabian yang ada di antara kedua bahu beliau.",
+   "hadis": [
+    "bukhari:3071"
+   ]
+  },
+  {
+   "id": "gharib:khawal",
+   "istilah": "Khawal",
+   "penjelasan": "Khawal ialah para pelayan atau budak yang mengurus keperluan tuannya.",
+   "hadis": [
+    "bukhari:2545"
+   ]
+  },
+  {
+   "id": "gharib:khidr",
+   "istilah": "Khidr",
+   "penjelasan": "Khidr ialah tempat tertutup atau pingitan bagi gadis.",
+   "hadis": [
+    "bukhari:3562"
+   ]
+  },
+  {
+   "id": "gharib:khilal",
+   "istilah": "Khilal",
+   "penjelasan": "Khilal ialah sifat-sifat atau perangai.",
+   "hadis": [
+    "bukhari:3178"
+   ]
+  },
+  {
+   "id": "gharib:khilth",
+   "istilah": "Khilth",
+   "penjelasan": "Khilth ialah campuran.",
+   "hadis": [
+    "bukhari:3728"
+   ]
+  },
+  {
+   "id": "gharib:khishlah",
+   "istilah": "Khishlah",
+   "penjelasan": "Khishlah ialah satu sifat atau perangai.",
+   "hadis": [
+    "bukhari:3178"
+   ]
+  },
+  {
+   "id": "gharib:khisyasy-al-ardh",
+   "istilah": "Khisyasy al-ardh",
+   "penjelasan": "Khisyasy al-ardh ialah hewan-hewan kecil dan serangga yang hidup di tanah.",
+   "hadis": [
+    "bukhari:3318",
+    "bukhari:3482"
+   ]
+  },
+  {
+   "id": "gharib:khubts",
+   "istilah": "Khubts",
+   "penjelasan": "Khubts ialah keburukan dan kemaksiatan.",
+   "hadis": [
+    "bukhari:3346"
+   ]
+  },
+  {
+   "id": "gharib:khuff",
+   "istilah": "Khuff",
+   "penjelasan": "Khuff ialah sepatu kulit yang menutupi mata kaki.",
+   "hadis": [
+    "bukhari:2918",
+    "bukhari:3321"
+   ]
+  },
+  {
+   "id": "gharib:khulbah",
+   "istilah": "Khulbah",
+   "penjelasan": "Khulbah ialah tali dari serat yang dipakai mengikat hidung unta.",
+   "hadis": [
+    "bukhari:3355"
+   ]
+  },
+  {
+   "id": "gharib:khumus",
+   "istilah": "Khumus",
+   "penjelasan": "Khumus ialah seperlima bagian harta rampasan perang.",
+   "hadis": [
+    "bukhari:3091",
+    "bukhari:3144",
+    "bukhari:3711",
+    "bukhari:3712"
+   ]
+  },
+  {
+   "id": "gharib:khuwar",
+   "istilah": "Khuwar",
+   "penjelasan": "Khuwar adalah suara sapi.",
+   "hadis": [
+    "bukhari:2597"
+   ]
+  },
+  {
+   "id": "gharib:kifl",
+   "istilah": "Kifl",
+   "penjelasan": "Kifl ialah bagian atau tanggungan dosa dari perbuatan tersebut.",
+   "hadis": [
+    "bukhari:3335"
+   ]
+  },
+  {
+   "id": "gharib:kisa-mulabbad",
+   "istilah": "Kisa' mulabbad",
+   "penjelasan": "Kisa' mulabbad ialah kain penutup yang bagian tengahnya tebal dan padat hingga menyerupai kain felt.",
+   "hadis": [
+    "bukhari:3108"
+   ]
+  },
+  {
+   "id": "gharib:kisra",
+   "istilah": "Kisra",
+   "penjelasan": "Kisra ialah gelar kaisar Persia.",
+   "hadis": [
+    "bukhari:2939",
+    "bukhari:3027",
+    "bukhari:3028",
+    "bukhari:3120",
+    "bukhari:3121",
+    "bukhari:3159",
+    "bukhari:3160",
+    "bukhari:3618"
+   ]
+  },
+  {
+   "id": "gharib:kitabah",
+   "istilah": "Kitabah",
+   "penjelasan": "Kitabah adalah perjanjian antara budak dan tuannya bahwa budak itu merdeka setelah membayar sejumlah harta yang disepakati, umumnya secara bertahap.",
+   "hadis": [
+    "bukhari:2560",
+    "bukhari:2561",
+    "bukhari:2563",
+    "bukhari:2717",
+    "bukhari:2735"
+   ]
+  },
+  {
+   "id": "gharib:kubbah",
+   "istilah": "Kubbah",
+   "penjelasan": "Kubbah ialah segumpal atau segulung rambut.",
+   "hadis": [
+    "bukhari:3488"
+   ]
+  },
+  {
+   "id": "gharib:kunut",
+   "istilah": "Kunut",
+   "penjelasan": "Kunut ialah doa yang dibaca dalam salat.",
+   "hadis": [
+    "bukhari:2932"
+   ]
+  },
+  {
+   "id": "gharib:kunyah",
+   "istilah": "Kunyah",
+   "penjelasan": "Kunyah ialah nama panggilan yang diawali Abu atau Ummu.",
+   "hadis": [
+    "bukhari:3114",
+    "bukhari:3115",
+    "bukhari:3537"
+   ]
+  },
+  {
+   "id": "gharib:kura",
+   "istilah": "Kura'",
+   "penjelasan": "Kura' ialah bagian kaki bawah hewan sembelihan; keduanya disebut sebagai contoh undangan atau hadiah yang sedikit.",
+   "hadis": [
+    "bukhari:2568"
+   ]
+  },
+  {
+   "id": "gharib:kuthbah",
+   "istilah": "Kuthbah",
+   "penjelasan": "Kuthbah ialah sedikit susu.",
+   "hadis": [
+    "bukhari:3615",
+    "bukhari:3652"
+   ]
+  },
+  {
+   "id": "gharib:la-mah",
+   "istilah": "la'mah",
+   "penjelasan": "La'mah: senjata; Sufyan sendiri menafsirkannya demikian dalam hadis ini.",
+   "hadis": [
+    "bukhari:2510"
+   ]
+  },
+  {
+   "id": "gharib:labah",
+   "istilah": "Labah",
+   "penjelasan": "Labah adalah hamparan tanah berbatu hitam; kedua labah yang dimaksud adalah dua hamparan tanah berbatu hitam di Madinah.",
+   "hadis": [
+    "bukhari:2600",
+    "bukhari:2889",
+    "bukhari:2893",
+    "bukhari:3041",
+    "bukhari:3367"
+   ]
+  },
+  {
+   "id": "gharib:labbaik",
+   "istilah": "Labbaik",
+   "penjelasan": "Labbaik ialah ucapan memenuhi panggilan, yakni aku siap menyambut panggilanmu.",
+   "hadis": [
+    "bukhari:2710"
+   ]
+  },
+  {
+   "id": "gharib:labbaika-wa-sa-daika",
+   "istilah": "Labbaika wa sa'daika",
+   "penjelasan": "Labbaika wa sa'daika ialah ungkapan memenuhi panggilan dengan penuh ketaatan dan mengharap kebahagiaan dari Allah.",
+   "hadis": [
+    "bukhari:3348"
+   ]
+  },
+  {
+   "id": "gharib:labinah",
+   "istilah": "Labinah",
+   "penjelasan": "Labinah ialah bata yang dipakai untuk membangun.",
+   "hadis": [
+    "bukhari:3534"
+   ]
+  },
+  {
+   "id": "gharib:laun",
+   "istilah": "Laun",
+   "penjelasan": "Laun ialah jenis kurma selain 'ajwah.",
+   "hadis": [
+    "bukhari:2709"
+   ]
+  },
+  {
+   "id": "gharib:li-an",
+   "istilah": "Li'an",
+   "penjelasan": "Li'an ialah sumpah khusus suami-istri yang saling melaknat dalam perkara tuduhan zina.",
+   "hadis": [
+    "bukhari:2671"
+   ]
+  },
+  {
+   "id": "gharib:lillah",
+   "istilah": "lillah",
+   "penjelasan": "Bada lillah di sini maknanya Allah berkehendak menampakkan apa yang telah ada dalam ilmu-Nya sejak azali, bukan berarti Allah baru mengetahui sesuatu yang sebelumnya tersembunyi bagi-Nya.",
+   "hadis": [
+    "bukhari:3464"
+   ]
+  },
+  {
+   "id": "gharib:liqah",
+   "istilah": "Liqah",
+   "penjelasan": "Liqah ialah unta betina yang sedang diperah susunya.",
+   "hadis": [
+    "bukhari:3041"
+   ]
+  },
+  {
+   "id": "gharib:liwa",
+   "istilah": "Liwa'",
+   "penjelasan": "Liwa' ialah bendera.",
+   "hadis": [
+    "bukhari:2974"
+   ]
+  },
+  {
+   "id": "gharib:luqathah",
+   "istilah": "Luqathah",
+   "penjelasan": "Luqathah ialah barang temuan yang dipungut untuk diumumkan kepada pemiliknya.",
+   "hadis": [
+    "bukhari:3189"
+   ]
+  },
+  {
+   "id": "gharib:ma-adin",
+   "istilah": "Ma'adin",
+   "penjelasan": "Ma'adin ialah asal-usul keturunan manusia yang menjadi sumber sifat-sifatnya, bagaikan tambang.",
+   "hadis": [
+    "bukhari:3383",
+    "bukhari:3493"
+   ]
+  },
+  {
+   "id": "gharib:ma-adin-al-arab",
+   "istilah": "Ma'adin al-'Arab",
+   "penjelasan": "Ma'adin al-'Arab ialah asal-usul dan pokok keturunan orang Arab.",
+   "hadis": [
+    "bukhari:3353"
+   ]
+  },
+  {
+   "id": "gharib:ma-adin-orang-arab",
+   "istilah": "Ma'adin orang Arab",
+   "penjelasan": "Ma'adin orang Arab ialah asal-usul dan pokok keturunan kabilah-kabilah Arab.",
+   "hadis": [
+    "bukhari:3374"
+   ]
+  },
+  {
+   "id": "gharib:ma-adzallah",
+   "istilah": "Ma'adzallah",
+   "penjelasan": "Ma'adzallah ialah ungkapan berlindung kepada Allah dari sesuatu yang tidak patut.",
+   "hadis": [
+    "bukhari:3389"
+   ]
+  },
+  {
+   "id": "gharib:mafazah",
+   "istilah": "Mafazah",
+   "penjelasan": "Mafazah ialah padang tandus yang jauh.",
+   "hadis": [
+    "bukhari:2948"
+   ]
+  },
+  {
+   "id": "gharib:maghazi",
+   "istilah": "Maghazi",
+   "penjelasan": "Maghazi ialah peperangan-peperangan yang diikuti Nabi ﷺ.",
+   "hadis": [
+    "bukhari:3014",
+    "bukhari:3015"
+   ]
+  },
+  {
+   "id": "gharib:maghnam",
+   "istilah": "Maghnam",
+   "penjelasan": "Maghnam ialah harta rampasan perang.",
+   "hadis": [
+    "bukhari:2810",
+    "bukhari:2852",
+    "bukhari:3119",
+    "bukhari:3126"
+   ]
+  },
+  {
+   "id": "gharib:mahram",
+   "istilah": "Mahram",
+   "penjelasan": "Mahram ialah kerabat yang haram dinikahi.",
+   "hadis": [
+    "bukhari:3006"
+   ]
+  },
+  {
+   "id": "gharib:mahya",
+   "istilah": "Mahya",
+   "penjelasan": "Mahya ialah apa yang terjadi.",
+   "hadis": [
+    "bukhari:3358"
+   ]
+  },
+  {
+   "id": "gharib:makhilah",
+   "istilah": "Makhilah",
+   "penjelasan": "Makhilah ialah awan yang disangka akan menurunkan hujan.",
+   "hadis": [
+    "bukhari:3206"
+   ]
+  },
+  {
+   "id": "gharib:makhraf",
+   "istilah": "Makhraf",
+   "penjelasan": "Makhraf ialah kebun tempat memetik buah.",
+   "hadis": [
+    "bukhari:3142"
+   ]
+  },
+  {
+   "id": "gharib:maksud-bagaikan-laut",
+   "istilah": "Maksud bagaikan laut",
+   "penjelasan": "Maksud bagaikan laut adalah larinya sangat cepat dan luas, seolah-olah tidak habis tenaganya.",
+   "hadis": [
+    "bukhari:2627"
+   ]
+  },
+  {
+   "id": "gharib:mal-rabih",
+   "istilah": "Mal rabih",
+   "penjelasan": "Mal rabih ialah harta yang beruntung.",
+   "hadis": [
+    "bukhari:2758"
+   ]
+  },
+  {
+   "id": "gharib:mala",
+   "istilah": "Mala'",
+   "penjelasan": "Mala' ialah majelis para pemuka suatu kaum.",
+   "hadis": [
+    "bukhari:3400"
+   ]
+  },
+  {
+   "id": "gharib:mamluk",
+   "istilah": "Mamluk",
+   "penjelasan": "Mamluk ialah budak yang dimiliki oleh tuannya.",
+   "hadis": [
+    "bukhari:2548"
+   ]
+  },
+  {
+   "id": "gharib:mana-ah",
+   "istilah": "Mana'ah",
+   "penjelasan": "Mana'ah ialah kekuatan dan kedudukan yang menghalangi orang lain mengganggunya.",
+   "hadis": [
+    "bukhari:3377"
+   ]
+  },
+  {
+   "id": "gharib:manaih",
+   "istilah": "Manaih",
+   "penjelasan": "Manaih ialah hewan yang dipinjamkan kepada orang lain agar susunya diambil manfaatnya, kemudian hewan itu dikembalikan kepada pemiliknya.",
+   "hadis": [
+    "bukhari:2567"
+   ]
+  },
+  {
+   "id": "gharib:manihah",
+   "istilah": "Manihah",
+   "penjelasan": "Manihah adalah hewan yang dipinjamkan kepada orang lain agar susunya diambil manfaatnya, kemudian hewan itu dikembalikan kepada pemiliknya; kambing itu berangkat dengan bejana kosong dan pulang dengan bejana berisi susu.",
+   "hadis": [
+    "bukhari:2629",
+    "bukhari:2631",
+    "bukhari:2632",
+    "bukhari:2633",
+    "bukhari:2634"
+   ]
+  },
+  {
+   "id": "gharib:manzilah",
+   "istilah": "Manzilah",
+   "penjelasan": "Manzilah ialah kedudukan atau posisi.",
+   "hadis": [
+    "bukhari:3706"
+   ]
+  },
+  {
+   "id": "gharib:maraqq-al-bathn",
+   "istilah": "Maraqq al-bathn",
+   "penjelasan": "Maraqq al-bathn ialah bagian lunak di bawah perut.",
+   "hadis": [
+    "bukhari:3207"
+   ]
+  },
+  {
+   "id": "gharib:marbith",
+   "istilah": "Marbith",
+   "penjelasan": "Marbith ialah tempat hewan diikat.",
+   "hadis": [
+    "bukhari:3022"
+   ]
+  },
+  {
+   "id": "gharib:marbu",
+   "istilah": "Marbu'",
+   "penjelasan": "Marbu' ialah sedang perawakannya, tidak tinggi dan tidak pendek.",
+   "hadis": [
+    "bukhari:3395",
+    "bukhari:3396"
+   ]
+  },
+  {
+   "id": "gharib:marfu",
+   "istilah": "Marfu'",
+   "penjelasan": "Marfu' ialah riwayat yang disandarkan kepada Nabi ﷺ.",
+   "hadis": [
+    "bukhari:3334",
+    "bukhari:3362"
+   ]
+  },
+  {
+   "id": "gharib:marj",
+   "istilah": "Marj",
+   "penjelasan": "Marj ialah padang tempat hewan merumput.",
+   "hadis": [
+    "bukhari:3646"
+   ]
+  },
+  {
+   "id": "gharib:masahi",
+   "istilah": "Masahi",
+   "penjelasan": "Masahi ialah cangkul-cangkul untuk menggali dan bekerja di ladang.",
+   "hadis": [
+    "bukhari:3647"
+   ]
+  },
+  {
+   "id": "gharib:mashahif",
+   "istilah": "Mashahif",
+   "penjelasan": "Mashahif ialah mushaf-mushaf, jamak dari mushaf.",
+   "hadis": [
+    "bukhari:2807"
+   ]
+  },
+  {
+   "id": "gharib:mathwiyah",
+   "istilah": "Mathwiyah",
+   "penjelasan": "Mathwiyah ialah berdinding, seperti sumur yang dibangun dindingnya.",
+   "hadis": [
+    "bukhari:3738"
+   ]
+  },
+  {
+   "id": "gharib:mauhibah",
+   "istilah": "Mauhibah",
+   "penjelasan": "Mauhibah ialah pemberian hibah.",
+   "hadis": [
+    "bukhari:2650"
+   ]
+  },
+  {
+   "id": "gharib:maula",
+   "istilah": "Maula",
+   "penjelasan": "Maula di sini adalah bekas budak yang telah dimerdekakan.",
+   "hadis": [
+    "bukhari:2592",
+    "bukhari:2594",
+    "bukhari:2624",
+    "bukhari:2630",
+    "bukhari:2689",
+    "bukhari:2699",
+    "bukhari:2762",
+    "bukhari:2764",
+    "bukhari:2818",
+    "bukhari:2965",
+    "bukhari:2966",
+    "bukhari:3001",
+    "bukhari:3024",
+    "bukhari:3025",
+    "bukhari:3039",
+    "bukhari:3129",
+    "bukhari:3142",
+    "bukhari:3171",
+    "bukhari:3277",
+    "bukhari:3293",
+    "bukhari:3367",
+    "bukhari:3736",
+    "bukhari:3737"
+   ]
+  },
+  {
+   "id": "gharib:maula-dalam-sanad-ini",
+   "istilah": "Maula dalam sanad ini",
+   "penjelasan": "Maula dalam sanad ini ialah mantan sahaya yang telah dimerdekakan.",
+   "hadis": [
+    "bukhari:3449"
+   ]
+  },
+  {
+   "id": "gharib:mausa",
+   "istilah": "Mausa",
+   "penjelasan": "Mausa ialah pisau cukur.",
+   "hadis": [
+    "bukhari:3045"
+   ]
+  },
+  {
+   "id": "gharib:mautan",
+   "istilah": "Mautan",
+   "penjelasan": "Mautan ialah kematian yang menimpa banyak orang.",
+   "hadis": [
+    "bukhari:3176"
+   ]
+  },
+  {
+   "id": "gharib:mawali",
+   "istilah": "Mawali",
+   "penjelasan": "Mawali adalah bentuk jamak dari maula, yaitu bekas budak yang telah dimerdekakan.",
+   "hadis": [
+    "bukhari:2581",
+    "bukhari:3172",
+    "bukhari:3179",
+    "bukhari:3504",
+    "bukhari:3512"
+   ]
+  },
+  {
+   "id": "gharib:mawla",
+   "istilah": "Mawla",
+   "penjelasan": "Mawla di sini ialah mantan budak.",
+   "hadis": [
+    "bukhari:2889"
+   ]
+  },
+  {
+   "id": "gharib:mazadah",
+   "istilah": "Mazadah",
+   "penjelasan": "Mazadah ialah kantong air besar dari kulit.",
+   "hadis": [
+    "bukhari:3571"
+   ]
+  },
+  {
+   "id": "gharib:membelaku",
+   "istilah": "membelaku",
+   "penjelasan": "Maksudnya, siapa yang menolongku menghadapi laki-laki itu dan tidak mencelaku apabila aku membalas perbuatannya.",
+   "hadis": [
+    "bukhari:2637"
+   ]
+  },
+  {
+   "id": "gharib:menahan-nahan",
+   "istilah": "menahan-nahan",
+   "penjelasan": "Jangan menahan-nahan maksudnya jangan menyimpan harta secara kikir dan menahan sedekah, karena Allah akan menahan pemberian-Nya kepadamu.",
+   "hadis": [
+    "bukhari:2590"
+   ]
+  },
+  {
+   "id": "gharib:menempelkan-hidung-ke-tanah",
+   "istilah": "Menempelkan hidung ke tanah",
+   "penjelasan": "Menempelkan hidung ke tanah ialah ungkapan untuk menghinakan seseorang.",
+   "hadis": [
+    "bukhari:3704"
+   ]
+  },
+  {
+   "id": "gharib:menghitung-hitung",
+   "istilah": "menghitung-hitung",
+   "penjelasan": "Menghitung-hitung maksudnya menghitung-hitung pemberian dengan kikir, sehingga Allah membatasi pemberian-Nya kepadamu. Penjelasan menahan-nahan lihat pada hadis no. 2590.",
+   "hadis": [
+    "bukhari:2591"
+   ]
+  },
+  {
+   "id": "gharib:mighfar",
+   "istilah": "Mighfar",
+   "penjelasan": "Mighfar ialah pelindung kepala dari rajutan logam.",
+   "hadis": [
+    "bukhari:3044"
+   ]
+  },
+  {
+   "id": "gharib:mikhdhab",
+   "istilah": "Mikhdhab",
+   "penjelasan": "Mikhdhab ialah baskom atau bejana besar untuk mencuci.",
+   "hadis": [
+    "bukhari:3575"
+   ]
+  },
+  {
+   "id": "gharib:mikhraf",
+   "istilah": "Mikhraf",
+   "penjelasan": "Mikhraf ialah kebun kurma yang dipetik buahnya.",
+   "hadis": [
+    "bukhari:2770"
+   ]
+  },
+  {
+   "id": "gharib:miktal",
+   "istilah": "Miktal",
+   "penjelasan": "Miktal adalah keranjang besar.",
+   "hadis": [
+    "bukhari:2600",
+    "bukhari:3401"
+   ]
+  },
+  {
+   "id": "gharib:milhafah",
+   "istilah": "Milhafah",
+   "penjelasan": "Milhafah ialah kain yang dipakai menyelimuti badan.",
+   "hadis": [
+    "bukhari:3628"
+   ]
+  },
+  {
+   "id": "gharib:minthaq",
+   "istilah": "Minthaq",
+   "penjelasan": "Minthaq ialah ikat pinggang atau kain pengikat pinggang.",
+   "hadis": [
+    "bukhari:3364"
+   ]
+  },
+  {
+   "id": "gharib:mishbah",
+   "istilah": "Mishbah",
+   "penjelasan": "Mishbah ialah pelita atau lampu yang menerangi.",
+   "hadis": [
+    "bukhari:3639"
+   ]
+  },
+  {
+   "id": "gharib:misk",
+   "istilah": "Misk",
+   "penjelasan": "Misk ialah kasturi, bahan wangi-wangian.",
+   "hadis": [
+    "bukhari:2803",
+    "bukhari:3553"
+   ]
+  },
+  {
+   "id": "gharib:mu-ahad",
+   "istilah": "Mu'ahad",
+   "penjelasan": "Mu'ahad ialah orang nonmuslim yang terikat perjanjian perlindungan dengan kaum muslimin.",
+   "hadis": [
+    "bukhari:3166"
+   ]
+  },
+  {
+   "id": "gharib:mu-aradhah",
+   "istilah": "Mu'aradhah",
+   "penjelasan": "Mu'aradhah ialah saling membacakan Al-Qur'an untuk disimak dan dicocokkan.",
+   "hadis": [
+    "bukhari:3220",
+    "bukhari:3623",
+    "bukhari:3624"
+   ]
+  },
+  {
+   "id": "gharib:mu-timah",
+   "istilah": "Mu'timah",
+   "penjelasan": "Mu'timah ialah perempuan yang anak-anaknya yatim.",
+   "hadis": [
+    "bukhari:3571"
+   ]
+  },
+  {
+   "id": "gharib:mud",
+   "istilah": "Mud",
+   "penjelasan": "Mud ialah satuan takaran.",
+   "hadis": [
+    "bukhari:2889",
+    "bukhari:3673"
+   ]
+  },
+  {
+   "id": "gharib:mudan",
+   "istilah": "mudan",
+   "penjelasan": "Mudan: pisau-pisau; bentuk tunggalnya mudyah.",
+   "hadis": [
+    "bukhari:2507"
+   ]
+  },
+  {
+   "id": "gharib:mudarasah",
+   "istilah": "Mudarasah",
+   "penjelasan": "Mudarasah ialah saling mempelajari dan membacakan Al-Qur'an.",
+   "hadis": [
+    "bukhari:3220",
+    "bukhari:3554"
+   ]
+  },
+  {
+   "id": "gharib:mudd",
+   "istilah": "Mudd",
+   "penjelasan": "Mudd ialah takaran.",
+   "hadis": [
+    "bukhari:2893"
+   ]
+  },
+  {
+   "id": "gharib:muddakir",
+   "istilah": "Muddakir",
+   "penjelasan": "Muddakir ialah orang yang mengambil pelajaran dan peringatan; kata ini dibaca dengan dal.",
+   "hadis": [
+    "bukhari:3341",
+    "bukhari:3345"
+   ]
+  },
+  {
+   "id": "gharib:mudghah",
+   "istilah": "Mudghah",
+   "penjelasan": "Mudghah ialah segumpal daging pada tahap berikutnya.",
+   "hadis": [
+    "bukhari:3208"
+   ]
+  },
+  {
+   "id": "gharib:mudhghah",
+   "istilah": "Mudhghah",
+   "penjelasan": "Mudhghah ialah segumpal daging pada tahap penciptaan janin berikutnya.",
+   "hadis": [
+    "bukhari:3332"
+   ]
+  },
+  {
+   "id": "gharib:mudzammam",
+   "istilah": "Mudzammam",
+   "penjelasan": "Mudzammam ialah yang tercela, lawan makna Muhammad.",
+   "hadis": [
+    "bukhari:3533"
+   ]
+  },
+  {
+   "id": "gharib:muhaddats",
+   "istilah": "Muhaddats",
+   "penjelasan": "Muhaddats ialah orang yang Allah ilhamkan kebenaran ke dalam hatinya tanpa ia menjadi nabi.",
+   "hadis": [
+    "bukhari:3689"
+   ]
+  },
+  {
+   "id": "gharib:muhaddatsun",
+   "istilah": "Muhaddatsun",
+   "penjelasan": "Muhaddatsun ialah orang-orang yang diberi ilham kebenaran dalam hati mereka tanpa menjadi nabi.",
+   "hadis": [
+    "bukhari:3469"
+   ]
+  },
+  {
+   "id": "gharib:muhammad",
+   "istilah": "Muhammad",
+   "penjelasan": "Muhammad ialah yang terpuji.",
+   "hadis": [
+    "bukhari:3533"
+   ]
+  },
+  {
+   "id": "gharib:muhdits",
+   "istilah": "Muhdits",
+   "penjelasan": "Muhdits ialah pelaku perkara baru yang menyelisihi syariat.",
+   "hadis": [
+    "bukhari:3172",
+    "bukhari:3179"
+   ]
+  },
+  {
+   "id": "gharib:muhrim",
+   "istilah": "Muhrim",
+   "penjelasan": "Muhrim ialah orang yang sedang berihram untuk haji atau umrah.",
+   "hadis": [
+    "bukhari:2570",
+    "bukhari:2596",
+    "bukhari:2914"
+   ]
+  },
+  {
+   "id": "gharib:muhshan",
+   "istilah": "Muhshan",
+   "penjelasan": "Muhshan ialah orang yang telah berjimak dalam pernikahan yang sah.",
+   "hadis": [
+    "bukhari:2649"
+   ]
+  },
+  {
+   "id": "gharib:muhtalim",
+   "istilah": "Muhtalim",
+   "penjelasan": "Muhtalim adalah orang yang telah balig, ditandai dengan mimpi basah.",
+   "hadis": [
+    "bukhari:2665",
+    "bukhari:3110"
+   ]
+  },
+  {
+   "id": "gharib:mukatabah",
+   "istilah": "Mukatabah",
+   "penjelasan": "Mukatabah ialah budak perempuan yang membuat perjanjian dengan tuannya untuk merdeka setelah membayar sejumlah harta yang disepakati.",
+   "hadis": [
+    "bukhari:2565",
+    "bukhari:2726"
+   ]
+  },
+  {
+   "id": "gharib:mulshaq",
+   "istilah": "Mulshaq",
+   "penjelasan": "Mulshaq ialah orang yang melekat atau terikat pada suatu kaum padahal bukan dari inti mereka.",
+   "hadis": [
+    "bukhari:3007"
+   ]
+  },
+  {
+   "id": "gharib:muq",
+   "istilah": "Muq",
+   "penjelasan": "Muq ialah sepatu kulit yang menutupi kaki.",
+   "hadis": [
+    "bukhari:3467"
+   ]
+  },
+  {
+   "id": "gharib:muqatilah",
+   "istilah": "Muqatilah",
+   "penjelasan": "Muqatilah ialah para pejuang yang berperang.",
+   "hadis": [
+    "bukhari:3043"
+   ]
+  },
+  {
+   "id": "gharib:murdhi",
+   "istilah": "Murdhi'",
+   "penjelasan": "Murdhi' ialah perempuan yang menyusui.",
+   "hadis": [
+    "bukhari:3255"
+   ]
+  },
+  {
+   "id": "gharib:muruth",
+   "istilah": "Muruth",
+   "penjelasan": "Muruth ialah kain-kain; bentuk tunggalnya mirth, sehelai kain.",
+   "hadis": [
+    "bukhari:2881"
+   ]
+  },
+  {
+   "id": "gharib:mushaharah",
+   "istilah": "Mushaharah",
+   "penjelasan": "Mushaharah ialah hubungan kekerabatan yang terjalin karena perkawinan.",
+   "hadis": [
+    "bukhari:3729"
+   ]
+  },
+  {
+   "id": "gharib:muslimin",
+   "istilah": "muslimin",
+   "penjelasan": "Akhir kaum muslimin maksudnya generasi kaum muslimin yang datang kemudian.",
+   "hadis": [
+    "bukhari:3125"
+   ]
+  },
+  {
+   "id": "gharib:mutaba-ah",
+   "istilah": "Mutaba'ah",
+   "penjelasan": "Mutaba'ah ialah periwayatan lain yang mengikuti jalur periwayatan hadis yang sama.",
+   "hadis": [
+    "bukhari:3379",
+    "bukhari:3697"
+   ]
+  },
+  {
+   "id": "gharib:mutafahhisy",
+   "istilah": "Mutafahhisy",
+   "penjelasan": "Mutafahhisy ialah orang yang sengaja berkata atau berbuat keji.",
+   "hadis": [
+    "bukhari:3559"
+   ]
+  },
+  {
+   "id": "gharib:mutslah",
+   "istilah": "Mutslah",
+   "penjelasan": "Mutslah ialah mutilasi terhadap mayat.",
+   "hadis": [
+    "bukhari:3039"
+   ]
+  },
+  {
+   "id": "gharib:muzaffat",
+   "istilah": "Muzaffat",
+   "penjelasan": "Muzaffat ialah wadah yang dilapisi ter.",
+   "hadis": [
+    "bukhari:3095"
+   ]
+  },
+  {
+   "id": "gharib:na-aya",
+   "istilah": "Na'aya",
+   "penjelasan": "Na'aya ialah seruan pengumuman kematian.",
+   "hadis": [
+    "bukhari:3022"
+   ]
+  },
+  {
+   "id": "gharib:nabbasy",
+   "istilah": "Nabbasy",
+   "penjelasan": "Nabbasy ialah orang yang menggali kubur.",
+   "hadis": [
+    "bukhari:3450"
+   ]
+  },
+  {
+   "id": "gharib:nabdz",
+   "istilah": "Nabdz",
+   "penjelasan": "Nabdz ialah melemparkan kembali atau membatalkan perjanjian kepada pihak lain.",
+   "hadis": [
+    "bukhari:3177"
+   ]
+  },
+  {
+   "id": "gharib:nabidz",
+   "istilah": "Nabidz",
+   "penjelasan": "Nabidz ialah minuman dari rendaman buah.",
+   "hadis": [
+    "bukhari:3700"
+   ]
+  },
+  {
+   "id": "gharib:nabl",
+   "istilah": "Nabl",
+   "penjelasan": "Nabl ialah anak panah.",
+   "hadis": [
+    "bukhari:3045"
+   ]
+  },
+  {
+   "id": "gharib:nadb",
+   "istilah": "Nadb",
+   "penjelasan": "Nadb ialah bekas pukulan yang tampak pada batu itu.",
+   "hadis": [
+    "bukhari:3404"
+   ]
+  },
+  {
+   "id": "gharib:nadhi",
+   "istilah": "Nadhi",
+   "penjelasan": "Nadhi ialah batang anak panah.",
+   "hadis": [
+    "bukhari:3610"
+   ]
+  },
+  {
+   "id": "gharib:nadhih",
+   "istilah": "Nadhih",
+   "penjelasan": "Nadhih ialah unta yang dipakai menimba air untuk pengairan.",
+   "hadis": [
+    "bukhari:2967"
+   ]
+  },
+  {
+   "id": "gharib:nafal",
+   "istilah": "Nafal",
+   "penjelasan": "Nafal ialah tambahan bagian yang diberikan di luar bagian pokok.",
+   "hadis": [
+    "bukhari:3134",
+    "bukhari:3135"
+   ]
+  },
+  {
+   "id": "gharib:nafid",
+   "istilah": "Nafid",
+   "penjelasan": "Nafid ialah menggigil yang menyertai demam.",
+   "hadis": [
+    "bukhari:3388"
+   ]
+  },
+  {
+   "id": "gharib:nahb",
+   "istilah": "Nahb",
+   "penjelasan": "Nahb ialah harta rampasan yang diambil.",
+   "hadis": [
+    "bukhari:3133"
+   ]
+  },
+  {
+   "id": "gharib:nahmah",
+   "istilah": "Nahmah",
+   "penjelasan": "Nahmah ialah kebutuhan atau tujuan yang hendak dicapai.",
+   "hadis": [
+    "bukhari:3001"
+   ]
+  },
+  {
+   "id": "gharib:nahr",
+   "istilah": "Nahr",
+   "penjelasan": "Nahr ialah bagian atas dada dekat leher.",
+   "hadis": [
+    "bukhari:3100"
+   ]
+  },
+  {
+   "id": "gharib:naqara",
+   "istilah": "Naqara",
+   "penjelasan": "Naqara ialah mengetuk atau mematukkan sesuatu ke tanah.",
+   "hadis": [
+    "bukhari:3734"
+   ]
+  },
+  {
+   "id": "gharib:naqir",
+   "istilah": "Naqir",
+   "penjelasan": "Naqir ialah wadah dari kayu yang dilubangi.",
+   "hadis": [
+    "bukhari:3095"
+   ]
+  },
+  {
+   "id": "gharib:naqus",
+   "istilah": "Naqus",
+   "penjelasan": "Naqus ialah alat pemanggil berupa kayu yang dipukul dengan kayu yang lebih kecil.",
+   "hadis": [
+    "bukhari:3457"
+   ]
+  },
+  {
+   "id": "gharib:nasam",
+   "istilah": "Nasam",
+   "penjelasan": "Nasam ialah ruh-ruh atau jiwa-jiwa.",
+   "hadis": [
+    "bukhari:3342"
+   ]
+  },
+  {
+   "id": "gharib:nashif",
+   "istilah": "Nashif",
+   "penjelasan": "Nashif ialah kerudung penutup kepala.",
+   "hadis": [
+    "bukhari:2796"
+   ]
+  },
+  {
+   "id": "gharib:natna",
+   "istilah": "Natna",
+   "penjelasan": "Natna ialah yang busuk, sebutan untuk para tawanan itu.",
+   "hadis": [
+    "bukhari:3139"
+   ]
+  },
+  {
+   "id": "gharib:nawashi",
+   "istilah": "Nawashi",
+   "penjelasan": "Nawashi ialah ubun-ubun, rambut di bagian depan kepala kuda.",
+   "hadis": [
+    "bukhari:3642",
+    "bukhari:3643",
+    "bukhari:3644",
+    "bukhari:3645"
+   ]
+  },
+  {
+   "id": "gharib:nawl",
+   "istilah": "Nawl",
+   "penjelasan": "Nawl ialah upah angkut atau ongkos menumpang perahu.",
+   "hadis": [
+    "bukhari:3401"
+   ]
+  },
+  {
+   "id": "gharib:ni-ma-ar-rajul",
+   "istilah": "Ni'ma ar-rajul",
+   "penjelasan": "Ni'ma ar-rajul ialah ungkapan pujian, artinya alangkah baiknya laki-laki itu.",
+   "hadis": [
+    "bukhari:3738"
+   ]
+  },
+  {
+   "id": "gharib:nithaq",
+   "istilah": "Nithaq",
+   "penjelasan": "Nithaq ialah ikat pinggang; Dzat an-Nithaqain artinya pemilik dua ikat pinggang.",
+   "hadis": [
+    "bukhari:2979"
+   ]
+  },
+  {
+   "id": "gharib:niwa",
+   "istilah": "Niwa'",
+   "penjelasan": "Niwa' ialah permusuhan.",
+   "hadis": [
+    "bukhari:2860"
+   ]
+  },
+  {
+   "id": "gharib:nusyuz",
+   "istilah": "Nusyuz",
+   "penjelasan": "Nusyuz di sini ialah suami tidak menunaikan kewajiban terhadap istrinya, seperti nafkah dan pergaulan yang baik.",
+   "hadis": [
+    "bukhari:2694"
+   ]
+  },
+  {
+   "id": "gharib:nuthfah",
+   "istilah": "Nuthfah",
+   "penjelasan": "Nuthfah ialah air mani pada tahap awal penciptaan janin.",
+   "hadis": [
+    "bukhari:3333"
+   ]
+  },
+  {
+   "id": "gharib:qa-b",
+   "istilah": "Qa'b",
+   "penjelasan": "Qa'b ialah mangkuk besar untuk minum.",
+   "hadis": [
+    "bukhari:3615"
+   ]
+  },
+  {
+   "id": "gharib:qa-if",
+   "istilah": "Qa'if",
+   "penjelasan": "Qa'if ialah orang yang mengenali nasab atau hubungan kekerabatan dari jejak dan kemiripan anggota tubuh.",
+   "hadis": [
+    "bukhari:3731"
+   ]
+  },
+  {
+   "id": "gharib:qa-ud",
+   "istilah": "Qa'ud",
+   "penjelasan": "Qa'ud ialah unta muda yang dijadikan tunggangan.",
+   "hadis": [
+    "bukhari:2872"
+   ]
+  },
+  {
+   "id": "gharib:qab",
+   "istilah": "Qab",
+   "penjelasan": "Qab ialah kadar atau ukuran seukuran busur; maksudnya tempat seukuran itu di surga.",
+   "hadis": [
+    "bukhari:3252",
+    "bukhari:3253"
+   ]
+  },
+  {
+   "id": "gharib:qaba",
+   "istilah": "Qaba'",
+   "penjelasan": "Qaba' ialah pakaian luar yang dikenakan di atas pakaian lain.",
+   "hadis": [
+    "bukhari:2657"
+   ]
+  },
+  {
+   "id": "gharib:qabil",
+   "istilah": "qabil",
+   "penjelasan": "Qabil: orang yang menjamin pembayaran utang.",
+   "hadis": [
+    "bukhari:2509"
+   ]
+  },
+  {
+   "id": "gharib:qabu-qaus",
+   "istilah": "Qabu qaus",
+   "penjelasan": "Qabu qaus ialah seukuran busur.",
+   "hadis": [
+    "bukhari:2793",
+    "bukhari:2796"
+   ]
+  },
+  {
+   "id": "gharib:qadah",
+   "istilah": "Qadah",
+   "penjelasan": "Qadah ialah bejana yang dipakai untuk minum.",
+   "hadis": [
+    "bukhari:3109"
+   ]
+  },
+  {
+   "id": "gharib:qaddum",
+   "istilah": "Qaddum",
+   "penjelasan": "Qaddum ialah kapak kecil.",
+   "hadis": [
+    "bukhari:3401"
+   ]
+  },
+  {
+   "id": "gharib:qadzf",
+   "istilah": "Qadzf",
+   "penjelasan": "Qadzf ialah menuduh seseorang berzina.",
+   "hadis": [
+    "bukhari:2671"
+   ]
+  },
+  {
+   "id": "gharib:qailah",
+   "istilah": "Qailah",
+   "penjelasan": "Qailah ialah istirahat pada tengah hari.",
+   "hadis": [
+    "bukhari:2910",
+    "bukhari:2913"
+   ]
+  },
+  {
+   "id": "gharib:qaishar",
+   "istilah": "Qaishar",
+   "penjelasan": "Qaishar ialah gelar kaisar Romawi.",
+   "hadis": [
+    "bukhari:2936",
+    "bukhari:2940",
+    "bukhari:3027",
+    "bukhari:3120",
+    "bukhari:3159",
+    "bukhari:3618"
+   ]
+  },
+  {
+   "id": "gharib:qalabah",
+   "istilah": "Qalabah",
+   "penjelasan": "Qalabah ialah rasa sakit atau penyakit yang membuat orang gelisah.",
+   "hadis": [
+    "bukhari:3022"
+   ]
+  },
+  {
+   "id": "gharib:qalib",
+   "istilah": "Qalib",
+   "penjelasan": "Qalib ialah sumur.",
+   "hadis": [
+    "bukhari:3664",
+    "bukhari:3682"
+   ]
+  },
+  {
+   "id": "gharib:qaliib",
+   "istilah": "Qaliib",
+   "penjelasan": "Qaliib ialah sumur.",
+   "hadis": [
+    "bukhari:2934"
+   ]
+  },
+  {
+   "id": "gharib:qalush",
+   "istilah": "Qalush",
+   "penjelasan": "Qalush ialah unta betina muda.",
+   "hadis": [
+    "bukhari:3544"
+   ]
+  },
+  {
+   "id": "gharib:qamish",
+   "istilah": "Qamish",
+   "penjelasan": "Qamish ialah baju.",
+   "hadis": [
+    "bukhari:2919",
+    "bukhari:3008"
+   ]
+  },
+  {
+   "id": "gharib:qaml",
+   "istilah": "Qaml",
+   "penjelasan": "Qaml ialah kutu.",
+   "hadis": [
+    "bukhari:2920"
+   ]
+  },
+  {
+   "id": "gharib:qarn",
+   "istilah": "Qarn",
+   "penjelasan": "Qarn ialah generasi atau kurun manusia; qurun adalah bentuk jamaknya.",
+   "hadis": [
+    "bukhari:3557"
+   ]
+  },
+  {
+   "id": "gharib:qarnan",
+   "istilah": "Qarnan",
+   "penjelasan": "Qarnan ialah dua tiang penyangga pada sumur.",
+   "hadis": [
+    "bukhari:3738"
+   ]
+  },
+  {
+   "id": "gharib:qashab",
+   "istilah": "qashab",
+   "penjelasan": "Qashab: bambu yang dapat ditajamkan untuk menyembelih.",
+   "hadis": [
+    "bukhari:2507",
+    "bukhari:3075"
+   ]
+  },
+  {
+   "id": "gharib:qasim",
+   "istilah": "Qasim",
+   "penjelasan": "Qasim ialah pembagi.",
+   "hadis": [
+    "bukhari:3114",
+    "bukhari:3116",
+    "bukhari:3117"
+   ]
+  },
+  {
+   "id": "gharib:qatarah",
+   "istilah": "Qatarah",
+   "penjelasan": "Qatarah ialah kegelapan dan kehitaman pada wajah.",
+   "hadis": [
+    "bukhari:3350"
+   ]
+  },
+  {
+   "id": "gharib:qath-as-sabil",
+   "istilah": "Qath' as-sabil",
+   "penjelasan": "Qath' as-sabil ialah perampokan dan pemutusan jalan bagi orang yang melintas.",
+   "hadis": [
+    "bukhari:3595"
+   ]
+  },
+  {
+   "id": "gharib:qathifah",
+   "istilah": "Qathifah",
+   "penjelasan": "Qathifah ialah selimut atau kain tebal yang dipakai untuk berselimut.",
+   "hadis": [
+    "bukhari:2638",
+    "bukhari:2886",
+    "bukhari:2987",
+    "bukhari:3033",
+    "bukhari:3056",
+    "bukhari:3057"
+   ]
+  },
+  {
+   "id": "gharib:qathuf",
+   "istilah": "Qathuf",
+   "penjelasan": "Qathuf ialah lambat dan pendek langkahnya.",
+   "hadis": [
+    "bukhari:2867"
+   ]
+  },
+  {
+   "id": "gharib:qibalan",
+   "istilah": "Qibalan",
+   "penjelasan": "Qibalan ialah dua tali sandal; qibal adalah tali yang diikatkan pada tali yang berada di antara dua jari kaki.",
+   "hadis": [
+    "bukhari:3107"
+   ]
+  },
+  {
+   "id": "gharib:qid",
+   "istilah": "Qid",
+   "penjelasan": "Qid ialah ukuran; tempat qid yakni tempat seukuran cambuknya.",
+   "hadis": [
+    "bukhari:2796"
+   ]
+  },
+  {
+   "id": "gharib:qidh",
+   "istilah": "Qidh",
+   "penjelasan": "Qidh ialah batang anak panah.",
+   "hadis": [
+    "bukhari:3610"
+   ]
+  },
+  {
+   "id": "gharib:qilaadah",
+   "istilah": "Qilaadah",
+   "penjelasan": "Qilaadah ialah kalung yang digantungkan pada leher.",
+   "hadis": [
+    "bukhari:3005"
+   ]
+  },
+  {
+   "id": "gharib:qilal-hajar",
+   "istilah": "Qilal Hajar",
+   "penjelasan": "Qilal Hajar ialah tempayan-tempayan besar dari Hajar.",
+   "hadis": [
+    "bukhari:3207"
+   ]
+  },
+  {
+   "id": "gharib:qirab",
+   "istilah": "Qirab",
+   "penjelasan": "Qirab ialah kantong air dari kulit.",
+   "hadis": [
+    "bukhari:2880",
+    "bukhari:2881"
+   ]
+  },
+  {
+   "id": "gharib:qirath",
+   "istilah": "Qirath",
+   "penjelasan": "Qirath ialah satuan ukuran pahala yang disebutkan dalam hadis.",
+   "hadis": [
+    "bukhari:3324",
+    "bukhari:3325",
+    "bukhari:3459"
+   ]
+  },
+  {
+   "id": "gharib:qishash",
+   "istilah": "Qishash",
+   "penjelasan": "Qishash ialah balasan yang setimpal atas perbuatan terhadap jiwa atau anggota badan.",
+   "hadis": [
+    "bukhari:2703",
+    "bukhari:2805",
+    "bukhari:2806"
+   ]
+  },
+  {
+   "id": "gharib:qithaf",
+   "istilah": "Qithaf",
+   "penjelasan": "Qithaf ialah kelambanan dan pendeknya langkah.",
+   "hadis": [
+    "bukhari:2867"
+   ]
+  },
+  {
+   "id": "gharib:qu-ash",
+   "istilah": "Qu'ash",
+   "penjelasan": "Qu'ash ialah penyakit yang mematikan kambing dengan seketika.",
+   "hadis": [
+    "bukhari:3176"
+   ]
+  },
+  {
+   "id": "gharib:qubbah",
+   "istilah": "Qubbah",
+   "penjelasan": "Qubbah ialah kemah kecil dengan bagian atas membulat.",
+   "hadis": [
+    "bukhari:2915",
+    "bukhari:3147",
+    "bukhari:3176",
+    "bukhari:3566"
+   ]
+  },
+  {
+   "id": "gharib:qudzadz",
+   "istilah": "Qudzadz",
+   "penjelasan": "Qudzadz ialah bulu-bulu pada anak panah.",
+   "hadis": [
+    "bukhari:3610"
+   ]
+  },
+  {
+   "id": "gharib:quff",
+   "istilah": "Quff",
+   "penjelasan": "Quff ialah bibir sumur yang ditinggikan dari tanah di sekelilingnya.",
+   "hadis": [
+    "bukhari:3674"
+   ]
+  },
+  {
+   "id": "gharib:qulush",
+   "istilah": "Qulush",
+   "penjelasan": "Qulush ialah unta betina muda.",
+   "hadis": [
+    "bukhari:2730"
+   ]
+  },
+  {
+   "id": "gharib:qunut",
+   "istilah": "Qunut",
+   "penjelasan": "Qunut ialah doa yang dibaca dalam salat pada keadaan tertentu.",
+   "hadis": [
+    "bukhari:3064",
+    "bukhari:3170"
+   ]
+  },
+  {
+   "id": "gharib:qurra",
+   "istilah": "Qurra'",
+   "penjelasan": "Qurra' ialah para penghafal dan pembaca Al-Qur'an.",
+   "hadis": [
+    "bukhari:3170"
+   ]
+  },
+  {
+   "id": "gharib:qushshah",
+   "istilah": "Qushshah",
+   "penjelasan": "Qushshah ialah seikat rambut jambul, termasuk rambut sambungan yang dipakai perempuan.",
+   "hadis": [
+    "bukhari:3468"
+   ]
+  },
+  {
+   "id": "gharib:rab-ah",
+   "istilah": "Rab'ah",
+   "penjelasan": "Rab'ah ialah sedang perawakannya, tidak tinggi dan tidak pendek.",
+   "hadis": [
+    "bukhari:3394",
+    "bukhari:3547"
+   ]
+  },
+  {
+   "id": "gharib:raba-iyah",
+   "istilah": "Raba'iyah",
+   "penjelasan": "Raba'iyah ialah gigi yang terletak di samping gigi seri.",
+   "hadis": [
+    "bukhari:2911"
+   ]
+  },
+  {
+   "id": "gharib:rabih",
+   "istilah": "Rabih",
+   "penjelasan": "Rabih ialah yang menghasilkan keuntungan.",
+   "hadis": [
+    "bukhari:2769"
+   ]
+  },
+  {
+   "id": "gharib:radha-ah",
+   "istilah": "Radha'ah",
+   "penjelasan": "Radha'ah ialah penyusuan yang menimbulkan hubungan mahram seperti hubungan nasab.",
+   "hadis": [
+    "bukhari:2645",
+    "bukhari:2646",
+    "bukhari:2647"
+   ]
+  },
+  {
+   "id": "gharib:radhkh",
+   "istilah": "Radhkh",
+   "penjelasan": "Radhkh ialah pemberian yang sedikit.",
+   "hadis": [
+    "bukhari:3094"
+   ]
+  },
+  {
+   "id": "gharib:radm",
+   "istilah": "Radm",
+   "penjelasan": "Radm ialah dinding penghalang yang kokoh.",
+   "hadis": [
+    "bukhari:3346",
+    "bukhari:3347",
+    "bukhari:3598"
+   ]
+  },
+  {
+   "id": "gharib:rafraf",
+   "istilah": "Rafraf",
+   "penjelasan": "Rafraf ialah hamparan hijau yang terbentang; di sini yang dilihat menutup ufuk langit.",
+   "hadis": [
+    "bukhari:3233"
+   ]
+  },
+  {
+   "id": "gharib:raghasa",
+   "istilah": "raghasa",
+   "penjelasan": "Raghasa berarti Allah memberinya harta yang banyak dan memberkahinya.",
+   "hadis": [
+    "bukhari:3478"
+   ]
+  },
+  {
+   "id": "gharib:raghibah",
+   "istilah": "Raghibah",
+   "penjelasan": "Raghibah ialah mengharap kebaikan atau pemberian dari anaknya.",
+   "hadis": [
+    "bukhari:3183"
+   ]
+  },
+  {
+   "id": "gharib:raha",
+   "istilah": "Raha",
+   "penjelasan": "Raha ialah alat penggiling.",
+   "hadis": [
+    "bukhari:3705"
+   ]
+  },
+  {
+   "id": "gharib:rahib",
+   "istilah": "Rahib",
+   "penjelasan": "Rahib ialah pendeta atau ahli ibadah yang menyendiri.",
+   "hadis": [
+    "bukhari:3470"
+   ]
+  },
+  {
+   "id": "gharib:rahilah",
+   "istilah": "rahilah",
+   "penjelasan": "Rahilah: muatan makanan sepenuh unta tunggangan; maksudnya keuntungan yang diperolehnya kadang mencapai muatan itu secara utuh.",
+   "hadis": [
+    "bukhari:2501",
+    "bukhari:2502",
+    "bukhari:2988",
+    "bukhari:3085",
+    "bukhari:3086"
+   ]
+  },
+  {
+   "id": "gharib:rahl",
+   "istilah": "Rahl",
+   "penjelasan": "Rahl ialah pelana unta.",
+   "hadis": [
+    "bukhari:3380",
+    "bukhari:3615",
+    "bukhari:3652"
+   ]
+  },
+  {
+   "id": "gharib:rahn",
+   "istilah": "rahn",
+   "penjelasan": "Rahn: barang yang dijadikan jaminan atas utang.",
+   "hadis": [
+    "bukhari:2509",
+    "bukhari:2511"
+   ]
+  },
+  {
+   "id": "gharib:rahth",
+   "istilah": "Rahth",
+   "penjelasan": "Rahth ialah rombongan laki-laki, sekitar tiga sampai sepuluh orang.",
+   "hadis": [
+    "bukhari:3018",
+    "bukhari:3022",
+    "bukhari:3023"
+   ]
+  },
+  {
+   "id": "gharib:rajam",
+   "istilah": "Rajam",
+   "penjelasan": "Rajam ialah hukuman dengan melempari batu hingga mati.",
+   "hadis": [
+    "bukhari:3635"
+   ]
+  },
+  {
+   "id": "gharib:rajaz",
+   "istilah": "Rajaz",
+   "penjelasan": "Rajaz ialah bentuk syair yang dilantunkan, antara lain dalam peperangan.",
+   "hadis": [
+    "bukhari:3034",
+    "bukhari:3039"
+   ]
+  },
+  {
+   "id": "gharib:rajil",
+   "istilah": "Rajil",
+   "penjelasan": "Rajil ialah rambut yang terurai, tidak sangat keriting dan tidak sangat lurus.",
+   "hadis": [
+    "bukhari:3394"
+   ]
+  },
+  {
+   "id": "gharib:rakb",
+   "istilah": "Rakb",
+   "penjelasan": "Rakb ialah rombongan berkendara.",
+   "hadis": [
+    "bukhari:2940"
+   ]
+  },
+  {
+   "id": "gharib:rakiyyah",
+   "istilah": "Rakiyyah",
+   "penjelasan": "Rakiyyah ialah sumur.",
+   "hadis": [
+    "bukhari:3467"
+   ]
+  },
+  {
+   "id": "gharib:rakwah",
+   "istilah": "Rakwah",
+   "penjelasan": "Rakwah ialah bejana kecil dari kulit untuk air.",
+   "hadis": [
+    "bukhari:3576"
+   ]
+  },
+  {
+   "id": "gharib:ramad",
+   "istilah": "Ramad",
+   "penjelasan": "Ramad ialah sakit mata.",
+   "hadis": [
+    "bukhari:2975",
+    "bukhari:3702"
+   ]
+  },
+  {
+   "id": "gharib:ramiyyah",
+   "istilah": "Ramiyyah",
+   "penjelasan": "Ramiyyah ialah hewan yang diburu dan terkena panah.",
+   "hadis": [
+    "bukhari:3344"
+   ]
+  },
+  {
+   "id": "gharib:ramramah",
+   "istilah": "Ramramah",
+   "penjelasan": "Ramramah ialah suara gumam yang tidak jelas.",
+   "hadis": [
+    "bukhari:3033"
+   ]
+  },
+  {
+   "id": "gharib:ramramah-atau-zamzamah",
+   "istilah": "Ramramah atau zamzamah",
+   "penjelasan": "Ramramah atau zamzamah ialah suara samar yang tidak jelas kata-katanya.",
+   "hadis": [
+    "bukhari:2638"
+   ]
+  },
+  {
+   "id": "gharib:ramzah",
+   "istilah": "Ramzah",
+   "penjelasan": "Ramzah ialah suara gumam yang tidak jelas.",
+   "hadis": [
+    "bukhari:3056",
+    "bukhari:3057"
+   ]
+  },
+  {
+   "id": "gharib:ranjangnya",
+   "istilah": "ranjangnya",
+   "penjelasan": "Anak yang lahir di atas ranjang seorang laki-laki dinasabkan kepada pemilik ranjang itu.",
+   "hadis": [
+    "bukhari:2533"
+   ]
+  },
+  {
+   "id": "gharib:raqa-a",
+   "istilah": "Raqa'a",
+   "penjelasan": "Raqa'a ialah berhenti mengalir, dikatakan untuk darah.",
+   "hadis": [
+    "bukhari:3463"
+   ]
+  },
+  {
+   "id": "gharib:raqabah",
+   "istilah": "Raqabah",
+   "penjelasan": "Raqabah di sini adalah budak yang dimerdekakan sebagai kafarat.",
+   "hadis": [
+    "bukhari:2600"
+   ]
+  },
+  {
+   "id": "gharib:rawdhah",
+   "istilah": "Rawdhah",
+   "penjelasan": "Rawdhah ialah taman atau tanah yang ditumbuhi rumput.",
+   "hadis": [
+    "bukhari:3646"
+   ]
+  },
+  {
+   "id": "gharib:rawhah",
+   "istilah": "Rawhah",
+   "penjelasan": "Rawhah ialah berangkat pada sore hari.",
+   "hadis": [
+    "bukhari:2792",
+    "bukhari:2794",
+    "bukhari:2796",
+    "bukhari:2892"
+   ]
+  },
+  {
+   "id": "gharib:rayah",
+   "istilah": "Rayah",
+   "penjelasan": "Rayah ialah panji perang.",
+   "hadis": [
+    "bukhari:3009",
+    "bukhari:3701",
+    "bukhari:3702"
+   ]
+  },
+  {
+   "id": "gharib:rayih",
+   "istilah": "Rayih",
+   "penjelasan": "Rayih ialah yang manfaatnya kembali kepada pemiliknya.",
+   "hadis": [
+    "bukhari:2769"
+   ]
+  },
+  {
+   "id": "gharib:ribath",
+   "istilah": "Ribath",
+   "penjelasan": "Ribath ialah berjaga di perbatasan untuk menjaga kaum muslimin.",
+   "hadis": [
+    "bukhari:2892"
+   ]
+  },
+  {
+   "id": "gharib:rida",
+   "istilah": "Rida'",
+   "penjelasan": "Rida' ialah kain yang dikenakan pada bagian atas badan.",
+   "hadis": [
+    "bukhari:2821",
+    "bukhari:3148",
+    "bukhari:3149",
+    "bukhari:3648",
+    "bukhari:3703"
+   ]
+  },
+  {
+   "id": "gharib:rijl",
+   "istilah": "Rijl",
+   "penjelasan": "Rijl ialah kawanan atau sekumpulan belalang.",
+   "hadis": [
+    "bukhari:3391"
+   ]
+  },
+  {
+   "id": "gharib:rijs",
+   "istilah": "rijs",
+   "penjelasan": "Rijs di sini bermakna siksa; kata ini juga bermakna kotoran.",
+   "hadis": [
+    "bukhari:3473"
+   ]
+  },
+  {
+   "id": "gharib:rikab",
+   "istilah": "Rikab",
+   "penjelasan": "Rikab ialah hewan-hewan tunggangan.",
+   "hadis": [
+    "bukhari:2890"
+   ]
+  },
+  {
+   "id": "gharib:riqa",
+   "istilah": "Riqa'",
+   "penjelasan": "Riqa' ialah lembaran-lembaran kain.",
+   "hadis": [
+    "bukhari:3073"
+   ]
+  },
+  {
+   "id": "gharib:riqab",
+   "istilah": "Riqab",
+   "penjelasan": "Riqab adalah bentuk jamak dari raqabah, yaitu budak yang dimerdekakan; memerdekakannya disebut i'taq.",
+   "hadis": [
+    "bukhari:3505"
+   ]
+  },
+  {
+   "id": "gharib:rishaf",
+   "istilah": "Rishaf",
+   "penjelasan": "Rishaf ialah lilitan tali pada pangkal mata anak panah.",
+   "hadis": [
+    "bukhari:3610"
+   ]
+  },
+  {
+   "id": "gharib:risl",
+   "istilah": "Risl",
+   "penjelasan": "Risl ialah susu.",
+   "hadis": [
+    "bukhari:3018"
+   ]
+  },
+  {
+   "id": "gharib:ru-af",
+   "istilah": "Ru'af",
+   "penjelasan": "Ru'af ialah mimisan, keluarnya darah dari hidung.",
+   "hadis": [
+    "bukhari:3717"
+   ]
+  },
+  {
+   "id": "gharib:ru-am",
+   "istilah": "Ru'am",
+   "penjelasan": "Ru'am ialah lendir yang keluar dari hidung kambing, yang dibersihkan oleh pemiliknya.",
+   "hadis": [
+    "bukhari:3600"
+   ]
+  },
+  {
+   "id": "gharib:rugha",
+   "istilah": "Rugha'",
+   "penjelasan": "Rugha' adalah suara unta.",
+   "hadis": [
+    "bukhari:2597"
+   ]
+  },
+  {
+   "id": "gharib:ruhul-qudus",
+   "istilah": "Ruhul Qudus",
+   "penjelasan": "Ruhul Qudus ialah Jibril 'alaihis-salam.",
+   "hadis": [
+    "bukhari:3212"
+   ]
+  },
+  {
+   "id": "gharib:rukn",
+   "istilah": "Rukn",
+   "penjelasan": "Rukn ialah sandaran atau penopang; rukn yang kuat maksudnya sandaran perlindungan yang kuat.",
+   "hadis": [
+    "bukhari:3372"
+   ]
+  },
+  {
+   "id": "gharib:rukn-syadid",
+   "istilah": "Rukn syadid",
+   "penjelasan": "Rukn syadid ialah sandaran yang kuat tempat seseorang berlindung dan bersandar.",
+   "hadis": [
+    "bukhari:3387"
+   ]
+  },
+  {
+   "id": "gharib:sa-aru-negeri-negeri-itu",
+   "istilah": "Sa''aru negeri-negeri itu",
+   "penjelasan": "Sa''aru negeri-negeri itu artinya menyalakan api fitnah dan memenuhi negeri dengan keburukan dan kerusakan.",
+   "hadis": [
+    "bukhari:3595"
+   ]
+  },
+  {
+   "id": "gharib:sa-qah",
+   "istilah": "Sa'qah",
+   "penjelasan": "Sa'qah ialah pingsan karena sambaran atau keguncangan yang dahsyat; yang dimaksud adalah pingsannya Musa di Thur.",
+   "hadis": [
+    "bukhari:3398"
+   ]
+  },
+  {
+   "id": "gharib:sabikhah",
+   "istilah": "Sabikhah",
+   "penjelasan": "Sabikhah ialah tanah bergaram yang tandus.",
+   "hadis": [
+    "bukhari:2691"
+   ]
+  },
+  {
+   "id": "gharib:sabth-rajil",
+   "istilah": "Sabth rajil",
+   "penjelasan": "Sabth rajil ialah rambut yang lurus dan terurai, tidak keriting.",
+   "hadis": [
+    "bukhari:3547"
+   ]
+  },
+  {
+   "id": "gharib:saby",
+   "istilah": "Saby",
+   "penjelasan": "Saby ialah tawanan perang, terutama perempuan dan anak-anak.",
+   "hadis": [
+    "bukhari:2539",
+    "bukhari:2540",
+    "bukhari:2542",
+    "bukhari:2607",
+    "bukhari:3113",
+    "bukhari:3131",
+    "bukhari:3132",
+    "bukhari:3144",
+    "bukhari:3145",
+    "bukhari:3705"
+   ]
+  },
+  {
+   "id": "gharib:sadl",
+   "istilah": "Sadl",
+   "penjelasan": "Sadl ialah membiarkan rambut terurai tanpa belahan.",
+   "hadis": [
+    "bukhari:3558"
+   ]
+  },
+  {
+   "id": "gharib:sahabah",
+   "istilah": "Sahabah",
+   "penjelasan": "Sahabah ialah awan.",
+   "hadis": [
+    "bukhari:3614"
+   ]
+  },
+  {
+   "id": "gharib:saham",
+   "istilah": "Saham",
+   "penjelasan": "Saham ialah bagian yang ditetapkan.",
+   "hadis": [
+    "bukhari:2863"
+   ]
+  },
+  {
+   "id": "gharib:sahm",
+   "istilah": "Sahm",
+   "penjelasan": "Sahm ialah bagian dari ghanimah.",
+   "hadis": [
+    "bukhari:3130",
+    "bukhari:3698"
+   ]
+  },
+  {
+   "id": "gharib:sahm-gharb",
+   "istilah": "Sahm gharb",
+   "penjelasan": "Sahm gharb ialah panah yang tidak diketahui siapa yang memanahkannya.",
+   "hadis": [
+    "bukhari:2809"
+   ]
+  },
+  {
+   "id": "gharib:sahr",
+   "istilah": "Sahr",
+   "penjelasan": "Sahr ialah bagian dada di atas perut.",
+   "hadis": [
+    "bukhari:3100"
+   ]
+  },
+  {
+   "id": "gharib:sai",
+   "istilah": "Sai",
+   "penjelasan": "Sai ialah berjalan antara ash-Shafa dan al-Marwah.",
+   "hadis": [
+    "bukhari:2952"
+   ]
+  },
+  {
+   "id": "gharib:sakhawah",
+   "istilah": "Sakhawah",
+   "penjelasan": "Sakhawah ialah kelapangan jiwa.",
+   "hadis": [
+    "bukhari:2750"
+   ]
+  },
+  {
+   "id": "gharib:sala",
+   "istilah": "Sala",
+   "penjelasan": "Sala ialah selaput yang membungkus janin hewan.",
+   "hadis": [
+    "bukhari:2934",
+    "bukhari:3185"
+   ]
+  },
+  {
+   "id": "gharib:salab",
+   "istilah": "Salab",
+   "penjelasan": "Salab ialah harta yang ada pada orang yang terbunuh, seperti pakaian dan senjatanya.",
+   "hadis": [
+    "bukhari:3051",
+    "bukhari:3141",
+    "bukhari:3142"
+   ]
+  },
+  {
+   "id": "gharib:salaf",
+   "istilah": "salaf",
+   "penjelasan": "Salaf: jual beli dengan pembayaran atau penyerahan yang ditangguhkan sampai waktu tertentu.",
+   "hadis": [
+    "bukhari:2509"
+   ]
+  },
+  {
+   "id": "gharib:salasil",
+   "istilah": "Salasil",
+   "penjelasan": "Salasil ialah belenggu-belenggu.",
+   "hadis": [
+    "bukhari:3010"
+   ]
+  },
+  {
+   "id": "gharib:sami-allahu-liman-hamidah",
+   "istilah": "Sami'allahu liman hamidah",
+   "penjelasan": "Sami'allahu liman hamidah ialah bacaan ketika bangkit dari rukuk, artinya Allah mendengar orang yang memuji-Nya.",
+   "hadis": [
+    "bukhari:3203"
+   ]
+  },
+  {
+   "id": "gharib:samurah",
+   "istilah": "Samurah",
+   "penjelasan": "Samurah ialah pohon berduri.",
+   "hadis": [
+    "bukhari:2821",
+    "bukhari:2910",
+    "bukhari:3148"
+   ]
+  },
+  {
+   "id": "gharib:sanah",
+   "istilah": "Sanah",
+   "penjelasan": "Sanah ialah kata bahasa Habasyah yang berarti bagus.",
+   "hadis": [
+    "bukhari:3071"
+   ]
+  },
+  {
+   "id": "gharib:sanikhah",
+   "istilah": "sanikhah",
+   "penjelasan": "Ihalah sanikhah: lemak yang dicairkan dan telah berubah baunya.",
+   "hadis": [
+    "bukhari:2508"
+   ]
+  },
+  {
+   "id": "gharib:saqah",
+   "istilah": "Saqah",
+   "penjelasan": "Saqah ialah barisan belakang pasukan.",
+   "hadis": [
+    "bukhari:2887"
+   ]
+  },
+  {
+   "id": "gharib:saqifah-bani-sa-idah",
+   "istilah": "Saqifah Bani Sa'idah",
+   "penjelasan": "Saqifah Bani Sa'idah ialah balairung atau tempat pertemuan Bani Sa'idah.",
+   "hadis": [
+    "bukhari:3667",
+    "bukhari:3668"
+   ]
+  },
+  {
+   "id": "gharib:sarab",
+   "istilah": "Sarab",
+   "penjelasan": "Sarab ialah jalan seperti terowongan yang dilalui ikan itu di laut.",
+   "hadis": [
+    "bukhari:3401"
+   ]
+  },
+  {
+   "id": "gharib:sard",
+   "istilah": "Sard",
+   "penjelasan": "Sard ialah menyampaikan secara beruntun dan cepat tanpa jeda.",
+   "hadis": [
+    "bukhari:3567"
+   ]
+  },
+  {
+   "id": "gharib:sariyah",
+   "istilah": "Sariyah",
+   "penjelasan": "Sariyah ialah detasemen pasukan yang diutus.",
+   "hadis": [
+    "bukhari:3045",
+    "bukhari:3134",
+    "bukhari:3135"
+   ]
+  },
+  {
+   "id": "gharib:sariyyah",
+   "istilah": "Sariyyah",
+   "penjelasan": "Sariyyah ialah detasemen pasukan yang diberangkatkan untuk berperang.",
+   "hadis": [
+    "bukhari:2797",
+    "bukhari:2972"
+   ]
+  },
+  {
+   "id": "gharib:sawad",
+   "istilah": "Sawad",
+   "penjelasan": "Sawad ialah sosok atau tubuh seseorang.",
+   "hadis": [
+    "bukhari:3141",
+    "bukhari:3410"
+   ]
+  },
+  {
+   "id": "gharib:sawahib-yusuf",
+   "istilah": "Sawahib Yusuf",
+   "penjelasan": "Sawahib Yusuf ialah para wanita di sekitar Yusuf yang berusaha membujuknya; ungkapan ini ditujukan kepada para istri Nabi ﷺ yang mengulang-ulang alasan.",
+   "hadis": [
+    "bukhari:3384",
+    "bukhari:3385"
+   ]
+  },
+  {
+   "id": "gharib:sawiq",
+   "istilah": "Sawiq",
+   "penjelasan": "Sawiq ialah tepung gandum atau jelai yang disangrai.",
+   "hadis": [
+    "bukhari:2981"
+   ]
+  },
+  {
+   "id": "gharib:sayyid",
+   "istilah": "Sayyid",
+   "penjelasan": "Sayyid ialah pemimpin atau orang yang mulia.",
+   "hadis": [
+    "bukhari:2704",
+    "bukhari:3629",
+    "bukhari:3632",
+    "bukhari:3667",
+    "bukhari:3668"
+   ]
+  },
+  {
+   "id": "gharib:sedikit",
+   "istilah": "sedikit",
+   "penjelasan": "Lafaznya tantatsilunaha, yakni kalian mengeluarkannya sedikit demi sedikit.",
+   "hadis": [
+    "bukhari:2977"
+   ]
+  },
+  {
+   "id": "gharib:sha",
+   "istilah": "sha'",
+   "penjelasan": "Sha': takaran bahan makanan yang dikenal pada masa Nabi ﷺ.",
+   "hadis": [
+    "bukhari:2508",
+    "bukhari:2618",
+    "bukhari:2758",
+    "bukhari:2889",
+    "bukhari:2893",
+    "bukhari:2916",
+    "bukhari:3070"
+   ]
+  },
+  {
+   "id": "gharib:sha-id",
+   "istilah": "Sha'id",
+   "penjelasan": "Sha'id ialah tanah lapang tempat manusia dikumpulkan.",
+   "hadis": [
+    "bukhari:3361",
+    "bukhari:3633"
+   ]
+  },
+  {
+   "id": "gharib:shabran",
+   "istilah": "Shabran",
+   "penjelasan": "Shabran ialah dalam keadaan tertahan untuk dibunuh.",
+   "hadis": [
+    "bukhari:3045"
+   ]
+  },
+  {
+   "id": "gharib:shadaqah",
+   "istilah": "Shadaqah",
+   "penjelasan": "Shadaqah ialah harta yang disedekahkan.",
+   "hadis": [
+    "bukhari:3711",
+    "bukhari:3712"
+   ]
+  },
+  {
+   "id": "gharib:shahib-al-hadm",
+   "istilah": "Shahib al-hadm",
+   "penjelasan": "Shahib al-hadm ialah orang yang meninggal tertimpa bangunan yang runtuh.",
+   "hadis": [
+    "bukhari:2829"
+   ]
+  },
+  {
+   "id": "gharib:shahifah",
+   "istilah": "Shahifah",
+   "penjelasan": "Shahifah ialah lembaran tulisan.",
+   "hadis": [
+    "bukhari:3047",
+    "bukhari:3172",
+    "bukhari:3179"
+   ]
+  },
+  {
+   "id": "gharib:shalshalat-al-jaras",
+   "istilah": "Shalshalat al-jaras",
+   "penjelasan": "Shalshalat al-jaras ialah denting atau gemerincing lonceng.",
+   "hadis": [
+    "bukhari:3215"
+   ]
+  },
+  {
+   "id": "gharib:shamit",
+   "istilah": "Shamit",
+   "penjelasan": "Shamit ialah harta berupa emas dan perak.",
+   "hadis": [
+    "bukhari:3073"
+   ]
+  },
+  {
+   "id": "gharib:shanadid",
+   "istilah": "Shanadid",
+   "penjelasan": "Shanadid ialah para pembesar dan pemuka kaum.",
+   "hadis": [
+    "bukhari:3344"
+   ]
+  },
+  {
+   "id": "gharib:sharf",
+   "istilah": "Sharf",
+   "penjelasan": "Sharf ialah pertukaran mata uang dengan mata uang; yadan bi yadin berarti tunai dengan serah terima langsung, sedangkan nasi'ah berarti ditangguhkan.",
+   "hadis": [
+    "bukhari:2497",
+    "bukhari:3179"
+   ]
+  },
+  {
+   "id": "gharib:sharf-dan-adl-menurut-jumhur",
+   "istilah": "Sharf dan 'adl menurut jumhur",
+   "penjelasan": "Sharf dan 'adl menurut jumhur ialah amalan wajib dan amalan sunah; ada pula pendapat bahwa keduanya ialah tobat dan fidyah.",
+   "hadis": [
+    "bukhari:3172"
+   ]
+  },
+  {
+   "id": "gharib:sharif-al-aqlam",
+   "istilah": "Sharif al-aqlam",
+   "penjelasan": "Sharif al-aqlam ialah bunyi goresan pena-pena yang menulis.",
+   "hadis": [
+    "bukhari:3342"
+   ]
+  },
+  {
+   "id": "gharib:shawma-ah",
+   "istilah": "Shawma'ah",
+   "penjelasan": "Shawma'ah ialah tempat ibadah tersendiri, seperti bilik pertapaan.",
+   "hadis": [
+    "bukhari:3436"
+   ]
+  },
+  {
+   "id": "gharib:shiddiq",
+   "istilah": "Shiddiq",
+   "penjelasan": "Shiddiq ialah orang yang sangat membenarkan Allah dan rasul-Nya dengan pembenaran yang sempurna.",
+   "hadis": [
+    "bukhari:3675",
+    "bukhari:3686",
+    "bukhari:3699"
+   ]
+  },
+  {
+   "id": "gharib:shihr",
+   "istilah": "Shihr",
+   "penjelasan": "Shihr ialah kerabat yang terjalin karena perkawinan.",
+   "hadis": [
+    "bukhari:3110",
+    "bukhari:3729"
+   ]
+  },
+  {
+   "id": "gharib:shuhuf",
+   "istilah": "Shuhuf",
+   "penjelasan": "Shuhuf ialah lembaran-lembaran.",
+   "hadis": [
+    "bukhari:2807"
+   ]
+  },
+  {
+   "id": "gharib:shulh",
+   "istilah": "Shulh",
+   "penjelasan": "Shulh ialah perdamaian atau perjanjian damai.",
+   "hadis": [
+    "bukhari:3173"
+   ]
+  },
+  {
+   "id": "gharib:shuraimah",
+   "istilah": "Shuraimah",
+   "penjelasan": "Shuraimah ialah kelompok unta yang sedikit.",
+   "hadis": [
+    "bukhari:3059"
+   ]
+  },
+  {
+   "id": "gharib:sidrat-al-muntaha",
+   "istilah": "Sidrat al-Muntaha",
+   "penjelasan": "Sidrat al-Muntaha ialah pohon bidara di tempat terjauh yang disebutkan dalam hadis ini.",
+   "hadis": [
+    "bukhari:3207"
+   ]
+  },
+  {
+   "id": "gharib:sijal",
+   "istilah": "Sijal",
+   "penjelasan": "Sijal ialah silih berganti, kemenangan berpindah dari satu pihak ke pihak lain.",
+   "hadis": [
+    "bukhari:2804"
+   ]
+  },
+  {
+   "id": "gharib:sijalan",
+   "istilah": "Sijalan",
+   "penjelasan": "Sijalan ialah silih berganti.",
+   "hadis": [
+    "bukhari:2940"
+   ]
+  },
+  {
+   "id": "gharib:sijf",
+   "istilah": "Sijf",
+   "penjelasan": "Sijf ialah tirai.",
+   "hadis": [
+    "bukhari:2710"
+   ]
+  },
+  {
+   "id": "gharib:silkh-hayyah",
+   "istilah": "Silkh hayyah",
+   "penjelasan": "Silkh hayyah ialah kulit ular yang terlepas dari tubuhnya.",
+   "hadis": [
+    "bukhari:3310"
+   ]
+  },
+  {
+   "id": "gharib:silsilah",
+   "istilah": "Silsilah",
+   "penjelasan": "Silsilah ialah rangkaian pengikat yang menyambungkan bagian-bagian yang retak.",
+   "hadis": [
+    "bukhari:3109"
+   ]
+  },
+  {
+   "id": "gharib:sinna",
+   "istilah": "Sinna",
+   "penjelasan": "Sinna adalah unta yang umurnya setara dengan umur unta yang menjadi utang.",
+   "hadis": [
+    "bukhari:2606",
+    "bukhari:2609"
+   ]
+  },
+  {
+   "id": "gharib:siqa",
+   "istilah": "Siqa'",
+   "penjelasan": "Siqa' ialah wadah air.",
+   "hadis": [
+    "bukhari:2979",
+    "bukhari:3364"
+   ]
+  },
+  {
+   "id": "gharib:siqyah",
+   "istilah": "Siqyah",
+   "penjelasan": "Siqyah ialah air yang diminum.",
+   "hadis": [
+    "bukhari:3041"
+   ]
+  },
+  {
+   "id": "gharib:sitr",
+   "istilah": "Sitr",
+   "penjelasan": "Sitr ialah penutup atau pelindung bagi pemiliknya.",
+   "hadis": [
+    "bukhari:3646"
+   ]
+  },
+  {
+   "id": "gharib:su-at",
+   "istilah": "Su'at",
+   "penjelasan": "Su'at ialah para petugas yang memungut sedekah.",
+   "hadis": [
+    "bukhari:3111"
+   ]
+  },
+  {
+   "id": "gharib:su-r",
+   "istilah": "Su'r",
+   "penjelasan": "Su'r ialah hidangan makanan yang dibuat untuk diundang makan.",
+   "hadis": [
+    "bukhari:3070"
+   ]
+  },
+  {
+   "id": "gharib:subhah",
+   "istilah": "Subhah",
+   "penjelasan": "Subhah ialah salat sunah.",
+   "hadis": [
+    "bukhari:3567"
+   ]
+  },
+  {
+   "id": "gharib:sufaha-al-ahlam",
+   "istilah": "Sufaha' al-ahlam",
+   "penjelasan": "Sufaha' al-ahlam ialah orang-orang yang bodoh dan lemah akalnya.",
+   "hadis": [
+    "bukhari:3611"
+   ]
+  },
+  {
+   "id": "gharib:sufrah",
+   "istilah": "Sufrah",
+   "penjelasan": "Sufrah ialah bekal perjalanan.",
+   "hadis": [
+    "bukhari:2979"
+   ]
+  },
+  {
+   "id": "gharib:sujud-sahwi",
+   "istilah": "Sujud sahwi",
+   "penjelasan": "Sujud sahwi ialah dua sujud karena lupa dalam salat.",
+   "hadis": [
+    "bukhari:3285"
+   ]
+  },
+  {
+   "id": "gharib:sulama",
+   "istilah": "Sulama",
+   "penjelasan": "Sulama ialah setiap sendi atau ruas tulang manusia.",
+   "hadis": [
+    "bukhari:2707",
+    "bukhari:2891",
+    "bukhari:2989"
+   ]
+  },
+  {
+   "id": "gharib:sulh",
+   "istilah": "Sulh",
+   "penjelasan": "Sulh ialah perdamaian atau perjanjian damai.",
+   "hadis": [
+    "bukhari:2702"
+   ]
+  },
+  {
+   "id": "gharib:sundus",
+   "istilah": "Sundus",
+   "penjelasan": "Sundus adalah sutra yang tipis dan halus.",
+   "hadis": [
+    "bukhari:2615",
+    "bukhari:2616",
+    "bukhari:3248"
+   ]
+  },
+  {
+   "id": "gharib:sya-af-al-jibal",
+   "istilah": "Sya'af al-jibal",
+   "penjelasan": "Sya'af al-jibal ialah puncak-puncak gunung.",
+   "hadis": [
+    "bukhari:3300",
+    "bukhari:3600"
+   ]
+  },
+  {
+   "id": "gharib:sya-b",
+   "istilah": "Sya'b",
+   "penjelasan": "Sya'b ialah retakan atau celah pada bejana.",
+   "hadis": [
+    "bukhari:3109"
+   ]
+  },
+  {
+   "id": "gharib:syadzdzah",
+   "istilah": "Syadzdzah",
+   "penjelasan": "Syadzdzah ialah yang menyendiri sesudah sebelumnya berkumpul.",
+   "hadis": [
+    "bukhari:2898"
+   ]
+  },
+  {
+   "id": "gharib:syahadatuz-zur",
+   "istilah": "Syahadatuz zur",
+   "penjelasan": "Syahadatuz zur ialah persaksian dusta.",
+   "hadis": [
+    "bukhari:2653",
+    "bukhari:2654"
+   ]
+  },
+  {
+   "id": "gharib:syaikh",
+   "istilah": "Syaikh",
+   "penjelasan": "Syaikh ialah laki-laki yang sudah tua.",
+   "hadis": [
+    "bukhari:3616"
+   ]
+  },
+  {
+   "id": "gharib:syannah",
+   "istilah": "Syannah",
+   "penjelasan": "Syannah ialah kantong air dari kulit yang telah usang.",
+   "hadis": [
+    "bukhari:3362",
+    "bukhari:3363"
+   ]
+  },
+  {
+   "id": "gharib:syaqish",
+   "istilah": "Syaqish",
+   "penjelasan": "Syaqish ialah bagian kepemilikan atas seorang budak yang dimiliki bersama.",
+   "hadis": [
+    "bukhari:2526"
+   ]
+  },
+  {
+   "id": "gharib:syaraf",
+   "istilah": "Syaraf",
+   "penjelasan": "Syaraf ialah tempat yang tinggi.",
+   "hadis": [
+    "bukhari:3646"
+   ]
+  },
+  {
+   "id": "gharib:syarb",
+   "istilah": "Syarb",
+   "penjelasan": "Syarb ialah kelompok orang yang sedang minum-minum.",
+   "hadis": [
+    "bukhari:3091"
+   ]
+  },
+  {
+   "id": "gharib:syarif",
+   "istilah": "Syarif",
+   "penjelasan": "Syarif ialah unta betina yang telah tua.",
+   "hadis": [
+    "bukhari:3091",
+    "bukhari:3733"
+   ]
+  },
+  {
+   "id": "gharib:syi-b",
+   "istilah": "Syi'b",
+   "penjelasan": "Syi'b ialah celah atau jalan di antara gunung; jamaknya syi'ab.",
+   "hadis": [
+    "bukhari:2786",
+    "bukhari:2839"
+   ]
+  },
+  {
+   "id": "gharib:syibr",
+   "istilah": "Syibr",
+   "penjelasan": "Syibr ialah sejengkal, rentangan antara ujung ibu jari dan ujung kelingking.",
+   "hadis": [
+    "bukhari:3470"
+   ]
+  },
+  {
+   "id": "gharib:syiqqah-kurma",
+   "istilah": "Syiqqah kurma",
+   "penjelasan": "Syiqqah kurma ialah sepotong atau separuh kurma.",
+   "hadis": [
+    "bukhari:3595"
+   ]
+  },
+  {
+   "id": "gharib:syiqsh",
+   "istilah": "syiqsh",
+   "penjelasan": "Shiqsh, syirk, dan nashib di sini sama-sama berarti bagian atau porsi kepemilikan atas seorang budak.",
+   "hadis": [
+    "bukhari:2491",
+    "bukhari:2504"
+   ]
+  },
+  {
+   "id": "gharib:syiraj",
+   "istilah": "Syiraj",
+   "penjelasan": "Syiraj ialah saluran atau aliran air.",
+   "hadis": [
+    "bukhari:2708"
+   ]
+  },
+  {
+   "id": "gharib:syirk",
+   "istilah": "syirk",
+   "penjelasan": "Syirk: bagian kepemilikan seseorang atas budak yang dimiliki bersama orang lain.",
+   "hadis": [
+    "bukhari:2503"
+   ]
+  },
+  {
+   "id": "gharib:syiyah",
+   "istilah": "Syiyah",
+   "penjelasan": "Syiyah ialah tanda atau corak dari warna lain.",
+   "hadis": [
+    "bukhari:2861"
+   ]
+  },
+  {
+   "id": "gharib:syu-m",
+   "istilah": "Syu'm",
+   "penjelasan": "Syu'm ialah kesialan.",
+   "hadis": [
+    "bukhari:2858"
+   ]
+  },
+  {
+   "id": "gharib:syuf-ah",
+   "istilah": "Syuf'ah",
+   "penjelasan": "Syuf'ah ialah hak seorang mitra untuk mengambil alih bagian mitra lainnya yang dijual kepada pihak lain dengan harga yang sama, sesuai ketentuan.",
+   "hadis": [
+    "bukhari:2495"
+   ]
+  },
+  {
+   "id": "gharib:ta-bir",
+   "istilah": "Ta'bir",
+   "penjelasan": "Ta'bir ialah pengawinan pohon kurma dengan penyerbukan agar berbuah.",
+   "hadis": [
+    "bukhari:2716"
+   ]
+  },
+  {
+   "id": "gharib:taghrib",
+   "istilah": "Taghrib",
+   "penjelasan": "Taghrib ialah pengasingan.",
+   "hadis": [
+    "bukhari:2724"
+   ]
+  },
+  {
+   "id": "gharib:tahalul",
+   "istilah": "Tahalul",
+   "penjelasan": "Tahalul ialah keluar dari keadaan ihram.",
+   "hadis": [
+    "bukhari:2952"
+   ]
+  },
+  {
+   "id": "gharib:tahannuts",
+   "istilah": "Tahannuts",
+   "penjelasan": "Tahannuts ialah beribadah dan menjauhi dosa; dalam hadis ini dijelaskan sendiri dengan mencari kebajikan.",
+   "hadis": [
+    "bukhari:2538"
+   ]
+  },
+  {
+   "id": "gharib:taraqi",
+   "istilah": "Taraqi",
+   "penjelasan": "Taraqi ialah tulang-tulang selangka.",
+   "hadis": [
+    "bukhari:3610"
+   ]
+  },
+  {
+   "id": "gharib:tathawwu",
+   "istilah": "Tathawwu'",
+   "penjelasan": "Tathawwu' ialah amalan sukarela di luar kewajiban.",
+   "hadis": [
+    "bukhari:2678"
+   ]
+  },
+  {
+   "id": "gharib:tatswib",
+   "istilah": "Tatswib",
+   "penjelasan": "Tatswib di sini ialah seruan iqamah untuk salat.",
+   "hadis": [
+    "bukhari:3285"
+   ]
+  },
+  {
+   "id": "gharib:tawa",
+   "istilah": "Tawa",
+   "penjelasan": "Tawa ialah kerugian atau kebinasaan.",
+   "hadis": [
+    "bukhari:3216"
+   ]
+  },
+  {
+   "id": "gharib:tawaf",
+   "istilah": "Tawaf",
+   "penjelasan": "Tawaf ialah mengelilingi Ka'bah.",
+   "hadis": [
+    "bukhari:2952"
+   ]
+  },
+  {
+   "id": "gharib:tha-un",
+   "istilah": "Tha'un",
+   "penjelasan": "Tha'un ialah wabah penyakit menular yang mematikan.",
+   "hadis": [
+    "bukhari:2830",
+    "bukhari:3473",
+    "bukhari:3474"
+   ]
+  },
+  {
+   "id": "gharib:thabaj",
+   "istilah": "Thabaj",
+   "penjelasan": "Thabaj ialah tengah atau permukaan laut.",
+   "hadis": [
+    "bukhari:2788",
+    "bukhari:2789"
+   ]
+  },
+  {
+   "id": "gharib:thahur",
+   "istilah": "Thahur",
+   "penjelasan": "Thahur ialah penyucian; maksudnya sakit itu menjadi penyucian baginya.",
+   "hadis": [
+    "bukhari:3616"
+   ]
+  },
+  {
+   "id": "gharib:thaq",
+   "istilah": "Thaq",
+   "penjelasan": "Thaq ialah lengkungan seperti relung atau kubah.",
+   "hadis": [
+    "bukhari:3401"
+   ]
+  },
+  {
+   "id": "gharib:tharfa",
+   "istilah": "Tharfa'",
+   "penjelasan": "Tharfa' ialah sejenis pohon yang kayunya dipakai untuk membuat mimbar tersebut.",
+   "hadis": [
+    "bukhari:2569"
+   ]
+  },
+  {
+   "id": "gharib:thast",
+   "istilah": "Thast",
+   "penjelasan": "Thast ialah bejana.",
+   "hadis": [
+    "bukhari:2741",
+    "bukhari:3207"
+   ]
+  },
+  {
+   "id": "gharib:thayal",
+   "istilah": "Thayal",
+   "penjelasan": "Thayal ialah tali panjang pengikat kuda agar dapat merumput.",
+   "hadis": [
+    "bukhari:3646"
+   ]
+  },
+  {
+   "id": "gharib:thila-al-ardh",
+   "istilah": "Thila' al-ardh",
+   "penjelasan": "Thila' al-ardh ialah sepenuh bumi, sebanyak yang memenuhi bumi.",
+   "hadis": [
+    "bukhari:3692"
+   ]
+  },
+  {
+   "id": "gharib:thiwal",
+   "istilah": "Thiwal",
+   "penjelasan": "Thiwal ialah tali panjang pengikat kuda yang memungkinkannya bergerak di sekitar tempat ikatnya.",
+   "hadis": [
+    "bukhari:2785"
+   ]
+  },
+  {
+   "id": "gharib:thiyal",
+   "istilah": "Thiyal",
+   "penjelasan": "Thiyal ialah tali panjang tempat kuda ditambat agar dapat merumput.",
+   "hadis": [
+    "bukhari:2860"
+   ]
+  },
+  {
+   "id": "gharib:thu-mah",
+   "istilah": "Thu'mah",
+   "penjelasan": "Thu'mah ialah makanan yang diberikan.",
+   "hadis": [
+    "bukhari:2914"
+   ]
+  },
+  {
+   "id": "gharib:thuba",
+   "istilah": "Thuba",
+   "penjelasan": "Thuba ialah keberuntungan dan kebaikan.",
+   "hadis": [
+    "bukhari:2887"
+   ]
+  },
+  {
+   "id": "gharib:thuwal",
+   "istilah": "Thuwal",
+   "penjelasan": "Thuwal ialah tinggi perawakannya.",
+   "hadis": [
+    "bukhari:3395",
+    "bukhari:3396"
+   ]
+  },
+  {
+   "id": "gharib:ti-yar",
+   "istilah": "Ti'yar",
+   "penjelasan": "Ti'yar adalah suara kambing yang mengembik.",
+   "hadis": [
+    "bukhari:2597"
+   ]
+  },
+  {
+   "id": "gharib:tsaghb",
+   "istilah": "Tsaghb",
+   "penjelasan": "Tsaghb ialah genangan air yang tersisa.",
+   "hadis": [
+    "bukhari:2964"
+   ]
+  },
+  {
+   "id": "gharib:tsamad",
+   "istilah": "Tsamad",
+   "penjelasan": "Tsamad ialah cekungan atau sumur kecil yang airnya sedikit.",
+   "hadis": [
+    "bukhari:2731",
+    "bukhari:2732"
+   ]
+  },
+  {
+   "id": "gharib:tsaniyyah",
+   "istilah": "Tsaniyyah",
+   "penjelasan": "Tsaniyyah ialah gigi seri depan.",
+   "hadis": [
+    "bukhari:2973",
+    "bukhari:2995",
+    "bukhari:3364"
+   ]
+  },
+  {
+   "id": "gharib:tsaqal",
+   "istilah": "Tsaqal",
+   "penjelasan": "Tsaqal ialah barang bawaan dalam perjalanan.",
+   "hadis": [
+    "bukhari:3074"
+   ]
+  },
+  {
+   "id": "gharib:tsarid",
+   "istilah": "Tsarid",
+   "penjelasan": "Tsarid adalah makanan berupa roti yang diremukkan lalu disiram kuah, biasanya kuah daging.",
+   "hadis": [
+    "bukhari:3411",
+    "bukhari:3433"
+   ]
+  },
+  {
+   "id": "gharib:tsuluts-al-islam",
+   "istilah": "Tsuluts al-Islam",
+   "penjelasan": "Tsuluts al-Islam artinya sepertiga Islam.",
+   "hadis": [
+    "bukhari:3726",
+    "bukhari:3727"
+   ]
+  },
+  {
+   "id": "gharib:turjuman",
+   "istilah": "Turjuman",
+   "penjelasan": "Turjuman ialah juru bahasa yang menerjemahkan perkataan seseorang kepada orang lain.",
+   "hadis": [
+    "bukhari:3595"
+   ]
+  },
+  {
+   "id": "gharib:turs",
+   "istilah": "Turs",
+   "penjelasan": "Turs ialah perisai.",
+   "hadis": [
+    "bukhari:3037"
+   ]
+  },
+  {
+   "id": "gharib:udh-hiyyah",
+   "istilah": "Udh-hiyyah",
+   "penjelasan": "Udh-hiyyah ialah hewan yang disembelih sebagai kurban.",
+   "hadis": [
+    "bukhari:3642",
+    "bukhari:3643"
+   ]
+  },
+  {
+   "id": "gharib:udrah",
+   "istilah": "Udrah",
+   "penjelasan": "Udrah ialah pembengkakan pada buah zakar.",
+   "hadis": [
+    "bukhari:3404"
+   ]
+  },
+  {
+   "id": "gharib:ummah",
+   "istilah": "Ummah",
+   "penjelasan": "Ummah di sini ialah golongan dari umat Nabi ﷺ.",
+   "hadis": [
+    "bukhari:3641"
+   ]
+  },
+  {
+   "id": "gharib:uqiyah",
+   "istilah": "Uqiyah",
+   "penjelasan": "Uqiyah adalah satuan timbangan.",
+   "hadis": [
+    "bukhari:2560",
+    "bukhari:2563",
+    "bukhari:2729"
+   ]
+  },
+  {
+   "id": "gharib:uthum",
+   "istilah": "Uthum",
+   "penjelasan": "Uthum ialah benteng kecil atau bangunan tinggi.",
+   "hadis": [
+    "bukhari:3055",
+    "bukhari:3597"
+   ]
+  },
+  {
+   "id": "gharib:wabish",
+   "istilah": "Wabish",
+   "penjelasan": "Wabish ialah kilauan atau cahaya yang tampak berkilau.",
+   "hadis": [
+    "bukhari:3566"
+   ]
+  },
+  {
+   "id": "gharib:wabr",
+   "istilah": "Wabr",
+   "penjelasan": "Wabr ialah hewan kecil menyerupai kucing; sebutan ini dipakai untuk merendahkan Abu Hurairah. Qadum Dha'n ialah tempat di negeri Daus, kaum Abu Hurairah.",
+   "hadis": [
+    "bukhari:2827"
+   ]
+  },
+  {
+   "id": "gharib:wada",
+   "istilah": "Wada'",
+   "penjelasan": "Wada' ialah perpisahan; haji wada' ialah haji perpisahan.",
+   "hadis": [
+    "bukhari:2999"
+   ]
+  },
+  {
+   "id": "gharib:wahli",
+   "istilah": "Wahli",
+   "penjelasan": "Wahli ialah dugaan atau sangkaan yang terlintas dalam hati.",
+   "hadis": [
+    "bukhari:3622"
+   ]
+  },
+  {
+   "id": "gharib:waih",
+   "istilah": "Waih",
+   "penjelasan": "Waih ialah ungkapan belas kasihan.",
+   "hadis": [
+    "bukhari:2812"
+   ]
+  },
+  {
+   "id": "gharib:waihak",
+   "istilah": "Waihak",
+   "penjelasan": "Waihak ialah ungkapan belas kasihan kepada orang yang berada dalam kesulitan yang tidak sepatutnya ia alami.",
+   "hadis": [
+    "bukhari:2633"
+   ]
+  },
+  {
+   "id": "gharib:wala",
+   "istilah": "Wala'",
+   "penjelasan": "Wala' ialah hak atas budak yang telah dimerdekakan, termasuk mewarisinya apabila ia wafat tanpa ahli waris; hak ini tidak boleh dijual atau dihibahkan.",
+   "hadis": [
+    "bukhari:2535",
+    "bukhari:2536",
+    "bukhari:2560",
+    "bukhari:2561",
+    "bukhari:2562",
+    "bukhari:2563",
+    "bukhari:2564",
+    "bukhari:2565",
+    "bukhari:2578",
+    "bukhari:2717",
+    "bukhari:2726",
+    "bukhari:2729",
+    "bukhari:2735"
+   ]
+  },
+  {
+   "id": "gharib:walid",
+   "istilah": "Walid",
+   "penjelasan": "Walid ialah kambing betina yang telah beranak.",
+   "hadis": [
+    "bukhari:3464"
+   ]
+  },
+  {
+   "id": "gharib:walidah",
+   "istilah": "Walidah",
+   "penjelasan": "Walidah ialah budak perempuan; budak perempuan yang melahirkan anak tuannya disebut umm al-walad.",
+   "hadis": [
+    "bukhari:2533",
+    "bukhari:2592",
+    "bukhari:2594",
+    "bukhari:2635",
+    "bukhari:2695",
+    "bukhari:2696",
+    "bukhari:2724",
+    "bukhari:2725",
+    "bukhari:2745"
+   ]
+  },
+  {
+   "id": "gharib:waqiyah",
+   "istilah": "Waqiyah",
+   "penjelasan": "Waqiyah ialah satuan timbangan.",
+   "hadis": [
+    "bukhari:3089"
+   ]
+  },
+  {
+   "id": "gharib:waqiyyah",
+   "istilah": "Waqiyyah",
+   "penjelasan": "Waqiyyah ialah satuan timbangan yang dipakai untuk emas atau perak.",
+   "hadis": [
+    "bukhari:2718"
+   ]
+  },
+  {
+   "id": "gharib:wariq",
+   "istilah": "Wariq",
+   "penjelasan": "Wariq ialah uang perak, yakni harga pembelian Barirah.",
+   "hadis": [
+    "bukhari:2536"
+   ]
+  },
+  {
+   "id": "gharib:wasaq",
+   "istilah": "wasaq",
+   "penjelasan": "Wasaq: takaran sebesar enam puluh sha'.",
+   "hadis": [
+    "bukhari:2510",
+    "bukhari:2709"
+   ]
+  },
+  {
+   "id": "gharib:washiy",
+   "istilah": "Washiy",
+   "penjelasan": "Washiy ialah orang yang menerima wasiat.",
+   "hadis": [
+    "bukhari:2741"
+   ]
+  },
+  {
+   "id": "gharib:waswasah",
+   "istilah": "Waswasah",
+   "penjelasan": "Waswasah ialah bisikan yang terlintas dalam hati; selama belum dikerjakan atau diucapkan, hal itu dimaafkan.",
+   "hadis": [
+    "bukhari:2528"
+   ]
+  },
+  {
+   "id": "gharib:watar",
+   "istilah": "Watar",
+   "penjelasan": "Watar ialah tali busur panah.",
+   "hadis": [
+    "bukhari:3005"
+   ]
+  },
+  {
+   "id": "gharib:wath-ah",
+   "istilah": "Wath'ah",
+   "penjelasan": "Wath'ah ialah hukuman dan siksaan yang keras (asalnya injakan, lalu dipakai untuk serangan dan hukuman).",
+   "hadis": [
+    "bukhari:2932",
+    "bukhari:3386"
+   ]
+  },
+  {
+   "id": "gharib:wazir",
+   "istilah": "Wazir",
+   "penjelasan": "Wazir ialah pembantu pemimpin dalam mengurus urusan.",
+   "hadis": [
+    "bukhari:3667",
+    "bukhari:3668"
+   ]
+  },
+  {
+   "id": "gharib:wizr",
+   "istilah": "Wizr",
+   "penjelasan": "Wizr ialah dosa atau beban dosa.",
+   "hadis": [
+    "bukhari:3646"
+   ]
+  },
+  {
+   "id": "gharib:wutira",
+   "istilah": "Wutira",
+   "penjelasan": "Wutira ialah kehilangan keluarga dan hartanya.",
+   "hadis": [
+    "bukhari:3601",
+    "bukhari:3602"
+   ]
+  },
+  {
+   "id": "gharib:ya-shabahah",
+   "istilah": "Ya shabahah",
+   "penjelasan": "Ya shabahah ialah seruan minta tolong ketika serangan terjadi pada pagi hari.",
+   "hadis": [
+    "bukhari:3041"
+   ]
+  },
+  {
+   "id": "gharib:yad-secara-harfiah",
+   "istilah": "Yad secara harfiah",
+   "penjelasan": "Yad secara harfiah ialah tangan; maksudnya jasa atau budi yang menjadi pegangan.",
+   "hadis": [
+    "bukhari:3081"
+   ]
+  },
+  {
+   "id": "gharib:yadukun",
+   "istilah": "Yadukun",
+   "penjelasan": "Yadukun ialah memperbincangkan sesuatu dengan gelisah dan bolak-balik.",
+   "hadis": [
+    "bukhari:3701"
+   ]
+  },
+  {
+   "id": "gharib:yahthu",
+   "istilah": "Yahthu",
+   "penjelasan": "Yahthu ialah mengambil dengan cidukan atau genggaman.",
+   "hadis": [
+    "bukhari:3275"
+   ]
+  },
+  {
+   "id": "gharib:yakhnaz",
+   "istilah": "Yakhnaz",
+   "penjelasan": "Yakhnaz ialah membusuk dan berubah baunya.",
+   "hadis": [
+    "bukhari:3399"
+   ]
+  },
+  {
+   "id": "gharib:yatajaljal",
+   "istilah": "Yatajaljal",
+   "penjelasan": "Yatajaljal ialah bergerak-gerak sambil terus turun tenggelam.",
+   "hadis": [
+    "bukhari:3485"
+   ]
+  },
+  {
+   "id": "gharib:yatakaffafun",
+   "istilah": "Yatakaffafun",
+   "penjelasan": "Yatakaffafun ialah menengadahkan tangan untuk meminta kepada manusia.",
+   "hadis": [
+    "bukhari:2742"
+   ]
+  },
+  {
+   "id": "gharib:yatama-ar",
+   "istilah": "Yatama''ar",
+   "penjelasan": "Yatama''ar ialah berubah warna wajah karena marah.",
+   "hadis": [
+    "bukhari:3661"
+   ]
+  },
+  {
+   "id": "gharib:yatadaghawn",
+   "istilah": "Yataḍaghawn",
+   "penjelasan": "Yataḍaghawn ialah menangis dan bersuara memohon karena lapar.",
+   "hadis": [
+    "bukhari:3465"
+   ]
+  },
+  {
+   "id": "gharib:yaum-as-sabu",
+   "istilah": "Yaum as-sabu'",
+   "penjelasan": "Yaum as-sabu' ialah hari ketika ternak dibiarkan tanpa penggembala yang menjaganya.",
+   "hadis": [
+    "bukhari:3690"
+   ]
+  },
+  {
+   "id": "gharib:yaumus-sabu",
+   "istilah": "Yaumus sabu'",
+   "penjelasan": "Yaumus sabu' ialah hari ketika ternak dibiarkan tanpa penjaga.",
+   "hadis": [
+    "bukhari:3663"
+   ]
+  },
+  {
+   "id": "gharib:zad",
+   "istilah": "Zad",
+   "penjelasan": "Zad ialah bekal perjalanan.",
+   "hadis": [
+    "bukhari:2983"
+   ]
+  },
+  {
+   "id": "gharib:zahrah",
+   "istilah": "Zahrah",
+   "penjelasan": "Zahrah ialah keindahan dan perhiasan dunia.",
+   "hadis": [
+    "bukhari:2842"
+   ]
+  },
+  {
+   "id": "gharib:zaujain",
+   "istilah": "Zaujain",
+   "penjelasan": "Zaujain ialah sepasang atau dua benda dari satu jenis harta yang diinfakkan.",
+   "hadis": [
+    "bukhari:3666"
+   ]
+  },
+  {
+   "id": "gharib:zawjain",
+   "istilah": "Zawjain",
+   "penjelasan": "Zawjain ialah sepasang, yakni dua benda dari satu jenis harta yang diinfakkan.",
+   "hadis": [
+    "bukhari:2841",
+    "bukhari:3216"
+   ]
+  },
+  {
+   "id": "gharib:zha-inah",
+   "istilah": "Zha'inah",
+   "penjelasan": "Zha'inah ialah wanita yang berada di atas kendaraan.",
+   "hadis": [
+    "bukhari:3007"
+   ]
+  },
+  {
+   "id": "gharib:zhahirin",
+   "istilah": "Zhahirin",
+   "penjelasan": "Zhahirin ialah tampak menang dan unggul.",
+   "hadis": [
+    "bukhari:3640"
+   ]
+  },
+  {
+   "id": "gharib:zhullah",
+   "istilah": "Zhullah",
+   "penjelasan": "Zhullah ialah naungan seperti awan.",
+   "hadis": [
+    "bukhari:3045"
+   ]
+  },
+  {
+   "id": "gharib:zibniyah",
+   "istilah": "Zibniyah",
+   "penjelasan": "Zibniyah ialah penjaga yang keras; jamaknya az-zabaniyah.",
+   "hadis": [
+    "bukhari:3423"
+   ]
+  },
+  {
+   "id": "gharib:zirr-al-hajalah",
+   "istilah": "Zirr al-hajalah",
+   "penjelasan": "Zirr al-hajalah ialah kancing kelambu, yaitu penutup tempat tidur pengantin.",
+   "hadis": [
+    "bukhari:3541"
+   ]
+  }
+ ]
+}
