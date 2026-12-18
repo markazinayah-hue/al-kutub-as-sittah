@@ -7,6 +7,13 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/). No
 
 Setiap perbaikan menyebut kitab dan nomor hadis, mis. "bukhari:27 — makna terbalik diperbaiki".
 
+## [1.1.1] — 2026-12-18
+### Diperbaiki
+- Judul kitab dan bab (`bab.json` dan field `bab` tiap hadis): tanda catatan kaki "(١)" dan tanda bintang yang terselip dihapus di Bukhari, Muslim, dan Nasa'i, mis. "nasai:1101 — (١) di judul bab dihapus".
+- bukhari kitab 16: teks hadis 1061 yang ikut masuk ke judul bab "خطبة الكسوف" dipotong; hadis 1061 tetap ada.
+- Satu tanda pemenggal tersembunyi di terjemah judul bab Bukhari kitab 83 dihapus.
+- Teks hadis, nomor, dan derajat tidak berubah.
+
 ## [1.1.0] — (tanggal rilis)
 ### Ditambahkan
 - Lima kitab lain: Shahih Muslim (7.324 entri), Sunan Abi Dawud (5.274), Jami' at-Tirmidzi (3.998), Sunan an-Nasa'i (5.765), Sunan Ibnu Majah (4.343): teks Arab, nomor cetakan baku, kitab dan bab. Terjemahan menyusul.
